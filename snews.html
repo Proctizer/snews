@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SNEWS – simple news</title>
+<style>
+:root{
+  --bg:#fff; --title:#555; --sub:#666; --row:#eee; --line:#8a8a8a; --text:#111; --muted:#777; --on:#2f6fed; --pill:#dcdcdc;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#17181b;--title:#d6d6d6;--sub:#a5a5a5;--row:#26272b;--line:#4a4b50;--text:#f1f1f1;--muted:#9a9a9a;--on:#6b9bff;--pill:#34353a;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#17181b;--title:#d6d6d6;--sub:#a5a5a5;--row:#26272b;--line:#4a4b50;--text:#f1f1f1;--muted:#9a9a9a;--on:#6b9bff;--pill:#34353a;color-scheme:dark}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:11;background:var(--bg)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+main{max-width:520px;margin:0 auto;padding:0 16px 40px}
+button{font:inherit;color:inherit}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:14px 4px 10px}
+h1{margin:0;font-size:2.4rem;line-height:1;font-weight:800;letter-spacing:-.02em;color:var(--title)}
+.sub{margin:1px 0 0;font-size:1.15rem;color:var(--sub);font-weight:300}
+.meta{margin:4px 0 0;font-size:.78rem;color:var(--muted)}
+.tools{display:flex;gap:2px}
+.ib{background:none;border:0;font-size:1.5rem;line-height:1;padding:6px;cursor:pointer;opacity:.7;border-radius:10px}
+.ib:active{opacity:1}
+.ib.spin{animation:sp .6s linear}
+@keyframes sp{to{transform:rotate(360deg)}}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 13px;font-size:.92rem;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{border-color:var(--on);color:var(--on);box-shadow:inset 0 0 0 1px var(--on)}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.row{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--row);border:1.5px solid var(--line);border-radius:14px;padding:14px;font-size:1.15rem;line-height:1.3;cursor:pointer;transition:transform .08s}
+.row:active{transform:scale(.985)}
+.row .e{font-size:1.6rem;flex:none}
+.row .body{flex:1;min-width:0}
+.row .src{display:flex;gap:8px;align-items:center;font-size:.75rem;color:var(--muted);margin-top:5px}
+.pill{background:var(--pill);border-radius:999px;padding:2px 8px;font-weight:600}
+.row .orig{display:none;font-size:.8rem;color:var(--muted);margin-top:6px;font-style:italic;text-decoration:line-through;text-decoration-color:var(--line)}
+.row .orig.on{display:block}
+:focus-visible{outline:3px solid var(--on);outline-offset:2px}
+.panel{display:none;background:var(--row);border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:0 0 14px}
+.panel.open{display:block}
+.panel p{margin:0 0 10px;font-size:.9rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.divider{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hh,76px));z-index:5;background:var(--bg);display:flex;align-items:center;gap:12px;padding:8px 0;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line)}
+.empty{color:var(--muted);padding:20px 4px}
+.foot{margin-top:22px;font-size:.8rem;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>SNEWS</h1>
+      <p class="sub">simple news</p>
+      <p class="meta" id="meta"></p>
+    </div>
+    <div class="tools">
+      <button class="ib" id="refresh" aria-label="Refresh">↻</button>
+      <button class="ib" id="gear" aria-label="Settings" aria-expanded="false">⚙️</button>
+    </div>
+  </header>
+
+  <section class="panel" id="panel" aria-label="Settings">
+    <p>Topics to show</p>
+    <div class="chips" id="chips"></div>
+    <div id="origWrap" style="display:none">
+      <p style="margin-top:14px">See what the rewrite removed</p>
+      <div class="chips"><button class="chip" id="origBtn" aria-pressed="false">Show original headlines</button></div>
+    </div>
+  </section>
+
+  <ul id="list"></ul>
+  <p class="foot" id="foot"></p>
+</main>
+
+<script>
+function iso(off){ var d = new Date(); d.setDate(d.getDate() + off);
+  return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0"); }
+// Example data, used only when no headlines.json is found. Not real news.
+var EMO = {eu:"🇪🇺", uk:"🇬🇧", us:"🇺🇸", world:"🌍", celeb:"💅", ent:"🎬", tv:"📺", music:"🎵", gaming:"🎮", sport:"🏅", tech:"💻", sci:"🔬", climate:"🌱", health:"🩺", edu:"🎓", biz:"📈"};
+function H(c, n, t, o, e){ return {c:c, e:e || EMO[c], n:n, t:t, o:o, s:"Example", u:"#"}; }
+var DAYS = [
+  {date: iso(0), headlines: [
+    H("uk",9,"Parliament passes housing bill by 40 votes","MPs in dramatic late-night showdown as housing bill scrapes through"),
+    H("us",7,"Senate delays vote on spending bill to Friday","Chaos on Capitol Hill as spending showdown looms large"),
+    H("world",6,"Ceasefire talks resume in Geneva","Last-ditch diplomatic gamble as talks teeter on the brink"),
+    H("celeb",5,"Pop star confirms engagement to longtime partner","Fans go wild as superstar's secret romance finally revealed"),
+    H("sport",4,"City beat United 2-1 in cup final","You won't believe how City snatched the cup in stunning twist","⚽"),
+    H("sport",3,"England win second Test by 6 wickets","Nail-biting finish as England snatch victory in dying overs","🏏"),
+    H("sport",2,"Local driver takes pole for season finale","Thrilling lap sees underdog grab pole in stunning upset","🏎️"),
+    H("gaming",2,"Studio delays sequel to next autumn","Heartbreak for fans as long-awaited sequel pushed back again")
+  ]},
+  {date: iso(-1), headlines: [
+    H("uk",8,"Rail strike called off after pay deal","Relief for millions as strike chaos averted at last minute"),
+    H("eu",6,"EU leaders agree new migration rules","Brussels breakthrough after marathon overnight talks"),
+    H("sport",4,"Lions name squad for summer rugby tour","Shock omissions as tour squad finally revealed","🏉"),
+    H("sci",3,"Researchers find new antibiotic in soil bacteria","Game-changing breakthrough could end superbugs forever"),
+    H("sport",3,"Home side beat visitors 112-104 in overtime","Wild finish as home side survive overtime thriller","🏀"),
+    H("tv",2,"Drama series renewed for third season","Fans erupt as hit show gets surprise renewal")
+  ]},
+  {date: iso(-2), headlines: [
+    H("biz",7,"Bank holds interest rates at 4%","Mortgage holders brace as bank makes crucial rates decision"),
+    H("us",6,"Jobless claims fall to 210,000 last week","Surprise jobs data sends shockwaves through Wall Street"),
+    H("celeb",4,"Actor and director split after five years","Hollywood shock as golden couple call it quits"),
+    H("sport",3,"Veteran golfer leads by two after opening round","Evergreen golfer turns back the clock in stunning round","⛳"),
+    H("tech",3,"Phone maker unveils foldable handset","Is this the end of the smartphone as we know it?"),
+    H("music",2,"Veteran band announces farewell tour","Emotional goodbye as legends confirm final world tour")
+  ]},
+  {date: iso(-3), headlines: [
+    H("world",8,"Earthquake hits coastal region, no deaths reported","Terrifying moment quake rocks coast as thousands flee"),
+    H("uk",5,"Winter flu cases reach five-year high","NHS under pressure as killer flu surges"),
+    H("sport",5,"Champions league draw sets up two all-English ties","Blockbuster draw sparks fury and delight","⚽"),
+    H("sport",4,"Heavyweight title fight ends in split decision","Fury as judges split in controversial title bout","🥊"),
+    H("health",3,"Trial shows weekly injection cuts migraine days","Miracle jab offers hope to millions of sufferers"),
+    H("ent",2,"Biopic tops weekend box office","Blockbuster smashes records in stunning opening")
+  ]},
+  {date: iso(-4), headlines: [
+    H("eu",7,"Parliament votes to tighten car emissions targets","Green revolution as MEPs back sweeping car crackdown"),
+    H("us",6,"Governor signs state budget after delay","Budget drama ends as governor finally puts pen to paper"),
+    H("sport",5,"Cyclist wins mountain stage by 40 seconds","Breathtaking solo attack wins epic mountain stage","🚴"),
+    H("climate",4,"Report finds record global temperatures this year","Alarming report reveals planet's hottest year yet"),
+    H("sport",3,"Quarterback ruled out for rest of season","Season in tatters as star quarterback suffers blow","🏈"),
+    H("gaming",3,"Console maker cuts price ahead of holidays","Gamers rejoice as console gets massive price slash"),
+    H("celeb",2,"Reality star launches skincare range","Star's glam new beauty line has fans talking")
+  ]},
+  {date: iso(-5), headlines: [
+    H("uk",7,"Chancellor confirms date for autumn statement","Tax shake-up fears as chancellor sets crunch date"),
+    H("world",5,"Two countries sign new trade agreement","Historic deal set to transform global trade"),
+    H("edu",4,"Universities report fall in international applications","Crisis looms for campuses as foreign students stay away"),
+    H("sport",3,"Tennis star withdraws with shoulder injury","Heartbreak as tennis ace pulls out of tournament","🎾"),
+    H("sport",2,"Hockey side clinch playoff spot with late goal","Last-gasp goal sends fans into raptures","🏒"),
+    H("tv",2,"Talent show final draws 9 million viewers","Nation glued to screens for explosive final")
+  ]},
+  {date: iso(-6), headlines: [
+    H("us",8,"Storm leaves 300,000 without power in the south","Monster storm plunges hundreds of thousands into darkness"),
+    H("biz",5,"Retailer reports 6% rise in holiday sales","Shoppers splash out as retailer enjoys bumper season"),
+    H("sport",4,"Sprinter breaks national 100m record","Lightning-quick sprinter smashes decades-old record","🏃"),
+    H("tech",4,"Chip maker announces new factory plans","Multi-billion bet that could reshape the tech world"),
+    H("sci",3,"Telescope images show distant galaxy cluster","Stunning new images reveal secrets of the universe"),
+    H("sport",2,"Pitcher signs five-year contract extension","Mega-money deal keeps ace pitcher at club for years","⚾"),
+    H("music",2,"Festival announces headline acts for summer","Mega line-up revealed: you won't believe who's playing")
+  ]}
+];
+var TOPICS = {eu:"🇪🇺 EU", uk:"🇬🇧 UK", us:"🇺🇸 US", world:"🌍 World", celeb:"💅 Celeb", ent:"🎬 Entertainment", tv:"📺 TV", music:"🎵 Music", gaming:"🎮 Gaming", sport:"🏅 Sport", tech:"💻 Tech", sci:"🔬 Science", climate:"🌱 Climate", health:"🩺 Health", edu:"🎓 Education", biz:"📈 Business"};
+var active = Object.keys(TOPICS), showOrig = false, updated = null;
+try { var saved = JSON.parse(localStorage.getItem("snews-topics-v3")); if (Array.isArray(saved)) active = saved; } catch (e) {}
+
+function label(ds){
+  if (ds === iso(0)) return "Today";
+  if (ds === iso(-1)) return "Yesterday";
+  var p = ds.split("-");
+  return new Date(+p[0], +p[1]-1, +p[2]).toLocaleDateString(undefined, {weekday:"long", day:"numeric", month:"long"});
+}
+function stamp(){
+  var m = document.getElementById("meta");
+  if (updated){
+    var d = new Date(updated), today = new Date().toDateString() === d.toDateString();
+    m.textContent = "Updated " + (today ? "" : d.toLocaleDateString(undefined,{day:"numeric",month:"short"}) + ", ") +
+      d.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
+  } else m.textContent = "Example headlines, not real news";
+  document.getElementById("foot").textContent = "Now get on with your day!";
+}
+function renderList(){
+  var ul = document.getElementById("list"); ul.innerHTML = ""; var any = false;
+  DAYS.forEach(function(day){
+    var shown = day.headlines.filter(function(h){ return active.indexOf(h.c) > -1; });
+    if (!shown.length) return;
+    any = true;
+    var dv = document.createElement("li"); dv.className = "divider"; dv.textContent = label(day.date); ul.appendChild(dv);
+    shown.forEach(function(h){
+      var li = document.createElement("li"), b = document.createElement("button");
+      b.className = "row";
+      b.innerHTML = '<span class="e"></span><span class="body"><span class="t"></span><span class="src"><span class="pill"></span><span class="sn"></span></span><span class="orig"></span></span>';
+      b.querySelector(".e").textContent = h.e;
+      b.querySelector(".t").textContent = h.t;
+      var pill = b.querySelector(".pill");
+      if (h.n) pill.textContent = h.n + (h.n === 1 ? " report" : " reports"); else pill.remove();
+      b.querySelector(".sn").textContent = h.s;
+      if (h.upd){ var up = document.createElement("span"); up.className = "pill"; up.textContent = "Update";
+        b.querySelector(".src").insertBefore(up, b.querySelector(".sn")); }
+      var og = b.querySelector(".orig");
+      if (h.o){ og.textContent = "Was: " + h.o; if (showOrig) og.classList.add("on"); }
+      b.onclick = function(){ if (h.u && h.u !== "#") window.open(h.u, "_blank", "noopener"); };
+      li.appendChild(b); ul.appendChild(li);
+    });
+  });
+  if (!any) ul.innerHTML = '<li class="empty">Nothing to show. Open settings to pick topics.</li>';
+}
+function renderChips(){
+  var box = document.getElementById("chips"); box.innerHTML = "";
+  Object.keys(TOPICS).forEach(function(k){
+    var b = document.createElement("button");
+    b.className = "chip"; b.textContent = TOPICS[k];
+    b.setAttribute("aria-pressed", active.indexOf(k) > -1);
+    b.onclick = function(){
+      var i = active.indexOf(k);
+      if (i > -1) active.splice(i,1); else active.push(k);
+      try { localStorage.setItem("snews-topics-v3", JSON.stringify(active)); } catch (e) {}
+      renderChips(); renderList();
+    };
+    box.appendChild(b);
+  });
+}
+// Easter egg: every 6 January, one celeb headline is not like the others. (Add #jan6 to the address to preview.)
+function egg(){
+  var now = new Date();
+  if (!(now.getMonth() === 0 && now.getDate() === 6) && location.hash !== "#jan6") return;
+  var today = iso(0), day = DAYS.filter(function(d){ return d.date === today; })[0];
+  if (!day){ day = {date: today, headlines: []}; DAYS.unshift(day); }
+  if (day.headlines.some(function(h){ return h.egg; })) return;
+  day.headlines.splice(Math.min(2, day.headlines.length), 0,
+    {c:"celeb", e:"💅", t:"CURTAINS FOR ZOOSHA? K-SMOG AND BATBOY CAUGHT FLIPPING A GRUNT", s:"Damien Owens (@OwensDamien), 2022", u:"https://knowyourmeme.com/memes/curtains-for-zoosha", egg:true});
+}
+function renderAll(){
+  egg();
+  var hasOrig = DAYS.some(function(d){ return d.headlines.some(function(h){ return h.o; }); });
+  document.getElementById("origWrap").style.display = hasOrig ? "block" : "none";
+  stamp(); renderChips(); renderList();
+}
+function load(){
+  var btn = document.getElementById("refresh");
+  btn.classList.remove("spin"); void btn.offsetWidth; btn.classList.add("spin");
+  return fetch("headlines.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    if (d && Array.isArray(d.days) && d.days.length){ DAYS = d.days; updated = d.updated || null; }
+    else if (d && Array.isArray(d.headlines) && d.headlines.length){
+      DAYS = [{date: (d.updated || iso(0)).slice(0,10), headlines: d.headlines}]; updated = d.updated || null; }
+    DAYS.sort(function(a,b){ return a.date < b.date ? 1 : -1; });
+    renderAll();
+  }).catch(function(){ renderAll(); });
+}
+document.getElementById("gear").onclick = function(){
+  var open = document.getElementById("panel").classList.toggle("open");
+  this.setAttribute("aria-expanded", open);
+  if (open) window.scrollTo({top:0, behavior:"smooth"});
+};
+document.getElementById("refresh").onclick = load;
+document.getElementById("origBtn").onclick = function(){
+  showOrig = !showOrig; this.setAttribute("aria-pressed", showOrig); renderList();
+};
+function setHH(){ document.documentElement.style.setProperty("--hh", document.querySelector("header").offsetHeight + "px"); }
+if (window.ResizeObserver) new ResizeObserver(setHH).observe(document.querySelector("header"));
+window.addEventListener("resize", setHH);
+window.addEventListener("hashchange", renderAll);
+renderAll(); setHH(); load();
+</script>
+</body>
+</html>

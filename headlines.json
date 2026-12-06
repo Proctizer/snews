@@ -1,0 +1,914 @@
+{
+ "updated": "2026-12-06T19:38",
+ "days": [
+  {
+   "date": "2026-12-06",
+   "headlines": [
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Chuck Schumer to retire in 2028, ending nearly half-century Senate career",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "UK business secretary rejects calls for new law regulating AI",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "OpenAI and Anthropic speed up safeguards after finding encryption weaknesses",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Transcript shows Jensen Huang answered 'I don't recall' 138 times",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "NYSE and Nasdaq begin 23-hour trading five days a week",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Independent commission publishes 958-page judgment on Man City financial breaches",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Sunderland beat Newcastle 1-0 in Tyne-Wear derby after Dedic penalty",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Tottenham and Arsenal draw 1-1 in Premier League north London derby",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Barrow wins third term in tight Gambian presidential election",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Two British men freed after 18 years in Dubai prison",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "CIA director confirms Alice Huang's ties to Chinese intelligence",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
+     "upd": true
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Modder breaks into GTA 6 zombie minigame, revealing a detailed city",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Thief: The Dark Project Remaster makes surgical quality-of-life changes to levels",
+     "n": 2,
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Brooks Nader wears sheer braless dress at Miami Art Basel event",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/06/brooks-nader-looks-sexy-in-sheer-dress/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Amanda Seyfried joins celebrity dating app Raya after divorce filing",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16349075/Amanda-Seyfried-joins-celebrity-dating-app-Raya-includes-suggestive-Rihanna-song-page-split-husband-Thomas-Sadoski.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Trump posthumously pardons jazz great Billie Holiday",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "BBC licence fee decision looms amid criticism of funding proposals",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "NHS trust dismisses heart surgeon linked to seven patient deaths",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "2026 weather described as extraordinary, with severe storms, drought and heatwaves",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Gaia data shows possible evidence for contested Proxima c planet",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Militants kill eight hostages at Pakistan mining project in Balochistan",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "UAE withdraws from Sudan Quad as UK weighs veto on UN candidate",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "headlines": [
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Newly released transcripts show Jensen Huang said 'I don't recall' 138 times",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Trump names UN ambassador Mike Waltz as White House press secretary",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Bitcoin falls to two-year low as encryption security fears grow",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Russia summons UK and French ambassadors over fake Burnham-Macron call claims",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "UK reveals youth visa places per EU country; France gets 15,000",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Hull mayor Luke Campbell quits Reform UK, citing press intrusion",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "US F-16 pilot rescued after jet crashes near Strait of Hormuz",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "PlayerUnknown Productions ceased operations in August, government filing shows",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "TMZ confirms Taylor Swift bought viral sweatshirt years before wearing it",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/04/taylor-swift-viral-pregnancy-sweatshirt-purchased-years-ago/",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Former police worker revealed as source of smear campaign against David Jason",
+     "n": 2,
+     "s": "The Sun",
+     "u": "https://www.thesun.co.uk/tvandshowbiz/41269655/sir-david-jason-innocent-paedophile-abuse-home/",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "AJ Odudu and Joanna Page evicted from I'm A Celebrity in double eviction",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16346031/Im-Celebrity-fail-mention-Mariella-Frostrup-race-row-AJ-Odudu-pulled-TV-interviews.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Trump posthumously pardons jazz singer Billie Holiday",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Canada's House passes bill to speed major project approvals",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+     "upd": true
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "El Niño pushes anchovies out of reach, fuels extreme weather worldwide",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Nepal flood survivor still cannot return home 100 days later",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Anthropic investor Jaan Tallinn warns AI could cause human extinction",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "US stocks fall as Nvidia and tech shares drop",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "MPs warn of backlash against extending BBC licence fee to streamers",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Truck fire in Chinese highway tunnel kills 26 people",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "US Supreme Court declines to halt Fort Hood attacker's execution",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "headlines": [
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Government scraps KS2 spelling and grammar tests under curriculum overhaul",
+     "n": 9,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Congress seeks more hearings on Nvidia and chip smuggling after Huang testimony",
+     "n": 8,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "UK and France call Russian claims of a leaked Burnham-Macron call fake",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "US joins BBC licence fee row as chief warns of jeopardy",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "John Bolton sentenced to six months for mishandling classified information",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Taylor Swift pregnancy rumors grow after viral sweatshirt and NFL game appearance",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/04/taylor-swift-viral-pregnancy-sweatshirt-purchased-years-ago/"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "US economy lost 6,000 jobs in November, versus expected 90,000 gain",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "UK caps EU youth mobility visas at 100,000, split by country via ballot",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Girl dies after small boat Channel crossing attempt",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Supreme Court allows execution of Fort Hood shooter Nidal Hasan",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "PUBG creator's studio PlayerUnknown Productions files for bankruptcy",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "16 & Pregnant star Whitney Purvis sentenced to 20 years in prison",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/04/whitney-purvis-sentenced-to-prison/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Celine Dion announced as British Summer Time Hyde Park headliner next year",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16345945/Celine-Dion-fans-presale-process-BST-Hyde-Park-shows-joke-shambles-tickets-London-eight-years.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Canada drops its 2030 emissions target to fast-track major infrastructure projects",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Nepal flood survivor still cannot return home 100 days after disaster",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Guardian launches 2026 charity appeal for communities hit by extreme weather",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/society/2026/dec/04/guide-guardian-2026-charity-appeal-partners"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Gaia telescope data reveals dormant black holes and thousands of potential planets",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Anthropic announces theoretical encryption breakthrough, denies cracking codes",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "NASA contractor pleads guilty to stealing lunar rover wheel and selling it",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Tech firms agree to 10 AI development rules after King meeting",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Tech stocks fall as OpenAI misses internal revenue targets",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "OECD upgrades UK growth outlook and warns of AI stock crash risk",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Bristol beat Bath 38-26 in Premiership west country derby",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cvp86y9zp360o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Judd Trump beats Ronnie O'Sullivan 6-4 to reach UK Championship semi-finals",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Tiger Woods shoots 75 in second round at Hero World Challenge",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Explosion at Russian nuclear weapons centre kills five, officials say",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Plane drops leaflets urging overthrow of Cuba's government over Havana",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Edmundo González returns to Venezuela after exile",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "headlines": [
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Government overhauls England's school curriculum, assessments and GCSEs",
+     "n": 9,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Nvidia CEO Jensen Huang faces harsh congressional questioning in Senate testimony",
+     "n": 8,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Nvidia CEO Jensen Huang grilled by US Senate over chip smuggling",
+     "n": 7,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Flu hospital admissions in England hit record level for this time of year",
+     "n": 6,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Sir David Jason denies sexual abuse allegations against him",
+     "n": 4,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/03/sir-david-jason-speaks-out-on-allegations/"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Southern California storm causes flash flooding and rescues; one presumed dead",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Netflix Pride and Prejudice series stars Emma Corrin and Jack Lowden",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/03/pride-and-prejudice-review-netflix-emma-corrin-jack-lowden-olivia-colman"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Tributes paid to Michael Caine, from readers and Guardian writers",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/film/2026/dec/03/he-wanted-to-do-a-workout-video-called-drinking-and-smoking-cigars-readers-tributes-to-michael-caine"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "AI systems solve maths problems, prompting debate among mathematicians",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Nvidia's Jensen Huang questioned by US lawmakers at hearing",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Great Britain grid operator Neso boss Fintan Slye resigns",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Eisenkot seeks coalition as Bennett sets conditions for joining government",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Russia strikes Kyiv shopping centre during third day of bombing",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Nvidia CEO Jensen Huang faces questions at US Senate hearing",
+     "n": 2,
+     "s": "Euronews",
+     "u": "https://www.euronews.com/video/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Norway's ruling party ousts Nobel Peace Prize committee chair",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "PM revives household levy idea to replace BBC licence fee",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Police say CS spray likely released at Co-op Live gig",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmgred51znx2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Scottish budget introduces landlord tax and freezes higher tax thresholds",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Fort Hood shooter asks Supreme Court to halt Saturday execution",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Eight major tech firms call for stronger encryption after NSA warning",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "MindsEye quietly removes Blacklisted mission that targeted influencers",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Pink and Carey Hart split and bought separate New York homes",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/03/pink-carey-hart-bought-separate-new-york-city-homes/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Zendaya attends Dune: Part Three premiere in Los Angeles",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16341113/zendaya-shocks-mullet-hairdo-futurisitc-armor-florence-pugh-anya-taylor-joy-dune-three-premiere.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "UK picks Kamille as Eurovision 2027 entrant",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/uk-eurovision-song-contest-2027-entrant-revealed-3977659"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Channel 4 pulls Huw Edwards documentary after backlash",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/02/huw-edwards-guilty-documentary-review-channel-four"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "David Jason denies online sexual misconduct claims, calling them false",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Abortion rates in England and Wales reach record high in 2024",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/03/women-dont-have-to-justify-their-decision-to-have-an-abortion"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "El Niño reaches record strength, UN weather agency says",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/environment/video/2026/dec/03/this-el-nino-is-off-our-charts-says-world-meteorologist-video"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Project maps Northern Ireland's coastlines to protect against climate change",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Wildlife crossing over Highway 101 near Los Angeles opens",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "China proposes rules on human-robot emotional relationships",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Tech firms urge organisations to adopt post-quantum encryption",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Bitcoin hits two-year low after US agencies warn AI threatens encryption",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Pochettino makes worst start for a new Man Utd boss in 105 years",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Hamilton says he wants Ferrari to engage on avoiding Leclerc clashes",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "England's Australia series wins overshadowed by sandpaper ball-tampering row",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/sport/2026/dec/03/england-series-wins-australia-odi-t20-cricket-sandpapergate"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Syrian naval chief killed in Saudi Arabia training exercise incident",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Indian lawmakers pass Modi's bills to expand parliament",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
