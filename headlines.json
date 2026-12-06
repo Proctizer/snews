@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:38",
+ "updated": "2026-12-06T19:50",
  "days": [
   {
    "date": "2026-12-06",
@@ -7,10 +7,19 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Chuck Schumer to retire in 2028, ending nearly half-century Senate career",
-     "n": 5,
+     "t": "Schumer to retire in 2028, ending nearly half-century Senate career",
+     "n": 7,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Curriculum overhaul adds financial literacy, citizenship and reading time for pupils",
+     "n": 7,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "us",
@@ -22,26 +31,35 @@
      "upd": true
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "UK business secretary rejects calls for new law regulating AI",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "tech",
      "e": "💻",
-     "t": "OpenAI and Anthropic speed up safeguards after finding encryption weaknesses",
-     "n": 3,
+     "t": "OpenAI and Anthropic report encryption weaknesses to NSA, speed up safeguards",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "CIA chief confirms Alice Huang's ties to Chinese intelligence",
+     "n": 3,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Jesse Eisenberg calls unnamed co-star a 'complete blowhard'",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/06/jesse-eisenberg-says-mystery-actor-is-the-worst/"
+    },
+    {
      "c": "tech",
      "e": "💻",
-     "t": "Transcript shows Jensen Huang answered 'I don't recall' 138 times",
+     "t": "Transcript shows Jensen Huang said 'I don't recall' 138 times in testimony",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
@@ -50,7 +68,7 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "NYSE and Nasdaq begin 23-hour trading five days a week",
+     "t": "NYSE and Nasdaq launch 23-hour, five-day trading starting this Sunday",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
@@ -58,10 +76,18 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Independent commission publishes 958-page judgment on Man City financial breaches",
+     "t": "Man City judgment says highest club level knew of sham contracts",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Arsenal and Tottenham draw 1-1 in Premier League north London derby",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
@@ -72,17 +98,9 @@
      "u": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Tottenham and Arsenal draw 1-1 in Premier League north London derby",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "world",
      "e": "🌍",
-     "t": "Barrow wins third term in tight Gambian presidential election",
+     "t": "Gambian president Adama Barrow wins third term in tight election",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
@@ -96,34 +114,25 @@
      "u": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "CIA director confirms Alice Huang's ties to Chinese intelligence",
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Business secretary rejects new AI regulation law",
      "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
-     "upd": true
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Modder breaks into GTA 6 zombie minigame, revealing a detailed city",
+     "t": "Players break into GTA 6's zombie minigame outside its intended boundaries",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame"
     },
     {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Thief: The Dark Project Remaster makes surgical quality-of-life changes to levels",
-     "n": 2,
-     "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/"
-    },
-    {
      "c": "celeb",
      "e": "💅",
-     "t": "Brooks Nader wears sheer braless dress at Miami Art Basel event",
+     "t": "Brooks Nader wears sheer braless dress at Miami Art Basel",
      "n": 2,
      "s": "TMZ",
      "u": "https://www.tmz.com/2026/12/06/brooks-nader-looks-sexy-in-sheer-dress/"
@@ -139,7 +148,7 @@
     {
      "c": "music",
      "e": "🎵",
-     "t": "Trump posthumously pardons jazz great Billie Holiday",
+     "t": "Trump posthumously pardons jazz singer Billie Holiday",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday"
@@ -147,7 +156,15 @@
     {
      "c": "tv",
      "e": "📺",
-     "t": "BBC licence fee decision looms amid criticism of funding proposals",
+     "t": "Garner, Boyle star as FTX founders in drama The Altruists",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/tv-and-radio/2026/nov/19/the-altruists-review-anthony-boyle-julia-garner"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Criticism grows over BBC funding proposal as licence fee decision nears",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
@@ -155,7 +172,7 @@
     {
      "c": "health",
      "e": "🩺",
-     "t": "NHS trust dismisses heart surgeon linked to seven patient deaths",
+     "t": "NHS trust sacks heart surgeon linked to seven patient deaths",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
@@ -163,7 +180,7 @@
     {
      "c": "climate",
      "e": "🌱",
-     "t": "2026 weather described as extraordinary, with severe storms, drought and heatwaves",
+     "t": "2026 brings storms, drought, wildfires and heatwaves; UK temperatures above normal",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss"
@@ -171,7 +188,7 @@
     {
      "c": "sci",
      "e": "🔬",
-     "t": "Gaia data shows possible evidence for contested Proxima c planet",
+     "t": "Gaia data may show a contested planet orbiting Proxima Centauri",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
@@ -180,7 +197,7 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "Militants kill eight hostages at Pakistan mining project in Balochistan",
+     "t": "Militants kill eight hostages in attack on Pakistan mining project",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
@@ -188,7 +205,7 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "UAE withdraws from Sudan Quad as UK weighs veto on UN candidate",
+     "t": "UAE quits Sudan alliance as UK blocks its UN chief candidate",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
