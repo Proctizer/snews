@@ -1,88 +1,104 @@
 {
- "updated": "2026-12-07T13:02",
+ "updated": "2026-12-07T18:59",
  "days": [
   {
    "date": "2026-12-07",
    "headlines": [
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Pentagon says another US jet mistakenly downed F-16 near Hormuz",
-     "n": 4,
+     "c": "world",
+     "e": "🌍",
+     "t": "Eisenkot's coalition faces confidence vote within seven days to unseat Netanyahu",
+     "n": 5,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Jen Affleck gives birth to fourth baby amid divorce from Zac",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/06/jen-affleck-gives-birth/"
+     "c": "health",
+     "e": "🩺",
+     "t": "Marmot review finds England's health inequalities cost £100bn a year",
+     "n": 4,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Victoria Police close sexual assault investigation into Katy Perry",
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Le Pen joins Meloni at right-wing festival in Italy",
      "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/06/katy-perry-ruby-rose-sexual-assault-case-is-closed/"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "music",
-     "e": "🎵",
-     "t": "10cc drummer and music video director Kevin Godley dies aged 81",
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Two teens and a 12-year-old charged in New York subway killing",
      "n": 3,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/tributes-paid-10cc-legend-music-video-pioneer-kevin-godley-dies-aged-81-3977958"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Supreme court hears case on parental rights over runaway trans youth",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "US government seeks closer ties with AI firms after encryption flaw reports",
+     "t": "US government seeks closer ties with OpenAI and Anthropic over security risks",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Wall Street begins 23-hour, five-day trading on NYSE and Nasdaq",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "German car orders fall nearly 8% in October as Ford ends Cologne production",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Hospitals must end corridor care within two years, health secretary says",
+     "t": "UK to provide Ukraine with more Storm Shadow missiles",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Counter-terrorism police return to Didcot barracks after more suspicious items found",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Hospitals given two years to end corridor care",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Row erupts over last-minute amendment to Hillsborough Law bill",
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Pentagon says friendly fire by US aircraft downed F-16 near Hormuz",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Bomb squad called to Oxfordshire barracks over suspicious package",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Bethesda flies terminally ill Elder Scrolls fan to play early Sentinel build",
+     "t": "Bethesda flies terminally ill Elder Scrolls fan to play Sentinel build",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel"
@@ -90,31 +106,47 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Adrienne Maloof's brother Phillip Maloof dies at 59 after pancreatic cancer",
+     "t": "Miley Cyrus and Maxx Morando seen together first time since wedding",
      "n": 2,
      "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/06/phillip-maloof-dead/"
+     "u": "https://www.tmz.com/2026/12/07/miley-cyrus-and-maxx-morando-seen-after-wedding/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Paris Hilton reveals makeover of $63M mansion bought after LA wildfires",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://nypost.com/2026/12/07/real-estate/paris-hilton-reveals-makeover-of-63m-mansion/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Golden Globe nominations announced for 84th annual ceremony",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://pagesix.com/video/golden-globes-nominations-2027-biggest-surprises-and-snubs/"
     },
     {
      "c": "music",
      "e": "🎵",
-     "t": "Tiffany Day discusses her music and instincts in NME cover story",
+     "t": "Celine Dion to headline three nights at BST Hyde Park",
      "n": 2,
      "s": "NME",
-     "u": "https://www.nme.com/news/music/tiffany-day-nme-the-cover-playlist-3977940"
+     "u": "https://www.nme.com/news/music/celine-dion-adds-show-first-ever-artist-headline-three-nights-bst-hyde-park-3978018"
     },
     {
-     "c": "health",
-     "e": "🩺",
-     "t": "Health inequalities in England cost £100bn a year, Marmot review finds",
+     "c": "music",
+     "e": "🎵",
+     "t": "10cc co-founder Kevin Godley dies aged 81",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review"
+     "u": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-tribute-10cc-duran-duran"
     },
     {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Otters return to rivers after 50 years, environmental body says",
+     "c": "sci",
+     "e": "🔬",
+     "t": "Otters returning to Welsh rivers after 50 years, environmental body says",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss"
@@ -122,16 +154,16 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "Jensen Huang says AI chips were smuggled into China at Senate hearing",
+     "t": "Huang tells Senate hearing AI chips were smuggled into China",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "Tesla and SpaceX end merger talks over valuation disagreement",
+     "t": "Tesla and SpaceX end $3.5 trillion merger talks over valuation",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
@@ -139,27 +171,28 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Commission's 958-page verdict finds disguised funding and unreliable witnesses at Man City",
+     "t": "Football regulator to assess named Man City executives after commission report",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Fury and Joshua prepare to meet in Cardiff",
+     "t": "Regulators approve Bezos-led consortium's 38% stake in Liverpool",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Harry Kane among six shortlisted for BBC Sports Personality of the Year",
+     "c": "world",
+     "e": "🌍",
+     "t": "Pilot who dropped Havana leaflets reported missing after Florida crash",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+     "upd": true
     }
    ]
   },
