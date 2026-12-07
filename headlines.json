@@ -1,6 +1,135 @@
 {
- "updated": "2026-12-06T19:50",
+ "updated": "2026-12-07T07:23",
  "days": [
+  {
+   "date": "2026-12-07",
+   "headlines": [
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "23-hour US stock trading begins as NYSE and Nasdaq open",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Attorney General says no evidence Nvidia's Huang posed security risk",
+     "n": 3,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Hospitals in England to be ranked in league tables to end corridor care by 2028",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Pentagon says incorrect US targeting downed F-16 near Strait of Hormuz",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Jen Affleck gives birth to fourth baby amid divorce from Zac",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/06/jen-affleck-gives-birth/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Adrienne Maloof's brother Phillip Maloof dies at age 59",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/06/phillip-maloof-dead/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Police close sexual assault investigation into Katy Perry",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/06/katy-perry-ruby-rose-sexual-assault-case-is-closed/"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Skydance and Mediawan sign five-year international scripted production deal",
+     "n": 2,
+     "s": "Variety",
+     "u": "https://variety.com/2026/film/global/mediawan-boss-pierre-antoine-capton-skydance-deal-1236967172/"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Health inequalities in England cost £100bn a year, Marmot review finds",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "UK and global 2026 weather featured storms, drought, wildfires and heatwaves",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "UK business secretary rejects new AI law as protesters march for regulation",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Judd Trump beats Wu Yize 10-6 to win UK Championship",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Max Verstappen wins Abu Dhabi Grand Prix, final race of F1 season",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "England drawn with Sweden, Romania and Belarus for Euro 2028 qualifying",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Eisenkot says he is ready to form Israeli government",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "headlines": [
