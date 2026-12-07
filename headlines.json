@@ -1,75 +1,107 @@
 {
- "updated": "2026-12-07T07:23",
+ "updated": "2026-12-07T13:02",
  "days": [
   {
    "date": "2026-12-07",
    "headlines": [
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "23-hour US stock trading begins as NYSE and Nasdaq open",
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Pentagon says another US jet mistakenly downed F-16 near Hormuz",
      "n": 4,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Attorney General says no evidence Nvidia's Huang posed security risk",
-     "n": 3,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
-     "upd": true
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Hospitals in England to be ranked in league tables to end corridor care by 2028",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Pentagon says incorrect US targeting downed F-16 near Strait of Hormuz",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+     "u": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "celeb",
      "e": "💅",
      "t": "Jen Affleck gives birth to fourth baby amid divorce from Zac",
-     "n": 2,
+     "n": 3,
      "s": "TMZ",
      "u": "https://www.tmz.com/2026/12/06/jen-affleck-gives-birth/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Adrienne Maloof's brother Phillip Maloof dies at age 59",
+     "t": "Victoria Police close sexual assault investigation into Katy Perry",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/06/katy-perry-ruby-rose-sexual-assault-case-is-closed/"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "10cc drummer and music video director Kevin Godley dies aged 81",
+     "n": 3,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/tributes-paid-10cc-legend-music-video-pioneer-kevin-godley-dies-aged-81-3977958"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "US government seeks closer ties with AI firms after encryption flaw reports",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Wall Street begins 23-hour, five-day trading on NYSE and Nasdaq",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Hospitals must end corridor care within two years, health secretary says",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Row erupts over last-minute amendment to Hillsborough Law bill",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Bomb squad called to Oxfordshire barracks over suspicious package",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Bethesda flies terminally ill Elder Scrolls fan to play early Sentinel build",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Adrienne Maloof's brother Phillip Maloof dies at 59 after pancreatic cancer",
      "n": 2,
      "s": "TMZ",
      "u": "https://www.tmz.com/2026/12/06/phillip-maloof-dead/"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Police close sexual assault investigation into Katy Perry",
+     "c": "music",
+     "e": "🎵",
+     "t": "Tiffany Day discusses her music and instincts in NME cover story",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/06/katy-perry-ruby-rose-sexual-assault-case-is-closed/"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Skydance and Mediawan sign five-year international scripted production deal",
-     "n": 2,
-     "s": "Variety",
-     "u": "https://variety.com/2026/film/global/mediawan-boss-pierre-antoine-capton-skydance-deal-1236967172/"
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/tiffany-day-nme-the-cover-playlist-3977940"
     },
     {
      "c": "health",
@@ -80,53 +112,54 @@
      "u": "https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review"
     },
     {
-     "c": "sci",
-     "e": "🔬",
-     "t": "UK and global 2026 weather featured storms, drought, wildfires and heatwaves",
+     "c": "climate",
+     "e": "🌱",
+     "t": "Otters return to rivers after 50 years, environmental body says",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "UK business secretary rejects new AI law as protesters march for regulation",
+     "t": "Jensen Huang says AI chips were smuggled into China at Senate hearing",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Tesla and SpaceX end merger talks over valuation disagreement",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+     "u": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Judd Trump beats Wu Yize 10-6 to win UK Championship",
+     "t": "Commission's 958-page verdict finds disguised funding and unreliable witnesses at Man City",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Max Verstappen wins Abu Dhabi Grand Prix, final race of F1 season",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "England drawn with Sweden, Romania and Belarus for Euro 2028 qualifying",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Eisenkot says he is ready to form Israeli government",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
      "upd": true
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Fury and Joshua prepare to meet in Cardiff",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Harry Kane among six shortlisted for BBC Sports Personality of the Year",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
