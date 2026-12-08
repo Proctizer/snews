@@ -1,73 +1,101 @@
 {
- "updated": "2026-12-08T07:05",
+ "updated": "2026-12-08T13:07",
  "days": [
   {
    "date": "2026-12-08",
    "headlines": [
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "Golden Globe nominations announced, with The Odyssey leading the film categories",
-     "n": 5,
-     "s": "Deadline",
-     "u": "https://deadline.com/2026/12/emmy-rossum-furious-golden-globe-nomination-season-2-script-1237243261/"
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Far-right AfD's Siegmund elected Saxony-Anhalt premier with cross-party votes",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "GK Barry and Ella Rutherford announce split, remove each other online",
+     "n": 4,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16353199/GK-Barry-removes-ex-Ella-Rutherford-TikTok-pair-unfollow-bitter-split-evil-social-media.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "White House spends $300m TikTok settlement on Trump's DC projects",
-     "n": 4,
+     "t": "Supreme Court to hear Arizona voter purge and ID law case",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "White House uses $300m settlement funds for Trump's DC projects",
+     "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Tesla and SpaceX end merger talks over valuation disagreement",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+     "c": "celeb",
+     "e": "💅",
+     "t": "Anya Taylor-Joy and Zendaya attend Dune: Part Three Paris premiere",
+     "n": 3,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16353123/Anya-Taylor-Joy-ditches-blood-splattered-gown.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Two teens indicted for murder over NYC subway killing of chef Liang Jie Cai",
+     "c": "health",
+     "e": "🩺",
+     "t": "Hospitals given two years to end corridor care, health secretary says",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Nasa releases first images from Nancy Grace Roman space telescope",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "Nvidia flags material weaknesses in financial controls tied to Huang affair",
+     "t": "UK to ban under-16s from social media from May",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Fury and Joshua fight in Cardiff on Friday night",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Vincent Bolloré slapped by bystander as he enters Paris corruption trial",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cklyldl3vz6do?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Police probe Oxfordshire barracks package similar to Northern Ireland devices",
+     "t": "Girl injured in Southport attack awarded George Cross for bravery",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "NHS to name hospitals with worst corridor care as performance measure",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Trump threatens to halt Ukraine aid and withdraw troops over shutdown",
+     "t": "Trump threatens Ukraine aid and troop withdrawal if government shuts down",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
@@ -75,7 +103,7 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "EA's Iron Man Steam page says generative AI 'may have' been used",
+     "t": "EA's Iron Man Steam page again says game 'may have' used generative AI",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man"
@@ -83,95 +111,112 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Blizzard confirms no BlizzCon event in 2027",
+     "t": "Blizzard confirms no BlizzCon event in 2027, next held November 2028",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Mariah Carey to perform national anthem at Super Bowl LXI",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/07/mariah-carey-singing-national-anthem-at-super-bowl/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "GK Barry and Ella Rutherford split after two years together",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16352099/GK-Barry-splits-footballer-girlfriend-Ella-Rutherford-relationship.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Avengers: Doomsday premieres in London with Florence Pugh and Robert Downey Jr",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16351855/Florence-Pugh-stuns-sheer-lace-gown-star-Vanessa-Kirby-lead-star-studded-arrivals-Avengers-Doomsday-premiere.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "climate",
-     "e": "🌱",
-     "t": "France expels Swedish climate academic Andreas Malm after arrest",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Nintendo Wii marks 20th anniversary with retrospectives on its legacy",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication"
+     "u": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Fire engulfs James Taylor's Massachusetts home",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/07/james-taylor-massachusetts-home-fire/"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Minister confirms household levy considered for BBC funding",
+     "n": 2,
+     "s": "Deadline",
+     "u": "https://deadline.com/2026/12/bbc-matt-brittin-address-staff-anxiety-over-funding-1237244024/",
+     "upd": true
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "The Odyssey leads Golden Globe nominations; The Beef tops TV categories",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "NewJeans to return as duo Haerin and Hyein with new album",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Ofsted to pause school inspections during Sats and the week before Christmas",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sci",
      "e": "🔬",
-     "t": "BBC investigation finds AI gave step-by-step pipe bomb instructions",
+     "t": "Wargame finds Europe and US unprepared for Atlantic current collapse",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/audio/2026/dec/08/world-leaders-wargamed-climate-breakdown-are-we-prepared-podcast"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "AI gave BBC step-by-step instructions to build a pipe bomb",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Nasa releases first images from its Nancy Grace Roman telescope",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html"
-    },
-    {
      "c": "tech",
      "e": "💻",
-     "t": "UK to ban social media for under-16s from May",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "UK business secretary rejects new law to regulate AI",
+     "t": "New York Times sues Musk's SpaceX over Grok copyright infringement",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+     "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Tesla and SpaceX call off merger talks over valuation disagreement",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Heather Knight retires from all cricket, including the Women's Big Bash League",
+     "t": "Declan Rice signs new Arsenal contract committing him until 2031",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Man Utd drawn away to Chelsea in FA Cup third round",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Vietnam unveils plans for 86-storey Trump Tower in Hanoi",
+     "t": "Ethiopian athlete Firehiwot Gesese found dead; husband named as suspect",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Vietnam unveils plans for $919 million Trump Tower in Hanoi",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
