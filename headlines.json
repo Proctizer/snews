@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:07",
+ "updated": "2026-12-08T18:53",
  "days": [
   {
    "date": "2026-12-08",
@@ -7,47 +7,65 @@
     {
      "c": "eu",
      "e": "🇪🇺",
-     "t": "Far-right AfD's Siegmund elected Saxony-Anhalt premier with cross-party votes",
-     "n": 4,
+     "t": "Far-right AfD takes power in Saxony-Anhalt, first German state since WWII",
+     "n": 8,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Supreme Court weighs Arizona law requiring proof of citizenship to vote",
+     "n": 7,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Ocasio-Cortez announces Senate run to succeed Schumer in 2028",
+     "n": 6,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "c": "celeb",
      "e": "💅",
-     "t": "GK Barry and Ella Rutherford announce split, remove each other online",
+     "t": "Pink files for divorce from Carey Hart after 20 years",
      "n": 4,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16353199/GK-Barry-removes-ex-Ella-Rutherford-TikTok-pair-unfollow-bitter-split-evil-social-media.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/08/pink-files-for-divorce-from-carey-hart/",
+     "upd": true
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Fury and Joshua trade knockout predictions ahead of Cardiff fight on Friday",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Supreme Court to hear Arizona voter purge and ID law case",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "White House uses $300m settlement funds for Trump's DC projects",
+     "t": "Charges upgraded to murder against teens in NYC subway killing",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Anya Taylor-Joy and Zendaya attend Dune: Part Three Paris premiere",
+     "c": "tv",
+     "e": "📺",
+     "t": "Golden Globe nominations announced; The Odyssey leads with most nominations",
      "n": 3,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16353123/Anya-Taylor-Joy-ditches-blood-splattered-gown.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/film/2026/dec/07/golden-globes-2027-full-list-of-nominations"
     },
     {
      "c": "health",
      "e": "🩺",
-     "t": "Hospitals given two years to end corridor care, health secretary says",
+     "t": "Hospitals to end corridor care within two years; worst offenders named",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
@@ -55,7 +73,7 @@
     {
      "c": "sci",
      "e": "🔬",
-     "t": "Nasa releases first images from Nancy Grace Roman space telescope",
+     "t": "NASA releases first images from Nancy Grace Roman space telescope",
      "n": 3,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope"
@@ -63,120 +81,128 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "UK to ban under-16s from social media from May",
+     "t": "Microsoft's Brad Smith warns humanity has lost control of AI",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Fury and Joshua fight in Cardiff on Friday night",
+     "c": "biz",
+     "e": "📈",
+     "t": "US charges executive with diverting Nvidia chips to China via Megaspeed",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Vincent Bolloré slapped by bystander as he enters Paris corruption trial",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/cklyldl3vz6do?at_medium=RSS&at_campaign=rss"
+     "c": "world",
+     "e": "🌍",
+     "t": "Eisenkot reaches coalition deal with ultra-Orthodox party in Israel",
+     "n": 3,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+     "upd": true
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Girl injured in Southport attack awarded George Cross for bravery",
+     "t": "Boy, 14, found guilty of murdering schoolgirl Lilly Jones in Wales",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump threatens Ukraine aid and troop withdrawal if government shuts down",
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "NCA identifies hundreds of global online abuse networks; 55 arrests made",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "EA's Iron Man Steam page again says game 'may have' used generative AI",
+     "t": "Valve disables Portal 2 co-op matchmaking after reported Source engine exploit",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man"
+     "u": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Blizzard confirms no BlizzCon event in 2027, next held November 2028",
+     "t": "Leaked screenshots show purported Star Wars KOTOR remake ahead of reveal",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard"
+     "u": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Nintendo Wii marks 20th anniversary with retrospectives on its legacy",
+     "t": "Onimusha: Way of the Sword surpasses 2 million sales",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20"
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Fire engulfs James Taylor's Massachusetts home",
+     "t": "Comic book writer Frank Miller dies at 69",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/07/james-taylor-massachusetts-home-fire/"
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/08/celebrity-news/frank-miller-comic-book-icon-behind-batman-dark-knight-returns-and-daredevil-born-again-dies-at-69/"
     },
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "Minister confirms household levy considered for BBC funding",
+     "c": "celeb",
+     "e": "💅",
+     "t": "Lauren Laverne to step down as Desert Island Discs host",
      "n": 2,
-     "s": "Deadline",
-     "u": "https://deadline.com/2026/12/bbc-matt-brittin-address-staff-anxiety-over-funding-1237244024/",
-     "upd": true
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16353987/Lauren-Laverne-announces-stepping-host-Radio-4s-Desert-Island-Discs-just-months-revealing-rare-blood-bone-marrow-disorder-diagnosis.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "The Odyssey leads Golden Globe nominations; The Beef tops TV categories",
+     "c": "music",
+     "e": "🎵",
+     "t": "TRNSMT festival in Glasgow will not return, organisers confirm",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "NewJeans to return as duo Haerin and Hyein with new album",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss"
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/trnsmt-festival-announces-that-it-will-not-return-3978118"
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Ofsted to pause school inspections during Sats and the week before Christmas",
+     "t": "Government to ban under-16s from social media platforms from May",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Ofsted to pause school inspections during Sats and week before Christmas",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Wargame finds Europe and US unprepared for Atlantic current collapse",
+     "c": "climate",
+     "e": "🌱",
+     "t": "Otters return to Welsh rivers after 50 years, environmental body says",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/science/audio/2026/dec/08/world-leaders-wargamed-climate-breakdown-are-we-prepared-podcast"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sci",
      "e": "🔬",
-     "t": "AI gave BBC step-by-step instructions to build a pipe bomb",
+     "t": "Wargame of Atlantic current collapse finds Europe and US unprepared",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "BBC investigation finds AI gave step-by-step pipe bomb instructions",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss"
@@ -184,42 +210,34 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "New York Times sues Musk's SpaceX over Grok copyright infringement",
+     "t": "Nvidia shares fall and filing delayed over Huang's undisclosed affair",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Tories pledge to scrap stamp duty on shares for most companies",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "New York Times sues Elon Musk's SpaceX AI unit for copyright infringement",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Tesla and SpaceX call off merger talks over valuation disagreement",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Declan Rice signs new Arsenal contract committing him until 2031",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "world",
      "e": "🌍",
-     "t": "Ethiopian athlete Firehiwot Gesese found dead; husband named as suspect",
+     "t": "Ethiopian athlete Firehiwot Gesese found dead at home; husband named suspect",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Vietnam unveils plans for $919 million Trump Tower in Hanoi",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
     }
    ]
   },
