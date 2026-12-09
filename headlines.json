@@ -1,6 +1,230 @@
 {
- "updated": "2026-12-08T18:53",
+ "updated": "2026-12-09T07:35",
  "days": [
+  {
+   "date": "2026-12-09",
+   "headlines": [
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "UK under-16s to be banned from social media from May",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "GK Barry and Ella Rutherford split after two years together",
+     "n": 3,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16355173/GK-Barry-Ella-Rutherford-relationship-podcast-split.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Nvidia CEO Jensen Huang faces bipartisan Senate grilling over his affairs",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/culture/2026/dec/08/jon-stewart-jensen-huang-nvidia-trump"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Microsoft calls for US AI safety laws to pass by July 2027",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Anthropic bans Claude use for cracking encryption systems",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "US charges three people over Nvidia chip diversion to China via Megaspeed",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "AfD's Ulrich Siegmund elected Saxony-Anhalt leader, first far-right premier since 1945",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Pentagon may pull troops from Europe and halt Ukraine aid if US shuts down",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "MPs approve initial £3bn to begin revamp of Parliament",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Spending watchdog warns 44,000 students at universities facing possible closure",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Advertising watchdog bans misleading TikTok ads for AI revision tools",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Steven Cheung to step down as Trump's White House communications director",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Senate rejects motion to block Trump nuclear technology deal with Saudi Arabia",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "House committee report finds CIA downplayed Havana syndrome medical findings",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Back 4 Blood 2 appears on SteamDB ahead of a closed beta test",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Nintendo Wii marks 20th anniversary with retrospectives on its legacy",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Roman Kemp secretly marries girlfriend Carmen Gaggero in low-key ceremony",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16355079/Roman-Kemp-secretly-marries-girlfriend-Carmen-Gaggero-handful-guests-beautiful-speech-dad-Martin.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Teri Hatcher says she can't support Dean Cain over his politics",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/08/teri-hatcher-disagrees-with-dean-cain-politics/"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Only Murders in the Building moves to London with new cast",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Comic book writer Frank Miller dies at age 69",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Taylor Swift makes surprise appearance at Academy and Chanel luncheon",
+     "n": 2,
+     "s": "Variety",
+     "u": "https://variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465/"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "CDC urged to use state tallies in measles death count",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Casey review of England's adult social care published",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Climate Change Committee says Scotland's progress on extreme weather is too slow",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "India to release bulk whisky held in trade tariff row",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Barcelona beat Manchester City in Champions League as Raphinha scores",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Man Utd and RB Leipzig draw 0-0 in Champions League at Old Trafford",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "headlines": [
