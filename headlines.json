@@ -1,65 +1,58 @@
 {
- "updated": "2026-12-09T13:22",
+ "updated": "2026-12-09T18:53",
  "days": [
   {
    "date": "2026-12-09",
    "headlines": [
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Supreme Court to hear challenge to Trump's third-country deportation policy",
-     "n": 5,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation"
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "Late-night shows mock Nvidia CEO Jensen Huang's Senate hearing",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/culture/2026/dec/08/jon-stewart-jensen-huang-nvidia-trump"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "UK to ban under-16s from social media from May",
-     "n": 3,
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Merz threatens to expel party members who helped AfD win Saxony-Anhalt",
+     "n": 7,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Woolworths and Australia Post hit by suspected cyber-attacks",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Anthropic bans Claude use for cracking encryption systems",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Pentagon prepares troop pullout from Europe if US shutdown occurs",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Supreme Court hears arguments on Trump's third-country deportation policy",
+     "n": 6,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations"
     },
     {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Zelenskyy warns UK Russia will target financial markets during visit",
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Authorities warn BBC levy on council tax could increase non-payment",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Fed expected to raise rates as Trump aide Natalie Harp urged cuts",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Michael Bishop, brother-in-law of Hannah Berner, dies in NYC train accident",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/09/hannah-berners-brother-in-law-death-was-accident/"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Andrew Tate charged with four sexual activity offences involving a child",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
@@ -70,57 +63,17 @@
      "u": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Three teenagers charged with murder over bus brick death",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "National Audit Office warns 44,000 students at risk of university closure",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "CIA downplayed Havana syndrome findings, House committee report finds",
+     "t": "Batman and Daredevil comic writer Frank Miller dies at 69",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump aide Natalie Harp reportedly urged Fed officials to cut interest rates",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates"
+     "u": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Back 4 Blood 2 appears on SteamDB ahead of a closed beta",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "South of Midnight is getting a TV adaptation from Higher Ground Productions",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Nintendo Wii marks its 20th anniversary, with reflections from players and critics",
+     "t": "Nintendo Wii turns 20, with developers and players reflecting on its legacy",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20"
@@ -128,39 +81,23 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "GK Barry and Ella Rutherford announce split after two years together",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16355173/GK-Barry-Ella-Rutherford-relationship-podcast-split.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Teri Hatcher says she can't support Dean Cain over his politics",
+     "t": "Teen charged with murder of Jacky Liang after subway beating",
      "n": 2,
      "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/08/teri-hatcher-disagrees-with-dean-cain-politics/"
+     "u": "https://www.tmz.com/2026/12/09/jacky-liangs-accused-killer-rap-sheet-revealed/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Roman Kemp quietly marries girlfriend Carmen Gaggero over the summer",
+     "t": "Michael Douglas says late father Kirk flirted with Catherine Zeta-Jones",
      "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16355079/Roman-Kemp-secretly-marries-girlfriend-Carmen-Gaggero-handful-guests-beautiful-speech-dad-Martin.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "NewJeans to release 2027 album as duo after label dispute",
-     "n": 2,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/newjeans-confirm-new-album-is-coming-in-2027-3978283"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/09/michael-douglas-dad-would-flirt-with-catherine-zeta-jones/"
     },
     {
      "c": "tv",
      "e": "📺",
-     "t": "Only Murders in the Building relocates to London for new season",
+     "t": "Only Murders in the Building moves to London for its new season",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
@@ -168,40 +105,23 @@
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Comic book author Frank Miller dies at 69",
+     "t": "Avengers: Doomsday directors and stars urge fans to avoid spoilers",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Documentary Tutu, on Desmond Tutu's anti-apartheid struggle, reviewed as revealing portrait",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/film/2026/dec/09/tutu-review-absorbing-and-revealing-portrait-of-anti-apartheid-heros-long-struggle"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Avengers: Doomsday stars and directors urge fans not to spoil film",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Ofsted to overhaul school inspections after unions criticise the system",
+     "t": "Audit office says 44,000 students at risk as universities may collapse",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "health",
      "e": "🩺",
-     "t": "CDC urged to use state tallies in measles death count",
+     "t": "US epidemiologists propose a definition for counting measles deaths",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths"
@@ -209,15 +129,56 @@
     {
      "c": "health",
      "e": "🩺",
-     "t": "Casey review of adult social care in England published",
+     "t": "Casey report on adult social care in England calls for urgent reform",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Climate Change Committee says Scotland's climate risk is outpacing preparedness",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Elephant carcass reveals early human ancestors butchered meat with stone tools",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Anthropic bans use of Claude chatbot to crack encryption systems",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Woolworths and Australia Post hit by suspected cyber-attacks",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "c": "biz",
      "e": "📈",
-     "t": "JCB boss to face MPs over claims its diggers reached Russia",
+     "t": "Hargreaves Lansdown says hackers accessed client NI numbers and account data",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "JCB chief executive to face MPs over claims its equipment reached Russia",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
@@ -225,26 +186,27 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Pat Cummins booed by some fans at Perth Test against New Zealand",
+     "t": "Fury and Joshua news conference descends into chaos before Cardiff",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Christian Eriksen retires from professional football at 34",
+     "t": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "world",
-     "e": "🌍",
-     "t": "Iran declares public shutdown amid flu outbreak and gas shortages",
+     "c": "sport",
+     "e": "⚽",
+     "t": "England bowlers dismiss CSA XI for 52 in Durban warm-up",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
@@ -257,10 +219,10 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt state",
+     "t": "Iran declares one-day national shutdown over flu and energy crisis",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
