@@ -1,104 +1,136 @@
 {
- "updated": "2026-12-10T13:33",
+ "updated": "2026-12-10T19:11",
  "days": [
   {
    "date": "2026-12-10",
    "headlines": [
     {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Broadcaster Eamonn Holmes dies aged 67 after years of ill health",
+     "n": 6,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/10/celebrity-news/eamonn-holmes-dead-at-67-after-stroke-and-years-of-health-battles/"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "AfD's Ulrich Siegmund joins Merz-led meeting of Germany's 16 state leaders",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Met Office forecasts 2027 virtually certain to be world's hottest year",
+     "n": 5,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
+    },
+    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Nvidia cuts Jensen Huang's pay to $1, warns of possible fines",
-     "n": 4,
+     "t": "Judge rules Luigi Mangione must face state murder trial",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of possible fines",
+     "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "US attorney general seeks federal surge for New York subway crime",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
      "c": "celeb",
      "e": "💅",
-     "t": "Bethenny Frankel, The Ivy comment on Nicky Hilton lobster salad row",
-     "n": 4,
+     "t": "Nicky Hilton apologizes for comments about former nanny's lobster order",
+     "n": 3,
      "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/09/richard-irving-talks-viral-lobster-salad-nicky-hilton-nanny/"
+     "u": "https://www.tmz.com/2026/12/10/nicky-hilton-apologizes-for-nanny-lobster-salad-remarks/"
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Home Office bans all Eritrean nationals from visiting UK",
+     "c": "ent",
+     "e": "🎬",
+     "t": "Dune: Part Three cast and Robert Pattinson appear at London premiere",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Ofcom issues draft guidance on blocking under-16s from social media",
+     "t": "Ofcom publishes draft guidance for under-16 social media ban",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "health",
-     "e": "🩺",
-     "t": "Flu patients in England's hospitals hit highest level since 2021",
+     "c": "sport",
+     "e": "⚽",
+     "t": "Real Madrid beat Arsenal 4-2 in six-goal Champions League match at Emirates",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Met Office forecasts 2027 will be the world's hottest year on record",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Fed raises interest rates and signals further increases in 2027",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "EU summit meant to conclude budget talks abruptly cancelled",
+     "n": 2,
+     "s": "Euronews",
+     "u": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Every pregnant woman in England to get named midwifery team",
+     "t": "Home Office bans all Eritreans from visiting UK over migrant returns row",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Regulator says Royal Mail six-day delivery duty may need to change",
+     "t": "UK life expectancy reaches record high, with north-south divide widening",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Three men charged over 18 drug-facilitated sexual assault investigations in Scotland",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Trump administration removes American Bar Association as law school accreditor",
+     "t": "FBI names Trump honorary special agent at graduation ceremony",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor"
+     "u": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Microsoft Store listing leaks Star Wars KOTOR remake trailer and screenshots",
+     "t": "Control Resonant releases free Steam demo alongside major update",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Star Wars KOTOR remake trailer leaks via Microsoft Store listing",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
@@ -107,75 +139,58 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Twin Peaks video game in development with David Lynch estate",
+     "t": "Twin Peaks video game announced in partnership with Lynch estate",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/twin-peaks-the-game-announced"
     },
     {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "The Game Awards 2026 livestream airs with game reveals and awards",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements"
-    },
-    {
      "c": "celeb",
      "e": "💅",
-     "t": "JoJo Siwa and Chris Hughes split; video shows earlier cracks",
-     "n": 2,
-     "s": "The Sun",
-     "u": "https://www.thesun.co.uk/tvandshowbiz/41337042/jojo-siwa-chris-hughes-cracks-appeared-before-split/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Kim Kardashian responds to rumors she dated Travis Barker before Kourtney",
+     "t": "Victoria Beckham wears £96,000 outfit on date night with David Beckham",
      "n": 2,
      "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16358905/Kim-Kardashian-responds-rumors-fling-Travis-Barker.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Family of Celeste Rivas Hernandez drops wrongful death lawsuit against D4vd",
-     "n": 2,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/victims-family-drop-wrongful-death-lawsuit-against-d4vd-to-focus-solely-on-criminal-case-3978439"
+     "u": "https://www.dailymail.com/tvshowbiz/article-16359769/Victoria-Beckham-wears-94-000-outfit-date-night-David-shows-92-000-Herm-s-clutch-dress-heels-sunglasses-collection.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "tv",
      "e": "📺",
-     "t": "Dolly Alderton's Pride and Prejudice adaptation with Emma Corrin and Jack Lowden reviewed",
+     "t": "Pride and Prejudice TV adaptation reviewed, with Emma Corrin and Jack Lowden",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything"
     },
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "Authorities warn BBC levy on council tax could raise non-payment",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
      "c": "ent",
      "e": "🎬",
-     "t": "Dune: Part Three cast attends London premiere, Pattinson discusses Bond",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Turner Prize exhibition on display in Middlesbrough with four contenders",
+     "t": "Turner Prize four contenders shown at Middlesbrough exhibition",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Every pregnant woman in England to get a named midwifery team",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Flu patients in English hospitals reach highest level since 2021",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Kelvin wave and El Niño threaten California coast with flooding",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/10/california-kelvin-wave-el-nino-tides"
     },
     {
      "c": "tech",
@@ -188,7 +203,16 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "Survey finds more children using social platforms since Australia's ban",
+     "t": "At least 15 Australian companies report data breaches, including Bunnings",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Survey finds more children using Instagram and TikTok since Australia's ban",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
@@ -196,15 +220,31 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "UK awaits Andy Burnham's 10-year plan amid Thames Water concerns",
+     "t": "Fed raises US interest rates, signals further rises likely in 2027",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Gatwick plans £7bn expansion of both terminals and second runway",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Ofcom says Royal Mail's six-day delivery duty may need to change",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Ian Robertson, BBC rugby commentator, dies aged 81",
+     "t": "Former BBC rugby commentator Ian Robertson dies aged 81",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss"
@@ -212,15 +252,31 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Starc equals record; New Zealand hold Australia in Perth Test",
+     "t": "England players warned to stay vigilant after armed robbery near Umhlanga hotel",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "China secretly tried US seismologist Youlin Chen, his wife says",
+     "t": "Putin vows Ukraine war will continue until victory",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Colombian president says his helicopter was targeted in drone attack",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Wife says China secretly tried US seismologist Youlin Chen",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting"
