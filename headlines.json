@@ -1,40 +1,14 @@
 {
- "updated": "2026-12-11T07:35",
+ "updated": "2026-12-11T13:21",
  "days": [
   {
    "date": "2026-12-11",
    "headlines": [
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Fury weighs 17lb more than Joshua and refuses handshake at weigh-in",
-     "n": 6,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "House passes fourth war powers resolution to end Iran war, 213-208",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Nvidia says it will overhaul chip sales model amid smuggling concerns",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump signs order seeking harsher sentences for minors after subway killing",
-     "n": 3,
+     "t": "Mayor Mamdani apologizes for response to subway beating of chef",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
      "upd": true
@@ -42,57 +16,97 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Don McLean dies aged 81 after cardiac arrest",
-     "n": 3,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16361131/don-mclean-dead-81-american-pie-hit-cardiac-arrest.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Ray J accused of physical fight with girlfriend Shila on livestream",
-     "n": 3,
+     "t": "Justin Timberlake's new documentary addresses Super Bowl incident and Britney Spears",
+     "n": 4,
      "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/10/ray-j-confrontation-with-girlfriend-on-live-stream/"
+     "u": "https://www.tmz.com/2026/12/10/janet-jacksons-designer-says-justin-timberlake-lying-about-super-bowl/"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "NBC 100th anniversary event features Friends, ER, This Is Us stars",
+     "c": "music",
+     "e": "🎵",
+     "t": "Don McLean, singer of 'American Pie', dies aged 81",
      "n": 3,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/10/entertainment/friends-cast-sparks-uproar-after-skipping-out-on-nbc-100-tribute/"
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/tributes-paid-after-american-pie-legend-don-mclean-dies-aged-81-3978537"
     },
     {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Met Office says 2027 is virtually certain to be the hottest year on record",
+     "c": "tv",
+     "e": "📺",
+     "t": "TV presenter Eamonn Holmes dies aged 67",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Eisenkot becomes Israel's prime minister after ousting Netanyahu",
+     "t": "Parliament ousts Netanyahu; Eisenkot becomes Israel's prime minister",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "EU postpones budget talks to mid-January after Spain cannot approve deal",
+     "c": "world",
+     "e": "🌍",
+     "t": "Punch, viral macaque, dies at Japanese zoo aged 16 months",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "NHS Palantir data contract cost triples to £570m",
      "n": 2,
-     "s": "Euronews",
-     "u": "https://www.euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks",
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "BAE Systems awarded £3.9bn 10-year RAF Typhoon maintenance contract",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5m2lj1e89pwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Passport details of royals and ex-PMs reportedly exposed; government investigating",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Jensen Huang expresses regret, confirms past security clearances to House panel",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
      "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "House passes fourth war powers resolution to end Iran war, 213-208",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Resident Evil Veronica gets fall 2027 release date at The Game Awards",
+     "t": "GTA VI wins eight Game Awards, including Game of the Year",
+     "n": 2,
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Resident Evil Veronica gets autumn 2027 release date",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026"
@@ -100,60 +114,68 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "CD Projekt Red announces Night City Stories, a Cyberpunk anthology for Netflix",
+     "t": "Cyberpunk anthology Night City Stories announced for Netflix",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026"
     },
     {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "FromSoftware announces Armored Core Prisoner's Vigil for 2027",
+     "c": "celeb",
+     "e": "💅",
+     "t": "Katie Price says her terminally ill mother is in hospice care",
      "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16362065/Katie-Price-says-mum-Amy-hospice-end-life-care-terminal-lung-condition.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "TV presenter Eamonn Holmes dies aged 67",
+     "c": "celeb",
+     "e": "💅",
+     "t": "Milo Ventimiglia speaks out about ex Hayden Panettiere's death",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/10/hayden-panettieres-ex-milo-ventimiglia-speaks-out/"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Take That to receive BRITs Outstanding Contribution to Music award",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Grand Theft Auto VI wins Game of the Year at The Game Awards",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Robert Pattinson speaks publicly about playing James Bond for first time",
+     "t": "Robert Pattinson publicly discusses being cast as James Bond for the first time",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "health",
-     "e": "🩺",
-     "t": "Social media claims of mystery winter virus, not flu or Covid",
+     "c": "ent",
+     "e": "🎬",
+     "t": "MrBeast's Beast Games to film in Rome's Colosseum, sparking backlash",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/society/2026/dec/10/bad-cold-flu-covid-or-mystery-virus-why-are-so-many-britons-getting-sick"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "climate",
      "e": "🌱",
-     "t": "Heavy El Niño flooding hits California as new Kelvin wave approaches",
+     "t": "Heavy flooding and storms hit California as El Niño strengthens",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/10/california-kelvin-wave-el-nino-tides",
      "upd": true
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Met Office says 2027 is virtually certain to be the hottest year on record",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "tech",
@@ -164,17 +186,9 @@
      "u": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "tech",
-     "e": "💻",
-     "t": "UK urges Microsoft patch as Labour party confirms cyber incident",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "biz",
      "e": "📈",
-     "t": "UK economy shows no growth in October as services output falls",
+     "t": "UK economy shows no growth in October, weaker than expected",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
@@ -182,15 +196,23 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Sunderland lose to AC Milan at San Siro on Thursday",
+     "t": "Court throws out more than 500 rugby head-injury compensation claims",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Luke Littler and Luke Humphries' form dips before World Darts Championship",
+     "t": "New Zealand take first-innings lead over Australia in Perth Test",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Luke Littler and Luke Humphries enter World Darts Championship with uncertain form",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss"
@@ -198,18 +220,10 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "Canada to launch first foreign spy agency, Carney says",
+     "t": "Car bomb kills Ukrainian general Serhi Sirchenko in Kyiv",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "UK bans all Eritreans from visiting over deportation dispute",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
