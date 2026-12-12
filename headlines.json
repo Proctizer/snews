@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:00",
+ "updated": "2026-12-12T18:57",
  "days": [
   {
    "date": "2026-12-12",
@@ -7,49 +7,48 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "One killed in shooting at Milwaukee mosque, police say targeting Muslims",
-     "n": 6,
+     "t": "Gunman kills one in attack on Milwaukee mosque, police say",
+     "n": 5,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
     },
     {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Carles Puigdemont returns to Spain after nine years in exile",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "c": "sport",
      "e": "⚽",
-     "t": "Joshua outpoints Fury in Cardiff to become three-time heavyweight champion",
-     "n": 6,
+     "t": "Joshua outpoints Fury in Cardiff to win third heavyweight world title",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Senate passes funding bill to avert shutdown, sending it to Trump",
+     "c": "sport",
+     "e": "⚽",
+     "t": "Chelsea beat London City Lionesses 5-1 to move clear at WSL top",
      "n": 4,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham promises 'profound' change in 10-year plan",
+     "c": "celeb",
+     "e": "💅",
+     "t": "Die Hard actor Al Leong dies at 74 after stroke complications",
      "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Ex-BioWare developers say Exodus fills gap left by Mass Effect 5",
-     "n": 3,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/12/al-leong-dead/"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "Huang vows to overhaul Nvidia chip sales after lawmakers criticise testimony",
+     "t": "Nvidia's Huang vows to overhaul chip sales after angering lawmakers",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
@@ -58,55 +57,88 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "UK bans all Eritreans from visiting over refusal to take back migrants",
+     "t": "Blasts at Serbian explosives factory kill at least 11 and injure hundreds",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "UK bans all Eritreans from visiting after Eritrea refuses to take back migrants",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Belgian government collapses as king accepts PM De Wever's resignation",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+    },
+    {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Zarah Sultana quits Your Party, accusing its leaders of bullying",
+     "t": "Man detained over attempted kidnapping of three-year-old girl in Streatham",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Burnham says his 10-year plan will be set out next week",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Senate passes bill to avert government shutdown until March",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "BioShock remake announced for 2028, fourth game Memento Mori teased",
+     "t": "House House pulls Untitled Goose Game from Xbox store",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Franchise head confirms 2028 BioShock remake and teases fourth game",
      "n": 2,
      "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/"
+     "u": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Marlyne Barrett was divorcing her pastor husband when she died at 48",
+     "t": "Ariana Grande reveals rib popped out during Eternal Sunshine tour prep",
      "n": 2,
      "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/12/celebrity-news/new-details-of-chicago-med-star-marlyne-barretts-secret-divorce-from-pastor-revealed-following-her-death-at-48/"
+     "u": "https://pagesix.com/2026/12/12/entertainment/ariana-grande-details-gruesome-rib-popping-out-toll-from-eternal-sunshine-tour-preparation/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Kim Kardashian and North West go shopping in Switzerland",
+     "t": "Anya Taylor-Joy and Zendaya attend Dune: Part Three London premiere",
      "n": 2,
      "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16363427/Kim-Kardashian-North-West-St-Moritz-bakery.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Princess of Wales hosts Westminster Abbey carol service with Cate Blanchett",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16363133/Cate-Blanchett-husband-Andrew-Upton-public-appearance-two-years-dispelling-split-rumours-hold-hands-Christmas-carol-service-Westminster-Abbey.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "u": "https://www.dailymail.com/tvshowbiz/article-16364541/Zendaya-flaunts-abs-leather-jacket-skirt-Anya-Taylor-Joy-Timothee-Chalamet-Dune-Three-QA.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "music",
      "e": "🎵",
-     "t": "Gotye sues Doechii for $10 million over alleged unauthorised 'Anxiety' sample",
+     "t": "Gotye sues Doechii for $10 million over Anxiety sample",
      "n": 2,
      "s": "NME",
      "u": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685"
@@ -114,15 +146,7 @@
     {
      "c": "ent",
      "e": "🎬",
-     "t": "TV presenter Eamonn Holmes dies aged 67",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "GTA VI wins eight awards at The Game Awards 2026",
+     "t": "GTA 6 wins game of the year at 2026 Game Awards",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
@@ -130,7 +154,7 @@
     {
      "c": "climate",
      "e": "🌱",
-     "t": "Guardian readers raise over £100,000 for climate disaster charity appeal",
+     "t": "Guardian climate disaster appeal passes £100,000 in under a week",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate"
@@ -138,7 +162,7 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "Ryanair and Jet2 report data breaches affecting up to 575,000 passengers",
+     "t": "Ryanair and Jet2 report data breaches affecting over 575,000 passengers",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
@@ -146,23 +170,15 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "Security researcher exposes flaws in six countries' immigration systems",
+     "t": "Ethical hacker exposed flaws in six countries' immigration systems",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Former New York Public Radio CEO sues, alleging gender discrimination after firing",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html"
-    },
-    {
      "c": "sport",
      "e": "⚽",
-     "t": "Clayton sets Australia debut record aggregate of 209 in first Test",
+     "t": "Australia fight back in first Test against New Zealand",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss"
@@ -170,19 +186,10 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "Series of blasts at Serbian explosives plant kills at least seven",
+     "t": "Russia and Ukraine signal support for Trump-backed holiday ceasefire and prisoner swap",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Trump and Putin announce holiday ceasefire and Ukraine prisoner swap",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
