@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-11T19:08",
+ "updated": "2026-12-12T07:18",
  "days": [
+  {
+   "date": "2026-12-12",
+   "headlines": [
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "One killed, gunman dead in targeted attack on Milwaukee mosque",
+     "n": 11,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Justin Timberlake's docuseries revives Britney Spears breakup feud with cheating claims",
+     "n": 5,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/11/justin-timberlake-questioned-by-keke-palmer-over-britney-spears-breakup/"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Joshua beats Fury on points to become three-time heavyweight champion",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Burnham promises 'profound' change for struggling families in 10-year plan",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Senate passes short-term spending bill, averting government shutdown",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Don McLean, singer of American Pie, dies aged 81",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/music/2026/dec/11/don-mclean-death-american-pie-a-song-so-big-it-will-never-die"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Huang vows to overhaul Nvidia chip sales after lawmakers' anger",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Ethel Caterham, world's oldest person, dies aged 117",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "BioShock remake announced for 2028; fourth game Memento Mori teased",
+     "n": 2,
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Russell Brand takes £20-a-week laundry job in prison",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/11/celebrity-news/rapist-russell-brands-new-prison-job-sparks-fresh-fears-about-his-safety-behind-bars/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "RJ Mitte's mother shares final video message recorded before his death",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/11/rj-mitte-mom-shares-his-last-video/"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Eamonn Holmes dies aged 67 after stroke",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "GTA 6 wins eight Game Awards, including game of the year",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Gotye sues Doechii for $10 million over Anxiety sample",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Mystery winter virus claims spread as respiratory illnesses circulate in UK",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/society/2026/dec/10/bad-cold-flu-covid-or-mystery-virus-why-are-so-many-britons-getting-sick"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Ethical hacker exposes passport data flaws in six countries' immigration systems",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Former NY Public Radio CEO sues, alleging gender discrimination over firing",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Luke Littler beats Christian Kist 3-0 to open world title defence",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Trump and Putin announce temporary holiday ceasefire in Ukraine war",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "UK bans all Eritreans from visiting after dispute over migrant returns",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Punch, internet-famous macaque, dies aged one at Japanese zoo",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "headlines": [
@@ -1393,179 +1569,6 @@
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "headlines": [
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Newly released transcripts show Jensen Huang said 'I don't recall' 138 times",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump names UN ambassador Mike Waltz as White House press secretary",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Bitcoin falls to two-year low as encryption security fears grow",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Russia summons UK and French ambassadors over fake Burnham-Macron call claims",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "UK reveals youth visa places per EU country; France gets 15,000",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
-     "upd": true
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Hull mayor Luke Campbell quits Reform UK, citing press intrusion",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "US F-16 pilot rescued after jet crashes near Strait of Hormuz",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "PlayerUnknown Productions ceased operations in August, government filing shows",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-     "upd": true
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "TMZ confirms Taylor Swift bought viral sweatshirt years before wearing it",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/04/taylor-swift-viral-pregnancy-sweatshirt-purchased-years-ago/",
-     "upd": true
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Former police worker revealed as source of smear campaign against David Jason",
-     "n": 2,
-     "s": "The Sun",
-     "u": "https://www.thesun.co.uk/tvandshowbiz/41269655/sir-david-jason-innocent-paedophile-abuse-home/",
-     "upd": true
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "AJ Odudu and Joanna Page evicted from I'm A Celebrity in double eviction",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16346031/Im-Celebrity-fail-mention-Mariella-Frostrup-race-row-AJ-Odudu-pulled-TV-interviews.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Trump posthumously pardons jazz singer Billie Holiday",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Canada's House passes bill to speed major project approvals",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-     "upd": true
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "El Niño pushes anchovies out of reach, fuels extreme weather worldwide",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html"
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Nepal flood survivor still cannot return home 100 days later",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Anthropic investor Jaan Tallinn warns AI could cause human extinction",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "US stocks fall as Nvidia and tech shares drop",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "MPs warn of backlash against extending BBC licence fee to streamers",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Truck fire in Chinese highway tunnel kills 26 people",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "US Supreme Court declines to halt Fort Hood attacker's execution",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
