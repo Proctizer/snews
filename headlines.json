@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:18",
+ "updated": "2026-12-12T13:00",
  "days": [
   {
    "date": "2026-12-12",
@@ -7,74 +7,74 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "One killed, gunman dead in targeted attack on Milwaukee mosque",
-     "n": 11,
+     "t": "One killed in shooting at Milwaukee mosque, police say targeting Muslims",
+     "n": 6,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Justin Timberlake's docuseries revives Britney Spears breakup feud with cheating claims",
-     "n": 5,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/11/justin-timberlake-questioned-by-keke-palmer-over-britney-spears-breakup/"
-    },
-    {
      "c": "sport",
      "e": "⚽",
-     "t": "Joshua beats Fury on points to become three-time heavyweight champion",
-     "n": 5,
+     "t": "Joshua outpoints Fury in Cardiff to become three-time heavyweight champion",
+     "n": 6,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham promises 'profound' change for struggling families in 10-year plan",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Senate passes short-term spending bill, averting government shutdown",
-     "n": 3,
+     "t": "Senate passes funding bill to avert shutdown, sending it to Trump",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "music",
-     "e": "🎵",
-     "t": "Don McLean, singer of American Pie, dies aged 81",
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Burnham promises 'profound' change in 10-year plan",
      "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/11/don-mclean-death-american-pie-a-song-so-big-it-will-never-die"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Ex-BioWare developers say Exodus fills gap left by Mass Effect 5",
+     "n": 3,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "Huang vows to overhaul Nvidia chip sales after lawmakers' anger",
+     "t": "Huang vows to overhaul Nvidia chip sales after lawmakers criticise testimony",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
+     "c": "world",
+     "e": "🌍",
+     "t": "UK bans all Eritreans from visiting over refusal to take back migrants",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Ethel Caterham, world's oldest person, dies aged 117",
+     "t": "Zarah Sultana quits Your Party, accusing its leaders of bullying",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "BioShock remake announced for 2028; fourth game Memento Mori teased",
+     "t": "BioShock remake announced for 2028, fourth game Memento Mori teased",
      "n": 2,
      "s": "PC Gamer",
      "u": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/"
@@ -82,23 +82,39 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Russell Brand takes £20-a-week laundry job in prison",
+     "t": "Marlyne Barrett was divorcing her pastor husband when she died at 48",
      "n": 2,
      "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/11/celebrity-news/rapist-russell-brands-new-prison-job-sparks-fresh-fears-about-his-safety-behind-bars/"
+     "u": "https://pagesix.com/2026/12/12/celebrity-news/new-details-of-chicago-med-star-marlyne-barretts-secret-divorce-from-pastor-revealed-following-her-death-at-48/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "RJ Mitte's mother shares final video message recorded before his death",
+     "t": "Kim Kardashian and North West go shopping in Switzerland",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/11/rj-mitte-mom-shares-his-last-video/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16363427/Kim-Kardashian-North-West-St-Moritz-bakery.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Princess of Wales hosts Westminster Abbey carol service with Cate Blanchett",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16363133/Cate-Blanchett-husband-Andrew-Upton-public-appearance-two-years-dispelling-split-rumours-hold-hands-Christmas-carol-service-Westminster-Abbey.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Gotye sues Doechii for $10 million over alleged unauthorised 'Anxiety' sample",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Eamonn Holmes dies aged 67 after stroke",
+     "t": "TV presenter Eamonn Holmes dies aged 67",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss"
@@ -106,31 +122,31 @@
     {
      "c": "ent",
      "e": "🎬",
-     "t": "GTA 6 wins eight Game Awards, including game of the year",
+     "t": "GTA VI wins eight awards at The Game Awards 2026",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Gotye sues Doechii for $10 million over Anxiety sample",
+     "c": "climate",
+     "e": "🌱",
+     "t": "Guardian readers raise over £100,000 for climate disaster charity appeal",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
-    },
-    {
-     "c": "health",
-     "e": "🩺",
-     "t": "Mystery winter virus claims spread as respiratory illnesses circulate in UK",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/society/2026/dec/10/bad-cold-flu-covid-or-mystery-virus-why-are-so-many-britons-getting-sick"
+     "u": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "Ethical hacker exposes passport data flaws in six countries' immigration systems",
+     "t": "Ryanair and Jet2 report data breaches affecting up to 575,000 passengers",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Security researcher exposes flaws in six countries' immigration systems",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
@@ -138,7 +154,7 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "Former NY Public Radio CEO sues, alleging gender discrimination over firing",
+     "t": "Former New York Public Radio CEO sues, alleging gender discrimination after firing",
      "n": 2,
      "s": "NYT",
      "u": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html"
@@ -146,34 +162,27 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Luke Littler beats Christian Kist 3-0 to open world title defence",
+     "t": "Clayton sets Australia debut record aggregate of 209 in first Test",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Trump and Putin announce temporary holiday ceasefire in Ukraine war",
+     "t": "Series of blasts at Serbian explosives plant kills at least seven",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "UK bans all Eritreans from visiting after dispute over migrant returns",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Punch, internet-famous macaque, dies aged one at Japanese zoo",
+     "t": "Trump and Putin announce holiday ceasefire and Ukraine prisoner swap",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "upd": true
     }
    ]
   },
