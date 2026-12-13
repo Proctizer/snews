@@ -1,22 +1,29 @@
 {
- "updated": "2026-12-13T13:03",
+ "updated": "2026-12-13T18:59",
  "days": [
   {
    "date": "2026-12-13",
    "headlines": [
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Milwaukee mosque gunman fatally shot by armed bystander; attack targeted Muslims",
-     "n": 6,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "c": "celeb",
+     "e": "💅",
+     "t": "Journey drummer Deen Castronovo dies at 62 after collapsing at private event",
+     "n": 5,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/13/deen-castronovo-dead/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Actor Lee Majors dies at 87, known for The Six Million Dollar Man",
+     "n": 4,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/13/celebrity-news/lee-majors-tributes-pour-in-after-actors-death-at-87/"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Republicans win final two House seats in Louisiana runoffs, completing midterms",
+     "t": "Republicans win last two US House seats in Louisiana runoffs",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
@@ -24,81 +31,99 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Early 2028 presidential field takes shape across both parties",
+     "t": "Authorities say Milwaukee mosque shooter was motivated by anti-Muslim hostility",
      "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cjy5xd7173v7o?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Frankie Valli hospitalized at 92 and taken to Cedars-Sinai",
+     "t": "Lacey Turner withdraws from Strictly Come Dancing due to rib injury",
      "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/12/frankie-valli-hospitalized/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16366221/Strictlys-Lacey-Turner-suffered-suspected-broken-rib-dress-rehearsal-leading-doctors-advising-quit-competition-immediately.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "Robert De Niro hosts Saturday Night Live, mocking Trump in sketches",
-     "n": 3,
-     "s": "Deadline",
-     "u": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Man City and Chelsea draw 3-3 after Colwill own goal",
-     "n": 3,
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Palace warned foreign government about Andrew associate's North Korea dealings",
+     "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "world",
-     "e": "🌍",
-     "t": "Serbia factory blast toll rises to 13; sabotage not ruled out",
-     "n": 3,
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "BBC director general says council tax funding for BBC 'not great'",
+     "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Burnham's 10-year plan to include youth clubs, libraries and green spaces",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Jensen Huang tells lawmakers he was unsure he had security clearance",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "House House pulls Untitled Goose Game from Xbox, donates to BDS",
+     "t": "EVE Online data breach exposes player character names and identities",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
-     "upd": true
+     "u": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Killers guitarist's wife escapes burglary by jumping from second-floor window",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Sega asks fans to vote on classic series for 2027 spotlight",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/12/dave-keuning-wife-emilie-describes-burglary-escape/"
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Survivor contestant Jamie Newton dies at 45",
+     "c": "music",
+     "e": "🎵",
+     "t": "Wife of Killers guitarist jumps from window with baby during burglary",
      "n": 2,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/12/celebrity-news/survivor-guatemala-contestant-jamie-newton-dead-at-45/"
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/the-killers-dave-keuning-wife-jumps-window-with-baby-escape-armed-burglars-3978706"
     },
     {
      "c": "tv",
      "e": "📺",
-     "t": "BBC director-general seeks government answers on funding beyond next year",
+     "t": "JK Rowling skips Harry Potter series premiere, citing family reasons",
      "n": 2,
      "s": "Deadline",
-     "u": "https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/"
+     "u": "https://deadline.com/2026/12/jk-rowling-missing-harry-potter-premiere-family-trans-1237249082/"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Robert De Niro and Mick Jagger feature in Saturday Night Live Christmas episode",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/13/saturday-night-live-robert-de-niro-host-mick-jagger-cameo"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Gotye sues Doechii for $10 million over Anxiety sample",
+     "t": "Gotye sues Doechii for $10 million over uncleared Anxiety sample",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
@@ -106,7 +131,7 @@
     {
      "c": "sci",
      "e": "🔬",
-     "t": "Geminid meteor shower peaks tonight, with a dim moon aiding viewing",
+     "t": "Geminid meteor shower peaks tonight under mostly dark skies",
      "n": 2,
      "s": "NYT",
      "u": "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html"
@@ -114,50 +139,32 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "Premier Inn, Gumtree and Wizz Air also report data breaches",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Harry, Meghan and ex-PMs' passports exposed in immigration system breach",
+     "t": "Harry, Meghan and ex-PMs' passports appear exposed in immigration system breach",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Nvidia's Jensen Huang testifies to US lawmakers over chip smuggling to China",
+     "c": "sport",
+     "e": "⚽",
+     "t": "Connacht beat Exeter 28-19 to stay unbeaten in Champions Cup Pool Two",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Australia and New Zealand draw first Test in Perth",
+     "t": "BBC Sports Personality of the Year 2026 shortlist vote and awards night",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Beau Greaves beats James Wade 3-0 at PDC World Darts Championship",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/articles/cjn50l4e106xo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Canada, India agree to cut most tariffs in trade deal",
+     "t": "Canada and India agree to cut most bilateral tariffs in trade deal",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
@@ -165,10 +172,18 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "Thousands protest in Israel against new Eisenkot government",
+     "t": "Thousands protest Israel's new government as Netanyahu supporters clash with police",
      "n": 2,
      "s": "NYT",
      "u": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Australia marks one year since Bondi mass shooting",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html"
     }
    ]
   },
