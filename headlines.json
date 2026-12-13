@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:49",
+ "updated": "2026-12-13T13:03",
  "days": [
   {
    "date": "2026-12-13",
@@ -7,85 +7,77 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Police say Milwaukee mosque gunman was motivated by hostility against Muslims",
-     "n": 7,
+     "t": "Milwaukee mosque gunman fatally shot by armed bystander; attack targeted Muslims",
+     "n": 6,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham pledges youth clubs, libraries and green spaces in deprived towns",
-     "n": 4,
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Republicans win final two House seats in Louisiana runoffs, completing midterms",
+     "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Republicans win two Louisiana House runoffs, holding both seats",
+     "t": "Early 2028 presidential field takes shape across both parties",
      "n": 3,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections"
+     "u": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Frankie Valli hospitalized at 92 and taken to Cedars-Sinai",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/12/frankie-valli-hospitalized/"
     },
     {
      "c": "tv",
      "e": "📺",
-     "t": "Robert De Niro hosts Saturday Night Live, mocks Trump in sketches",
+     "t": "Robert De Niro hosts Saturday Night Live, mocking Trump in sketches",
      "n": 3,
      "s": "Deadline",
      "u": "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Nvidia CEO Jensen Huang testifies to US lawmakers on chip smuggling",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "sport",
      "e": "⚽",
-     "t": "Man City and Chelsea draw 3-3 in Premier League thriller",
+     "t": "Man City and Chelsea draw 3-3 after Colwill own goal",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Liverpool and Leeds draw goalless at Anfield",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Newcastle beat Ipswich 3-0 at Portman Road",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "world",
      "e": "🌍",
-     "t": "Serbia declares three days of mourning after Belgrade-area explosions; thousands evacuated",
+     "t": "Serbia factory blast toll rises to 13; sabotage not ruled out",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "CD Projekt adds 18 modders to Cyberpunk 2077 credits in patch 2.51",
+     "t": "House House pulls Untitled Goose Game from Xbox, donates to BDS",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51"
+     "u": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Killers guitarist's wife escapes burglary by jumping from second-floor window",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/12/dave-keuning-wife-emilie-describes-burglary-escape/"
     },
     {
      "c": "celeb",
@@ -96,25 +88,17 @@
      "u": "https://pagesix.com/2026/12/12/celebrity-news/survivor-guatemala-contestant-jamie-newton-dead-at-45/"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Frankie Valli hospitalized in Los Angeles after feeling unwell",
+     "c": "tv",
+     "e": "📺",
+     "t": "BBC director-general seeks government answers on funding beyond next year",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/12/frankie-valli-hospitalized/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Strictly's Lacey Turner quits before final after foot injury",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16365401/Strictlys-Delta-Goodrem-scores-40-series-fans-say-singer-deserves-Glitterball-favourite-Lacey-Turner-withdraw-ahead-final.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "s": "Deadline",
+     "u": "https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Gotye sues Doechii for $10 million over uncleared sample in Anxiety",
+     "t": "Gotye sues Doechii for $10 million over Anxiety sample",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
@@ -122,7 +106,7 @@
     {
      "c": "sci",
      "e": "🔬",
-     "t": "Geminid meteor shower peaks tonight under dark, moonless skies",
+     "t": "Geminid meteor shower peaks tonight, with a dim moon aiding viewing",
      "n": 2,
      "s": "NYT",
      "u": "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html"
@@ -130,7 +114,7 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "Wizz Air, Premier Inn and Gumtree among firms reporting data breaches",
+     "t": "Premier Inn, Gumtree and Wizz Air also report data breaches",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
@@ -139,19 +123,52 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "Harry, Meghan and ex-PMs' passports exposed in ethical hacker's breach",
+     "t": "Harry, Meghan and ex-PMs' passports exposed in immigration system breach",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "world",
-     "e": "🌍",
-     "t": "Belgian prime minister Bart De Wever resigns after failed budget talks",
+     "c": "biz",
+     "e": "📈",
+     "t": "Nvidia's Jensen Huang testifies to US lawmakers over chip smuggling to China",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Australia and New Zealand draw first Test in Perth",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Beau Greaves beats James Wade 3-0 at PDC World Darts Championship",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Canada, India agree to cut most tariffs in trade deal",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Thousands protest in Israel against new Eisenkot government",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
     }
    ]
   },
