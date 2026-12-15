@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:41",
+ "updated": "2026-12-15T13:25",
  "days": [
   {
    "date": "2026-12-15",
@@ -7,40 +7,40 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Trump hosts G20 summit at his Miami resorts",
-     "n": 5,
+     "t": "Trump hosts G20 summit at Miami resorts; Europeans rebuke Putin",
+     "n": 7,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Avengers: Doomsday premieres in Los Angeles, with early reviews calling it action-packed",
-     "n": 4,
-     "s": "Variety",
-     "u": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
+     "c": "celeb",
+     "e": "💅",
+     "t": "Katie Price's mother Amy dies aged 74 after lung disease",
+     "n": 7,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16370401/Katie-Prices-mum-dead-aged-74-Devastated-star-pays-tribute-loved-wife-mother-grandmother-passes-away-battling-terminal-lung-disease.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
      "upd": true
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "European leaders confront Putin over Ukraine at G20 summit in Miami",
-     "n": 3,
-     "s": "Euronews",
-     "u": "https://www.euronews.com/2026/12/15/miami-vice-europe-calls-out-putin-on-trumps-turf"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Judge dismisses classified leak charges against James Comey",
+     "t": "US signs trade deals with India and Vietnam, lowering tariffs",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Debate over BBC funding continues ahead of government white paper",
+     "n": 3,
+     "s": "Deadline",
+     "u": "https://deadline.com/2026/12/bbc-chair-on-licence-fee-netflix-tax-levy-future-funding-1237249524/"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Warren Buffett leaves millions to family, employees and charity in will",
+     "t": "Warren Buffett leaves millions to employees, family and charity in will",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
@@ -48,39 +48,55 @@
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Casey review finds England's social care system 'fundamentally flawed'",
+     "t": "FCA scraps £9.1bn car finance compensation scheme after figures error",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Equality watchdog will not act against Greens over Zionism motion",
+     "t": "Man found guilty of murdering friend whose body was found in freezer",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "UK military chief warns of capability gaps as old kit retires",
+     "t": "Gisèle Pelicot and Joanne Young meet for first time",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "US signs preliminary trade deals with Vietnam and India",
+     "t": "Judge dismisses classified leak charges against James Comey",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Lady Gaga says she has played Witcher series; singing role unconfirmed",
+     "t": "World of Warcraft ends eight-week patch cadence under new producer",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Spyro: A Realm Beyond made in two years without generative AI",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Lady Gaga says she is waiting to confirm singing in Witcher 4",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series"
@@ -88,27 +104,43 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Eamonn Holmes laid to rest at Belfast funeral; girlfriend watches livestream",
+     "t": "Avengers: Doomsday holds world premiere in Los Angeles",
      "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16368815/Eamonn-Holmes-girlfriend-family-livestream-funeral-twist-KATIE-HIND.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/14/celebrity-news/the-stars-come-out-for-avengers-doomsday-la-premiere-red-carpet/"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Dionne Warwick, 86, announces retirement from performing",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Dave Keuning shares burglary footage and asks public to identify intruders",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/dave-keuning-the-killers-shares-update-home-burglary-wife-injuries-3978919",
      "upd": true
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Zara McDermott celebrates 30th birthday with boyfriend Louis Tomlinson",
+     "c": "music",
+     "e": "🎵",
+     "t": "Glastonbury 2027 to get changes, expansion and a new stage",
      "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16368969/Zara-McDermott-snap-boyfriend-Louis-Tomlinson.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/glastonbury-2027-changes-expansion-new-stage-some-huge-surprises-3978895"
     },
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "Debate over BBC licence fee intensifies as government prepares funding white paper",
+     "c": "tech",
+     "e": "💻",
+     "t": "Burnham warns of catastrophic AI event, seeks G20 safeguards deal",
      "n": 2,
-     "s": "Deadline",
-     "u": "https://deadline.com/2026/12/adolescence-jack-thorne-champions-bbc-funding-chaos-1237249766/"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
@@ -121,27 +153,26 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "UK accuses Russia of major cyber-attack on energy sector",
+     "t": "UK pay growth trails inflation for first time in three years",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Hull beat Tottenham 2-0 to extend unbeaten run to five matches",
+     "t": "Hull win Premier League game against Tottenham to climb into top six",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "world",
-     "e": "🌍",
-     "t": "Israel starts 7 October attack inquiry, including Netanyahu's conduct in office",
+     "c": "sport",
+     "e": "⚽",
+     "t": "England and South Africa prepare for first Test under Stephen Fleming",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/sport/2026/dec/15/marco-jansen-wiaan-south-africa-all-rounders-england-cricket"
     }
    ]
   },
