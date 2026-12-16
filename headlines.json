@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-15T19:11",
+ "updated": "2026-12-16T06:45",
  "days": [
+  {
+   "date": "2026-12-16",
+   "headlines": [
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Avengers: Doomsday reviews published ahead of December 18 release",
+     "n": 4,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Trump ends G20 summit blaming Zelensky, saying Putin wants a deal",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Under-16 social media ban to start in May, government confirms",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "FCA scraps £9.1bn car finance compensation scheme after admitting errors",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Nvidia CEO Huang discloses more affairs before Lutnick Senate testimony",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Israel's new foreign minister pledges crackdown on settler violence",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Government proposes £150 fee on all households to fund BBC",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Mother of Henry Nowak's killer to be deported on 9 January",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "FBI investigates officer's Taser use on 70-year-old Oklahoma woman",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "House passes college sports bill capping international athletes at 20%",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Epic Games exec says AI can produce GTA 6-style games",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Timothy Busfield faces new child sex abuse charges in New Mexico",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/15/timothy-busfield-faces-charges/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Ghost Adventures star Aaron Goodwin reveals seven-figure earnings, show on hold",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/15/aaron-goodwin-ghost-adventures-salary-revealed/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Taylor Swift song shortlisted for 2027 Best Original Song Oscar",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/15/entertainment/taylor-swift-takes-major-step-toward-winning-her-first-oscar-for-toy-story-5-song/"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Guardian publishes its 50 best albums of 2026 list, with Robyn at No 4",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Emily Eavis defends Glastonbury ticket prices rising to £408",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/emily-eavis-speaks-out-on-glastonbury-ticket-prices-being-hiked-up-to-408-3978961"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Guardian writers name lesser-known festive songs alongside Mariah Carey's anthem",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Lee Majors, The Six Million Dollar Man star, dies aged 87",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/13/lee-majors-star-the-six-million-dollar-man-dies"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Dionne Warwick, 86, announces retirement from performing",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "FDA approves Galleri blood test for detecting multiple cancers",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Trump rejects AI restrictions as UK seeks voluntary international safety pact",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Sainsbury's says customer data accessed in cyber-attack on food pre-order site",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Manchester City beat Bradford City to reach Carabao Cup semi-finals",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Golf, hockey and equestrian miss out on automatic 2032 Olympic spots",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "headlines": [
@@ -1300,231 +1510,6 @@
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "headlines": [
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Merz threatens to expel party members who helped AfD win Saxony-Anhalt",
-     "n": 7,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Supreme Court hears arguments on Trump's third-country deportation policy",
-     "n": 6,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Authorities warn BBC levy on council tax could increase non-payment",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Fed expected to raise rates as Trump aide Natalie Harp urged cuts",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Michael Bishop, brother-in-law of Hannah Berner, dies in NYC train accident",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/09/hannah-berners-brother-in-law-death-was-accident/"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Andrew Tate charged with four sexual activity offences involving a child",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Man charged with spying on UK Foreign Office staff for Iran",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Batman and Daredevil comic writer Frank Miller dies at 69",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Nintendo Wii turns 20, with developers and players reflecting on its legacy",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Teen charged with murder of Jacky Liang after subway beating",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/09/jacky-liangs-accused-killer-rap-sheet-revealed/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Michael Douglas says late father Kirk flirted with Catherine Zeta-Jones",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/09/michael-douglas-dad-would-flirt-with-catherine-zeta-jones/"
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "Only Murders in the Building moves to London for its new season",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Avengers: Doomsday directors and stars urge fans to avoid spoilers",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Audit office says 44,000 students at risk as universities may collapse",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "health",
-     "e": "🩺",
-     "t": "US epidemiologists propose a definition for counting measles deaths",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths"
-    },
-    {
-     "c": "health",
-     "e": "🩺",
-     "t": "Casey report on adult social care in England calls for urgent reform",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Climate Change Committee says Scotland's climate risk is outpacing preparedness",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges"
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Elephant carcass reveals early human ancestors butchered meat with stone tools",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Anthropic bans use of Claude chatbot to crack encryption systems",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Woolworths and Australia Post hit by suspected cyber-attacks",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Hargreaves Lansdown says hackers accessed client NI numbers and account data",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "JCB chief executive to face MPs over claims its equipment reached Russia",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Fury and Joshua news conference descends into chaos before Cardiff",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "England bowlers dismiss CSA XI for 52 in Durban warm-up",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Houthi projectile hits Riyadh's Kingdom Tower, injuring at least 13",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Iran declares one-day national shutdown over flu and energy crisis",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
