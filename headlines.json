@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:45",
+ "updated": "2026-12-16T12:42",
  "days": [
   {
    "date": "2026-12-16",
@@ -7,207 +7,207 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+     "t": "Trump ends G20 summit saying Putin wants a deal; Zelensky does not",
      "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Baroness Casey's social care report calls for radical reform in England",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Border Patrol agent charged with murder over Alex Pretti shooting",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Avengers: Doomsday reviews published ahead of December 18 release",
+     "c": "celeb",
+     "e": "💅",
+     "t": "GK Barry's ex Ella Rutherford arrested on suspicion of burglary and stalking",
      "n": 4,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-     "upd": true
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16373467/GK-Barrys-ex-Ella-Rutherford-smiles-shes-seen-time-arrested-outside-podcasters-home-following-bitter-split.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "c": "world",
-     "e": "🌍",
-     "t": "Trump ends G20 summit blaming Zelensky, saying Putin wants a deal",
-     "n": 4,
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Tommy Robinson given suspended jail sentence for harassing journalists",
+     "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Under-16 social media ban to start in May, government confirms",
+     "t": "Government sets under-16 social media ban to start in May",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "FCA scraps £9.1bn car finance compensation scheme after admitting errors",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Nvidia CEO Huang discloses more affairs before Lutnick Senate testimony",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Israel's new foreign minister pledges crackdown on settler violence",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Government proposes £150 fee on all households to fund BBC",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Mother of Henry Nowak's killer to be deported on 9 January",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "FBI investigates officer's Taser use on 70-year-old Oklahoma woman",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "House passes college sports bill capping international athletes at 20%",
+     "t": "Burnham backs cutting BBC licence fee by £30 a year",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports"
+     "u": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "UK inflation holds at 3.6% as cheaper fuel offsets food costs",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Lutnick to testify before Senate over Nvidia chip scandal",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Epic Games exec says AI can produce GTA 6-style games",
+     "t": "Epic Games exec says GTA 6-style games are not out of AI's reach",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Timothy Busfield faces new child sex abuse charges in New Mexico",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "CD Projekt Red says Witcher 4 casting follows writing, not celebrity",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/15/timothy-busfield-faces-charges/"
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "World of Warcraft ends eight-week patch cadence under new producer",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Ghost Adventures star Aaron Goodwin reveals seven-figure earnings, show on hold",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/15/aaron-goodwin-ghost-adventures-salary-revealed/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Taylor Swift song shortlisted for 2027 Best Original Song Oscar",
+     "t": "Sex Pistols cancel Portsmouth show after guitarist Steve Jones hospitalised",
      "n": 2,
      "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/15/entertainment/taylor-swift-takes-major-step-toward-winning-her-first-oscar-for-toy-story-5-song/"
+     "u": "https://pagesix.com/2026/12/16/celebrity-news/sex-pistols-cancel-concert-minutes-before-showtime-as-steve-jones-rushed-to-hospital/"
     },
     {
-     "c": "music",
-     "e": "🎵",
-     "t": "Guardian publishes its 50 best albums of 2026 list, with Robyn at No 4",
+     "c": "celeb",
+     "e": "💅",
+     "t": "Aaron Goodwin's estranged wife pleaded guilty to conspiring to have him killed",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Emily Eavis defends Glastonbury ticket prices rising to £408",
-     "n": 2,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/emily-eavis-speaks-out-on-glastonbury-ticket-prices-being-hiked-up-to-408-3978961"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Guardian writers name lesser-known festive songs alongside Mariah Carey's anthem",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic"
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "Lee Majors, The Six Million Dollar Man star, dies aged 87",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/13/lee-majors-star-the-six-million-dollar-man-dies"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/16/aaron-goodwin-wife-victoria-disputes-ptsd-claims/"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Dionne Warwick, 86, announces retirement from performing",
+     "t": "Critics pan Avengers: Doomsday as Marvel's multiverse crossover reviews land",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "HBO urges fans to stay away from Harry Potter series London premiere",
+     "n": 2,
+     "s": "Variety",
+     "u": "https://variety.com/2026/tv/global/harry-potter-fans-urged-to-stay-away-from-london-premiere-1236976393/"
     },
     {
      "c": "sci",
      "e": "🔬",
-     "t": "FDA approves Galleri blood test for detecting multiple cancers",
+     "t": "European ministers approve €260m start to independent astronaut programme",
      "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "British Sign Language adds 100 new AI terms, including 'deepfake'",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "Trump rejects AI restrictions as UK seeks voluntary international safety pact",
+     "t": "Trump rejects AI restrictions as UK seeks international safety pact",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Sainsbury's says customer data accessed in cyber-attack on food pre-order site",
+     "c": "tech",
+     "e": "💻",
+     "t": "Nvidia's Huang admits to more affairs with foreign nationals",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Kourtney Kardashian's Lemme supplement brand sold for reported $1bn",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Manchester City beat Bradford City to reach Carabao Cup semi-finals",
+     "t": "Newcastle confirm plan to leave St James' Park for Leazes Park",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Imane Khelif wins first professional bout since Olympic controversy",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Manchester City beat Bradford to reach Carabao Cup semi-finals",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Golf, hockey and equestrian miss out on automatic 2032 Olympic spots",
+     "c": "world",
+     "e": "🌍",
+     "t": "US becomes Cuba's main fuel and food supplier as sanctions tighten",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&at_campaign=rss"
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
     }
    ]
   },
