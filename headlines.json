@@ -1,145 +1,153 @@
 {
- "updated": "2026-12-16T12:42",
+ "updated": "2026-12-16T18:35",
  "days": [
   {
    "date": "2026-12-16",
    "headlines": [
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump ends G20 summit saying Putin wants a deal; Zelensky does not",
-     "n": 5,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
      "c": "health",
      "e": "🩺",
-     "t": "Baroness Casey's social care report calls for radical reform in England",
-     "n": 5,
+     "t": "Baroness Casey's interim report calls for radical reform of England's social care",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Border Patrol agent charged with murder over Alex Pretti shooting",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "GK Barry's ex Ella Rutherford arrested on suspicion of burglary and stalking",
-     "n": 4,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16373467/GK-Barrys-ex-Ella-Rutherford-smiles-shes-seen-time-arrested-outside-podcasters-home-following-bitter-split.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "EU and India sign free trade deal covering 2 billion people",
+     "n": 3,
+     "s": "Euronews",
+     "u": "https://www.euronews.com/2026/12/16/europe-tonight-eu-seals-landmark-india-trade-deal-as-zelenskyy-offers-to-step-down"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Tommy Robinson given suspended jail sentence for harassing journalists",
+     "t": "Culture secretary confirms cheaper BBC licence fee for every household",
      "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Government sets under-16 social media ban to start in May",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham backs cutting BBC licence fee by £30 a year",
-     "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
      "upd": true
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "UK inflation holds at 3.6% as cheaper fuel offsets food costs",
-     "n": 2,
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Supreme Court agrees to review $83m defamation verdict against Trump",
+     "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Lutnick to testify before Senate over Nvidia chip scandal",
-     "n": 2,
+     "t": "Minnesota charges Border Patrol agent with murder in Alex Pretti killing",
+     "n": 3,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Under-16 social media ban to take effect in May, government confirms",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Nvidia's Huang admits more affairs with foreign nationals",
+     "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Epic Games exec says GTA 6-style games are not out of AI's reach",
+     "c": "world",
+     "e": "🌍",
+     "t": "Thousands flee Carrefour by sea as Haiti gang offensive continues",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Ilyas Akhtar jailed for 20 years over Windsor terror plot",
      "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "The Range, Wilko and Homebase say customer data accessed in cyber breach",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Four states sue OpenAI, Anthropic, Google and Meta over AI safety",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "CD Projekt Red says Witcher 4 casting follows writing, not celebrity",
+     "t": "EA confirms merger with Saudi Savvy Games Group to form Savvy Entertainment",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters"
+     "u": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "World of Warcraft ends eight-week patch cadence under new producer",
+     "t": "Squadron 42 gets June 2027 release date, 15 years after announcement",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence"
+     "u": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Sex Pistols cancel Portsmouth show after guitarist Steve Jones hospitalised",
+     "t": "Chris Noth responds to affair allegations from former Harvard student",
      "n": 2,
      "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/16/celebrity-news/sex-pistols-cancel-concert-minutes-before-showtime-as-steve-jones-rushed-to-hospital/"
+     "u": "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Aaron Goodwin's estranged wife pleaded guilty to conspiring to have him killed",
+     "t": "GK Barry's ex Ella Rutherford arrested on suspicion of burglary and stalking",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/16/aaron-goodwin-wife-victoria-disputes-ptsd-claims/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16373467/GK-Barrys-ex-Ella-Rutherford-smiles-shes-seen-time-arrested-outside-podcasters-home-following-bitter-split.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Late-night hosts mock Trump hosting G20 leaders at his Florida resort",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/culture/2026/dec/16/jimmy-kimmel-trump-g20-xi-jinping"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Critics pan Avengers: Doomsday as Marvel's multiverse crossover reviews land",
+     "t": "Avengers: Doomsday reviews criticise Marvel's multiverse crossover film as weak",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "HBO urges fans to stay away from Harry Potter series London premiere",
-     "n": 2,
-     "s": "Variety",
-     "u": "https://variety.com/2026/tv/global/harry-potter-fans-urged-to-stay-away-from-london-premiere-1236976393/"
-    },
-    {
      "c": "sci",
      "e": "🔬",
-     "t": "European ministers approve €260m start to independent astronaut programme",
+     "t": "European nations agree to start developing first independent human spaceflight programme",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
@@ -147,7 +155,7 @@
     {
      "c": "sci",
      "e": "🔬",
-     "t": "British Sign Language adds 100 new AI terms, including 'deepfake'",
+     "t": "British Sign Language adds signs for 100 AI terms including 'deepfake'",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language"
@@ -155,32 +163,39 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "Trump rejects AI restrictions as UK seeks international safety pact",
+     "t": "Trump rejects AI restrictions as Burnham seeks voluntary international safety pact",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
     },
     {
-     "c": "tech",
-     "e": "💻",
-     "t": "Nvidia's Huang admits to more affairs with foreign nationals",
+     "c": "biz",
+     "e": "📈",
+     "t": "UK inflation holds at 3.6% as cheaper fuel offsets food costs",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Kourtney Kardashian's Lemme supplement brand sold for reported $1bn",
+     "t": "Two arrested in Leeds over alleged Evri courier pay fraud",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Tesco seeks approval to test drone grocery deliveries in Lancashire",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Newcastle confirm plan to leave St James' Park for Leazes Park",
+     "t": "Newcastle United plan to move from St James' Park to new Leazes Park stadium",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss"
@@ -188,26 +203,35 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Imane Khelif wins first professional bout since Olympic controversy",
+     "t": "Sonny Baker becomes IPL's most expensive England player; Ben Stokes signed by Kolkata",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Manchester City beat Bradford to reach Carabao Cup semi-finals",
+     "t": "Rory McIlroy to co-design 2031 Ryder Cup course at Camiral",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "US becomes Cuba's main fuel and food supplier as sanctions tighten",
+     "t": "Russia and Ukraine swap over 2,000 prisoners in war's largest exchange",
      "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Two UN peacekeepers killed by Israeli artillery in southern Syria",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
