@@ -1,94 +1,126 @@
 {
- "updated": "2026-12-17T06:45",
+ "updated": "2026-12-17T12:39",
  "days": [
   {
    "date": "2026-12-17",
    "headlines": [
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "Government unveils £150 annual BBC licence fee for all households",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "us",
      "e": "🇺🇸",
      "t": "Trump vetoes Epstein files bill minutes before it becomes law",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
+     "n": 8,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "National Park Service allows guns in visitor centers and federal buildings",
+     "t": "Nvidia's Huang admits more sexual encounters with foreigners to Congress",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Met Office predicts 2026 will be UK's warmest year since records began",
+     "n": 4,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Blair-era files reveal Putin contact, IRA advice, nuclear powers",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "House rejects defense policy bill, advances surveillance law extension",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Doechii blames Capitol Records for uncleared Gotye sample in lawsuit",
+     "n": 3,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/doechii-responds-to-gotyes-anxiety-sample-copyright-lawsuit-and-blames-capitol-records-3979177",
+     "upd": true
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "UK government unveils £150 BBC licence fee plan, £30 below current fee",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "Google agrees to pay $1bn, lets schools turn off AI in search",
+     "t": "Google agrees to pay $1bn and let schools disable AI in search",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "c": "biz",
+     "e": "📈",
+     "t": "Burnham unveils 10-year plan with free teen travel and bus control",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Philippine Senate convicts Sara Duterte, ousting her as vice-president",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Met Office predicts 2026 will be UK's warmest year on record",
+     "t": "Poundland sold to Blackburn investor, saving 10,000 jobs",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Former Labour MP Conor McGinn found guilty of sexual assault",
+     "t": "Conman who killed friend and kept body in freezer jailed for at least 35 years",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham admits public spending cuts will fund his 10-year plan",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "House rejects annual defense policy bill in first-ever failure",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
+     "u": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Marathon to get a free Starter Edition in early 2027",
+     "t": "Bungie announces free Marathon Starter Edition, launching March 2027",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Good American ordered to pay $9 million to former employee",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "CD Projekt Red says Witcher 4 writing comes before celebrity casting",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/16/khloe-kardashians-good-american-ordered-to-pay-millions/"
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Prince Harry and Meghan denied overnight stay at royal residence",
+     "t": "Harry and Meghan denied overnight stay at royal residence in London",
      "n": 2,
      "s": "TMZ",
      "u": "https://www.tmz.com/2026/12/16/prince-harry-meghan-markle-denied-stay-royal-residences/"
@@ -96,83 +128,66 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Michael Jackson's estate responds to daughter Paris's $600M lawsuit",
+     "t": "Kaia Gerber and Lewis Pullman split, Gerber linked to Quinn Hughes",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/16/celebrity-news/the-truth-behind-kaia-gerber-and-lewis-pullmans-breakup-it-was-a-long-time-coming/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Brandi Glanville says stomach lump has moved to her face",
      "n": 2,
      "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/16/michael-jackson-estate-criticizes-paris-lawyers/"
+     "u": "https://www.tmz.com/2026/12/16/brandi-glanville-swollen-face-health-update/"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Meryl Streep's Aslan voice draws backlash after Narnia trailer release",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Four US states sue OpenAI, Anthropic and Google over AI safety",
+     "t": "Villeneuve says Robert Pattinson will be a 'rock star James Bond'",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "British Sign Language adds 100 AI terms including 'deepfake'",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Nvidia CEO Jensen Huang admits more affairs in closed-door congressional testimony",
+     "t": "EU fines TikTok record €1.9bn over addictive design features",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Bank of England holds rates at 4% in 5-4 vote",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Liverpool beat Bournemouth to reach Carabao Cup semi-finals",
+     "t": "Latham and Conway set record 134-run opening stand in second Test",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Luke Humphries wins first round of PDC World Darts Championship",
+     "t": "Fleetwood Town face Everton in Carabao Cup quarter-final",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Manchester City and Arsenal enter Women's Champions League knockout playoffs",
+     "t": "RFU granted planning permission for more Twickenham concerts",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Four UN peacekeepers killed in Syria; Israel orders investigation",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "US becomes Cuba's main fuel, food supplier; farm output collapses",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
