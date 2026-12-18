@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:40",
+ "updated": "2026-12-18T18:37",
  "days": [
   {
    "date": "2026-12-18",
@@ -7,53 +7,52 @@
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Burnham says senate would have 400 members; will consult King",
-     "n": 4,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+     "t": "Burnham says new senate will have about 400 members and consult King",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Senate overrides Trump's veto of Epstein files bill, completing override",
+     "t": "Congress overrides Trump's veto of Epstein files bill",
      "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "tech",
-     "e": "💻",
-     "t": "Lutnick grilled by bipartisan senators over Nvidia chips sent to China",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Medical arbitrators set sky-high prices for procedures, investigations find",
+     "t": "Arbitration panels award sky-high prices for medical procedures, Times finds",
      "n": 3,
      "s": "NYT",
      "u": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Justin Timberlake says he was sexually abused at daycare aged three",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "IO Interactive confirms a 007 First Light sequel is in development",
      "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/17/justin-timberlake-says-he-was-abused/",
-     "upd": true
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Nicky Hilton says she left out details of lobster salad story",
+     "c": "music",
+     "e": "🎵",
+     "t": "Justin Timberlake says he was abused as a toddler at a daycare centre",
      "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/17/kyle-richards-defends-nicky-hilton-over-nanny-controversy/"
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddler-at-daycare-3979271"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Times investigation finds Colossal Biosciences overstated achievements, sidestepped rules",
+     "n": 3,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
     },
     {
      "c": "sci",
@@ -64,97 +63,65 @@
      "u": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Investigation finds Colossal Biosciences overstated achievements and sidestepped rules",
-     "n": 3,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Elizabeth Holmes asks court to overturn Theranos fraud conviction",
+     "c": "tech",
+     "e": "💻",
+     "t": "US commerce secretary grilled by senators over Nvidia chips in China",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Medics viewed tiger attack victim's body without permission, inquest told",
+     "t": "Ranulph Fiennes's wife has power of attorney suspended over welfare concerns",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "UK retail sales rise 0.3% in November, helped by GTA 6 console sales",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Congress gives final approval to ban on Chinese vehicle sales",
+     "t": "Senate passes farm bill, sending it to Trump's desk",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Steam Winter Sale returns with discounts on thousands of games",
-     "n": 2,
-     "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Madonna's ex-boyfriend Daniel Rossi dies aged 55 after spine tumour surgery",
+     "t": "Prince Harry and Meghan Markle travel to California with children for Christmas",
      "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16379357/Madonnas-ex-boyfriend-Daniel-Rossi-dead-aged-55-month-having-surgery-remove-tumour-spine.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Keith Richards letter urged Tony Blair to back Iraq invasion",
-     "n": 2,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/18/meghan-markle-prince-harry-spending-christmas-california/"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Guardian names Andrey Zvyagintsev's Minotaur its best film of 2026",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/film/2026/dec/18/best-movies-of-2026-in-the-us-no-1-minotaur"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Four US states sue OpenAI, Anthropic, Meta and Google over AI safety",
+     "t": "Dune: Part Three and Avengers: Doomsday open on the same night, dubbed 'Dunesday'",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+     "t": "Britain faces over 100 cyber-attacks a week, watchdog says",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "c": "tech",
+     "e": "💻",
+     "t": "Anthropic unveils hundreds of potential biological AI discoveries",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "c": "biz",
      "e": "📈",
-     "t": "Construction cartel rigged public building bids, competition regulator finds",
+     "t": "Construction firms found to have run cartel rigging public project bids",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
@@ -162,34 +129,60 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "Bank of England keeps interest rates at 4%",
+     "t": "UK retail sales rise 0.3% in November, helped by GTA VI",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Endrick says he wants to leave Real Madrid in January",
+     "t": "England take control of first Test against South Africa",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Henry Coates knocks out Peter Wright at PDC World Championship",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Arsenal Women appoint Nick Cushing as head coach until 2029",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Bondi inquiry finds flawed firearms process but no intelligence failure",
+     "t": "Canada's top court strikes down random police traffic stops over profiling",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Egypt to train new Gaza police force under Board of Peace deal",
+     "t": "Royal commission finds no intelligence failure before Bondi shooting",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "German states back commission to assess possible ban on AfD",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
