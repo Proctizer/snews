@@ -1,96 +1,48 @@
 {
- "updated": "2026-12-18T06:44",
+ "updated": "2026-12-18T12:40",
  "days": [
   {
    "date": "2026-12-18",
    "headlines": [
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Burnham's 10-year plan scraps House of Lords, reforms water firms",
-     "n": 6,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Burnham says senate would have 400 members; will consult King",
+     "n": 4,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+     "upd": true
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Congress overrides Trump's Epstein files veto, making bill law",
-     "n": 5,
+     "t": "Senate overrides Trump's veto of Epstein files bill, completing override",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Lutnick grilled by senators over Nvidia chip sales to China",
-     "n": 3,
+     "c": "tech",
+     "e": "💻",
+     "t": "Lutnick grilled by bipartisan senators over Nvidia chips sent to China",
+     "n": 4,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Met Office says 2026 will be UK's warmest year on record",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Egypt to train Gaza police force under Board of Peace deal",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Two Iranian men jailed for spying on UK-based journalists for Iran",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Brandon Rainey found guilty of murdering Chloe Mitchell in Ballymena",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqe8770xkxz9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Counter-terror police investigate email bomb threats to mosques and Islamic schools",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6gree49gg9ro?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Congress passes bill banning Chinese vehicle sales until at least 2042",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Steam Winter Sale 2026 launches with discounts on thousands of games",
-     "n": 2,
-     "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/"
+     "t": "Medical arbitrators set sky-high prices for procedures, investigations find",
+     "n": 3,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Justin Timberlake says he was sexually abused at age three",
-     "n": 2,
+     "t": "Justin Timberlake says he was sexually abused at daycare aged three",
+     "n": 3,
      "s": "TMZ",
      "u": "https://www.tmz.com/2026/12/17/justin-timberlake-says-he-was-abused/",
      "upd": true
@@ -98,56 +50,119 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Elizabeth Holmes seeks to overturn Theranos fraud conviction, alleging withheld evidence",
-     "n": 2,
+     "t": "Nicky Hilton says she left out details of lobster salad story",
+     "n": 3,
      "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/17/elizabeth-holmes-files-motion-to-overturn-fraud-conviction/"
+     "u": "https://www.tmz.com/2026/12/17/kyle-richards-defends-nicky-hilton-over-nanny-controversy/"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Met Office expects 2026 to be UK's warmest year on record",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Investigation finds Colossal Biosciences overstated achievements and sidestepped rules",
+     "n": 3,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Elizabeth Holmes asks court to overturn Theranos fraud conviction",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Medics viewed tiger attack victim's body without permission, inquest told",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "UK retail sales rise 0.3% in November, helped by GTA 6 console sales",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Congress gives final approval to ban on Chinese vehicle sales",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Steam Winter Sale returns with discounts on thousands of games",
+     "n": 2,
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Joy Behar steps back from The View due to shoulder injury",
+     "t": "Madonna's ex-boyfriend Daniel Rossi dies aged 55 after spine tumour surgery",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/17/joy-behar-will-host-the-view-less-frequently/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16379357/Madonnas-ex-boyfriend-Daniel-Rossi-dead-aged-55-month-having-surgery-remove-tumour-spine.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Keith Richards letter urged Tony Blair to back Iraq invasion",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Live Aid promoter Harvey Goldsmith dies aged 80",
+     "t": "Guardian names Andrey Zvyagintsev's Minotaur its best film of 2026",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/film/2026/dec/18/best-movies-of-2026-in-the-us-no-1-minotaur"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Four US states sue OpenAI, Anthropic, Meta and Google over AI safety",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Avengers: Doomsday deaths and ending explained",
-     "n": 2,
-     "s": "Variety",
-     "u": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Doechii blames record label for uncleared Gotye sample in lawsuit",
+     "c": "tech",
+     "e": "💻",
+     "t": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "TikTok fined record €1.9bn by EU over addictive design",
+     "t": "Construction cartel rigged public building bids, competition regulator finds",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Bank of England keeps interest rates at 4%, surprising markets",
+     "t": "Bank of England keeps interest rates at 4%",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
@@ -155,42 +170,26 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Gerwyn Price knocked out of PDC World Championship by Raymond Smith",
+     "t": "Endrick says he wants to leave Real Madrid in January",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Everton beat Fleetwood to reach Carabao Cup semi-finals against Man City",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "ECB introduces financial framework to protect county cricket",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Morocco appoints first ambassador to Israel",
+     "t": "Bondi inquiry finds flawed firearms process but no intelligence failure",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "ICC unseals arrest warrants for two Venezuelan officials",
+     "t": "Egypt to train new Gaza police force under Board of Peace deal",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
