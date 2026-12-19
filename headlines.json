@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-18T18:37",
+ "updated": "2026-12-19T06:37",
  "days": [
+  {
+   "date": "2026-12-19",
+   "headlines": [
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Luigi Mangione sentenced to 35 years for killing UnitedHealthcare CEO",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Justin Timberlake accuses Britney Spears of weaponising abortion, says he would have raised baby",
+     "n": 5,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/18/parents/justin-timberlake-and-jessica-biels-sons-silas-and-phineas-appear-in-documentary/",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Burnham rejects palace concerns and vows to press ahead with Lords abolition",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Government estimates around 200 services could face under-16 social media ban",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Lutnick faces calls to quit over Nvidia chip smuggling denial",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Trump threatens to pull US troops from South Korea over trade deficit",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Ace Combat 8 releases free demo with first four missions",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Lacey Turner to perform adapted Waltz in Strictly final despite rib injury",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16380825/Lacey-Turner-confirms-returning-Strictly-perform-adapted-Waltz-grand-final-partner-Vito-Coppola-remains-vague-injury-forced-quit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "upd": true
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Rihanna shooting suspect sought ChatGPT advice, court records show",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "IO Interactive develops James Bond game sequel to First Light",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Judge suspends Ranulph Fiennes's wife's lasting power of attorney over wellbeing concerns",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Peru landslide kills at least 21 amid El Niño rains",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Google DeepMind researcher Neel Nanda resigns, calling for slower AI development",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "UK watchdog says Britain faces over 100 cyber-attacks a week",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "England extend lead to 310 runs in first Test against South Africa",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Japan approves record $410 billion defence budget increase amid China concerns",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Chile jails seven firefighters for starting 2024 fires that killed 138",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "headlines": [
@@ -1228,198 +1375,6 @@
      "n": 2,
      "s": "NYT",
      "u": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "headlines": [
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Gunman kills one in attack on Milwaukee mosque, police say",
-     "n": 5,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Carles Puigdemont returns to Spain after nine years in exile",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Joshua outpoints Fury in Cardiff to win third heavyweight world title",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Chelsea beat London City Lionesses 5-1 to move clear at WSL top",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Die Hard actor Al Leong dies at 74 after stroke complications",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/12/al-leong-dead/"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Nvidia's Huang vows to overhaul chip sales after angering lawmakers",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Blasts at Serbian explosives factory kill at least 11 and injure hundreds",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "UK bans all Eritreans from visiting after Eritrea refuses to take back migrants",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Belgian government collapses as king accepts PM De Wever's resignation",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Man detained over attempted kidnapping of three-year-old girl in Streatham",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham says his 10-year plan will be set out next week",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Senate passes bill to avert government shutdown until March",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "House House pulls Untitled Goose Game from Xbox store",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Franchise head confirms 2028 BioShock remake and teases fourth game",
-     "n": 2,
-     "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Ariana Grande reveals rib popped out during Eternal Sunshine tour prep",
-     "n": 2,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/12/entertainment/ariana-grande-details-gruesome-rib-popping-out-toll-from-eternal-sunshine-tour-preparation/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Anya Taylor-Joy and Zendaya attend Dune: Part Three London premiere",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16364541/Zendaya-flaunts-abs-leather-jacket-skirt-Anya-Taylor-Joy-Timothee-Chalamet-Dune-Three-QA.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Gotye sues Doechii for $10 million over Anxiety sample",
-     "n": 2,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/gotye-sues-doechii-10million-alleged-unauthorised-sample-anxiety-3978685"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "GTA 6 wins game of the year at 2026 Game Awards",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Guardian climate disaster appeal passes £100,000 in under a week",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Ryanair and Jet2 report data breaches affecting over 575,000 passengers",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Ethical hacker exposed flaws in six countries' immigration systems",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Australia fight back in first Test against New Zealand",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Russia and Ukraine signal support for Trump-backed holiday ceasefire and prisoner swap",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
