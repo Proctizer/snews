@@ -1,39 +1,31 @@
 {
- "updated": "2026-12-19T12:34",
+ "updated": "2026-12-19T18:28",
  "days": [
   {
    "date": "2026-12-19",
    "headlines": [
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham rejects palace concerns and will proceed with abolishing the Lords",
-     "n": 3,
+     "c": "music",
+     "e": "🎵",
+     "t": "Guardian names Tinashe's Popstar its album of 2026",
+     "n": 6,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Luigi Mangione sentenced to more than 35 years for killing UnitedHealthcare CEO",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "007 First Light sequel confirmed with IO Interactive as developer",
-     "n": 3,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+     "u": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
      "upd": true
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Dune: Part Three China premiere and advance screenings canceled",
+     "t": "Avengers: Doomsday opens to record $180 million US opening day",
+     "n": 6,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "China cancels Dune: Part Three premiere and advance screenings",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
@@ -41,7 +33,7 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "Lutnick rejects blame for Nvidia chip smuggling at fiery Senate hearing",
+     "t": "Lutnick rejects blame for Nvidia chip smuggling at Senate hearing",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
@@ -49,23 +41,32 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Head hits century as New Zealand build lead in Adelaide Test",
+     "t": "Ackerman hits century as South Africa chase 551 in first Test",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "eu",
      "e": "🇪🇺",
-     "t": "Burnham says he is unsure whether UK should rejoin EU",
+     "t": "German states vote to examine whether far-right AfD can be banned",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Migrant boat hits rocks off Lampedusa, killing 19 people",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Cambridge chancellor Chris Smith steps back after misconduct investigation",
+     "t": "Cambridge chancellor Chris Smith steps back amid misconduct investigation",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
@@ -73,26 +74,50 @@
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Woman seriously injured, two others hurt on Glasgow carnival ride",
+     "t": "Three people die in house fire in Londonderry",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Off-duty Border Patrol officer fatally shoots driver in San Francisco road rage incident",
+     "t": "Luigi Mangione sentenced to more than 35 years for killing UnitedHealthcare CEO",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Off-duty federal agent fatally shoots woman in San Francisco road rage incident",
      "n": 2,
      "s": "NYT",
      "u": "https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html"
     },
     {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Rubio says thousands of Somali refugees without green cards can be deported",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+    },
+    {
      "c": "gaming",
      "e": "🎮",
-     "t": "Outlast movie in development with Red Barrels and Exit 8's distributor",
+     "t": "BioShock remake passes 1 million wishlists within a week of reveal",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/outlast-movie-neon-jt-petty"
+     "u": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Ace Combat 8 launches free Steam demo with first four missions",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free"
     },
     {
      "c": "gaming",
@@ -105,23 +130,47 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Victoria Beckham promotes her makeup brushes in a tailored waistcoat",
+     "t": "Kim Kardashian wears leather and fur at SKIMS holiday party",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/19/style/kim-kardashian-takes-the-plunge-in-leather-and-fur-for-skims-holiday-party/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Kate Garraway and Liam Halligan attend Piers Morgan's Christmas party together",
      "n": 2,
      "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16380849/Victoria-Beckham-shows-muscular-arms-tailored-waistcoat-plugs-make-brushes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "u": "https://www.dailymail.com/tvshowbiz/article-16381913/Kate-Garraway-flashes-smile-arrives-boyfriend-Liam-Halligan-star-studded-festive-party-ahead-Christmas-together.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Rosie O'Donnell's daughter Chelsea released from Wisconsin prison",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/19/rosie-odonnell-daughter-chelsea-released-from-prison/"
     },
     {
      "c": "music",
      "e": "🎵",
-     "t": "Elton John and CMAT reach No 1 with Step Into Christmas",
+     "t": "Elton John and CMAT's 'Step Into Christmas' hits UK No 1 after 53 years",
      "n": 2,
      "s": "NME",
      "u": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381"
     },
     {
+     "c": "tv",
+     "e": "📺",
+     "t": "Justin Timberlake docuseries says he was abused as a toddler",
+     "n": 2,
+     "s": "Deadline",
+     "u": "https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/"
+    },
+    {
      "c": "ent",
      "e": "🎬",
-     "t": "Woman accused of shooting at Rihanna's home sought ChatGPT advice, court records show",
+     "t": "Accused Rihanna home shooter sought ChatGPT advice, court records show",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
@@ -129,42 +178,34 @@
     {
      "c": "health",
      "e": "🩺",
-     "t": "Judge suspends wife's lasting power of attorney over Ranulph Fiennes",
+     "t": "NHS to trial Australian alcohol dependence treatment with 500 problem drinkers",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs"
     },
     {
      "c": "climate",
      "e": "🌱",
-     "t": "Landslide in Peru's Andes kills at least 21 people amid El Niño rains",
+     "t": "Mudslide in Peru kills at least 21 people",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
     },
     {
+     "c": "biz",
+     "e": "📈",
+     "t": "Cybersecurity firms report surge in AI-enabled cyber-attacks",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "c": "sport",
      "e": "⚽",
-     "t": "Vancouver Whitecaps beat New England 1-0 to win MLS Cup",
+     "t": "Manchester City beat Hull City 2-1 at Etihad Stadium",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Chile jails firefighters, forestry workers for fires that killed 138",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Japan raises defence spending 54% to record $410 billion, citing China",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
