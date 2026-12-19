@@ -1,98 +1,135 @@
 {
- "updated": "2026-12-19T06:37",
+ "updated": "2026-12-19T12:34",
  "days": [
   {
    "date": "2026-12-19",
    "headlines": [
     {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Burnham rejects palace concerns and will proceed with abolishing the Lords",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+     "upd": true
+    },
+    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Luigi Mangione sentenced to 35 years for killing UnitedHealthcare CEO",
-     "n": 5,
+     "t": "Luigi Mangione sentenced to more than 35 years for killing UnitedHealthcare CEO",
+     "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Justin Timberlake accuses Britney Spears of weaponising abortion, says he would have raised baby",
-     "n": 5,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/18/parents/justin-timberlake-and-jessica-biels-sons-silas-and-phineas-appear-in-documentary/",
-     "upd": true
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham rejects palace concerns and vows to press ahead with Lords abolition",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Government estimates around 200 services could face under-16 social media ban",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Lutnick faces calls to quit over Nvidia chip smuggling denial",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump threatens to pull US troops from South Korea over trade deficit",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
-    },
-    {
      "c": "gaming",
      "e": "🎮",
-     "t": "Ace Combat 8 releases free demo with first four missions",
-     "n": 2,
+     "t": "007 First Light sequel confirmed with IO Interactive as developer",
+     "n": 3,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Lacey Turner to perform adapted Waltz in Strictly final despite rib injury",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16380825/Lacey-Turner-confirms-returning-Strictly-perform-adapted-Waltz-grand-final-partner-Vito-Coppola-remains-vague-injury-forced-quit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+     "u": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
      "upd": true
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Rihanna shooting suspect sought ChatGPT advice, court records show",
+     "t": "Dune: Part Three China premiere and advance screenings canceled",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Lutnick rejects blame for Nvidia chip smuggling at fiery Senate hearing",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Head hits century as New Zealand build lead in Adelaide Test",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Burnham says he is unsure whether UK should rejoin EU",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Cambridge chancellor Chris Smith steps back after misconduct investigation",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Woman seriously injured, two others hurt on Glasgow carnival ride",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Off-duty Border Patrol officer fatally shoots driver in San Francisco road rage incident",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Outlast movie in development with Red Barrels and Exit 8's distributor",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/outlast-movie-neon-jt-petty"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Vampire Survivors developer releases free party game Vampire Party",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/vampire-survivors-party-game-free"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Victoria Beckham promotes her makeup brushes in a tailored waistcoat",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16380849/Victoria-Beckham-shows-muscular-arms-tailored-waistcoat-plugs-make-brushes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Elton John and CMAT reach No 1 with Step Into Christmas",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Woman accused of shooting at Rihanna's home sought ChatGPT advice, court records show",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "IO Interactive develops James Bond game sequel to First Light",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "health",
      "e": "🩺",
-     "t": "Judge suspends Ranulph Fiennes's wife's lasting power of attorney over wellbeing concerns",
+     "t": "Judge suspends wife's lasting power of attorney over Ranulph Fiennes",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
@@ -100,51 +137,34 @@
     {
      "c": "climate",
      "e": "🌱",
-     "t": "Peru landslide kills at least 21 amid El Niño rains",
+     "t": "Landslide in Peru's Andes kills at least 21 people amid El Niño rains",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Google DeepMind researcher Neel Nanda resigns, calling for slower AI development",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "UK watchdog says Britain faces over 100 cyber-attacks a week",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "sport",
      "e": "⚽",
-     "t": "England extend lead to 310 runs in first Test against South Africa",
+     "t": "Vancouver Whitecaps beat New England 1-0 to win MLS Cup",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Japan approves record $410 billion defence budget increase amid China concerns",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Chile jails seven firefighters for starting 2024 fires that killed 138",
+     "t": "Chile jails firefighters, forestry workers for fires that killed 138",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Japan raises defence spending 54% to record $410 billion, citing China",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
