@@ -1,21 +1,22 @@
 {
- "updated": "2026-12-20T12:36",
+ "updated": "2026-12-20T18:40",
  "days": [
   {
    "date": "2026-12-20",
    "headlines": [
     {
-     "c": "tv",
-     "e": "📺",
-     "t": "Saturday Night Live's penultimate 2026 episode features Chalamet, De Niro and Jagger",
+     "c": "ent",
+     "e": "🎬",
+     "t": "Avengers: Doomsday and Dune: Part Three set record combined weekend box office",
      "n": 5,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/13/saturday-night-live-robert-de-niro-host-mick-jagger-cameo"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Burnham demands end to anonymous briefings against King Charles",
+     "t": "Burnham demands end to anonymous briefings against King over Lords plan",
      "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
@@ -23,23 +24,73 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Tabby Stoecker wins Strictly Come Dancing final with Mark Karmalita",
+     "t": "Kylie Jenner supports Timothée Chalamet at SNL in New York",
      "n": 3,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16382239/Strictly-Come-Dancing-final-Tabby-Stoecker-WINS.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/20/celebrity-news/kylie-jenner-and-timothee-chalamet-flaunt-their-romance-at-snl-after-party/"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Government estimates around 200 services could fall under under-16 social media ban",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "England win first Test against South Africa by 218 runs",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Israeli protests against Eisenkot government turn violent; 45 arrested",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Ukraine charges man over Kyiv car bomb that killed senior general",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Ukraine strikes Kerch bridge, halting rail traffic across Crimea link",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "King Charles to give Christmas message from Highgrove for first time",
+     "t": "Met Office forecasts up to 15C on Christmas Day, ruling out snow",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Vance booed and interrupted during speech at Turning Point USA convention",
+     "t": "US notifies Congress of $7.8bn in arms sales to Israel and three allies",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Vance faces jeers and boos at Turning Point convention speech",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
@@ -47,42 +98,50 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "US moves to send nearly $7bn in offensive weapons to Israel and other allies",
+     "t": "Memorial held in NYC for Chinese chef killed in subway attack",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Like a Dragon boss apologizes for upsetting fans but keeps targeting adult men",
+     "t": "Megabonk developer Vedinad revealed as YouTuber DaniDev",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans"
+     "u": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Xbox announces a Halo movie and a Warcraft TV series, swapping earlier projects",
+     "t": "Xbox announces Halo feature film and Warcraft TV series",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Luigi Mangione sentenced to more than 35 years in federal prison",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Like a Dragon head apologizes to fans but keeps targeting adult men",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/18/luigi-mangione-sentenced-in-federal-case/"
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Ruth Langsford puts up Christmas decorations after Eamonn Holmes' death",
+     "t": "Timothée Chalamet swears on live SNL and calls for AI regulation",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/20/entertainment/timothee-chalamet-drops-f-bomb-on-snl-with-ai-warning/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Strictly 2026 finale draws lowest-ever audience for a final",
      "n": 2,
      "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16382287/Ruth-Langsford-reveals-avoiding-putting-Christmas-decorations-following-death-estranged-husband-Eamonn-Holmes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "u": "https://www.dailymail.com/tvshowbiz/article-16383667/Strictlys-presenting-shakeup-fails-deliver-ratings-revival-2026-finale-attracts-lowest-audience-numbers-BBC.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "ent",
@@ -101,44 +160,36 @@
      "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Avengers: Doomsday on pace for record North American box office opening",
+     "c": "sport",
+     "e": "⚽",
+     "t": "Arsenal beat Manchester United 3-2 in Premier League",
      "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "New Zealand set Australia 351 to win second Test in Adelaide",
+     "t": "Bristol beat Harlequins 27-15 at Ashton Gate",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Thousands protest against Israel's government in Tel Aviv, dozens arrested",
+     "t": "Tens of thousands of Hezbollah supporters protest in Beirut",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Serbia requests international help investigating factory explosion that killed 16",
+     "t": "Serbia seeks international help after factory explosion kills 16",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Hezbollah supporters protest against Lebanese government in Beirut",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
     }
    ]
   },
