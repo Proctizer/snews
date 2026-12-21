@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-20T18:40",
+ "updated": "2026-12-21T07:05",
  "days": [
+  {
+   "date": "2026-12-21",
+   "headlines": [
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Peter Gallagher joins The Gilded Age season 5 cast after season 4 finale",
+     "n": 5,
+     "s": "Deadline",
+     "u": "https://deadline.com/2026/12/kelley-curran-the-gilded-age-seasons-4-finale-interview-1237255452/"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Manchester United bottom of Premier League at Christmas after Arsenal defeat",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Fresh strike on Crimea bridge halts road and rail traffic",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Frankie Valli, Four Seasons lead singer, dies at 92",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/20/frankie-valli-dead/"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Avengers: Doomsday, Dune: Part Three take $465m North American weekend",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Witcher 4 director comments on Ciri and Lynx School clues in trailer",
+     "n": 2,
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "RHOBH star Bozoma Saint John hospitalized after 3-story honeymoon fall",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/20/bozoma-saint-john-injured-on-honeymoon/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Made In Chelsea star Georgia Toffolo announces pregnancy with first child",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16383959/Georgia-Toffolo-pregnant-husband-James-Watt-struggle-conceive.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Janet McTeer says she is supportive of the trans community ahead of Harry Potter series",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/18/janet-mcteer-harry-potter-tv-series-interview"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Cambridge chancellor Chris Smith denies misconduct after university investigation",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "US Senate passes bill tightening export controls on advanced AI chips",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Beau Greaves beats Adam Sevada 3-0 to reach PDC World Championship third round",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Nottingham Forest beat Everton 2-1 at City Ground",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Storm forecast to bring rain, snow and wind disruption to US Christmas travel",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "headlines": [
@@ -1210,238 +1330,6 @@
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
      "upd": true
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "headlines": [
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Saber says KOTOR remake has no Game Pass deal signed yet",
-     "n": 4,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-     "upd": true
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "Pride and Prejudice's changed ending and feminist scene draw fan backlash",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything",
-     "upd": true
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Earthquake in China's Gansu kills at least 62; dozens feared trapped",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "ECB picks wildlife-themed design for new euro banknotes, due by 2031",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Grooming gangs inquiry chair says abuse is 'still happening now'",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "MPs urge home secretary to review Prince Harry's security arrangements",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Supreme Court declines to review Ten Commandments classroom display laws",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Entire police force in Oklahoma town resigns after tasing video",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Teen pleads not guilty in NYC subway killing; judge keeps case in criminal court",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Larian to reveal Divinity gameplay at PAX East in April 2027",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Capcom reveals early Pragmata QA feedback prompted development delays",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Taylor Swift celebrates 37th birthday with friends at New York dinner",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16367385/Taylor-Swift-Gigi-Hadid-Karlie-Kloss-birthday-NYC.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "The View invites Charles Barkley on show after 'bitter women' comment",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/14/charles-barkley-invited-on-the-view-after-comments/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Justin Timberlake says Apple TV docuseries will cover childhood trauma",
-     "n": 2,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/14/celebrity-news/justin-timberlake-will-air-heavy-childhood-trauma-in-upcoming-documentary-episodes/"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Charli xcx's Music, Fashion, Film ranks fifth in Guardian's 2026 albums",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film"
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "AMC orders anime series and Negan spinoff as The Walking Dead expands",
-     "n": 2,
-     "s": "Deadline",
-     "u": "https://deadline.com/2026/12/amc-dan-mcdermott-the-walking-dead-new-shows-interview-1237241789/"
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Escaped tiger recaptured alive in India after a week at large",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Meta says it fixed Instagram, Facebook and WhatsApp outage",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "UK accuses Russia of major cyber-attack on energy sector",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "AJ Bell says customer data was accessed in a suspected cyber-attack",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Microsoft outages disrupt services and cancel flights in India, Europe",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "White House holds closed-door hearing on Fed governor Lisa Cook",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Ferrari team principal Frederic Vasseur resigns with immediate effect",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Manchester United's defence keeps conceding goals ahead of January window",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Manchester City's appeal against Premier League financial breach verdict begins",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Israel's cabinet approves inquiry into 7 October 2023 attack",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Dozens feared trapped after coal mine explosion in India's West Bengal",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
