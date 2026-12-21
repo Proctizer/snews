@@ -1,54 +1,78 @@
 {
- "updated": "2026-12-21T07:05",
+ "updated": "2026-12-21T12:47",
  "days": [
   {
    "date": "2026-12-21",
    "headlines": [
     {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Frankie Valli, Four Seasons frontman, dies at 92",
+     "n": 5,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/20/frankie-valli-dead/"
+    },
+    {
      "c": "tv",
      "e": "📺",
-     "t": "Peter Gallagher joins The Gilded Age season 5 cast after season 4 finale",
+     "t": "The Gilded Age season 4 finale airs; Peter Gallagher joins season 5 cast",
      "n": 5,
      "s": "Deadline",
      "u": "https://deadline.com/2026/12/kelley-curran-the-gilded-age-seasons-4-finale-interview-1237255452/"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Manchester United bottom of Premier League at Christmas after Arsenal defeat",
-     "n": 5,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Fresh strike on Crimea bridge halts road and rail traffic",
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Six in 10 rough sleepers offered route off streets last month",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Tina Daheley named as BBC Breakfast host, succeeding Naga Munchetty",
+     "n": 3,
+     "s": "Deadline",
+     "u": "https://deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558/"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "OpenAI shuts down experimental model that built a virtual wedding world",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Investigation launched into briefings against King over Lords plan",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Frankie Valli, Four Seasons lead singer, dies at 92",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/20/frankie-valli-dead/"
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Philip Young to be sentenced for drugging and raping his wife",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Avengers: Doomsday, Dune: Part Three take $465m North American weekend",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Senate passes bill tightening export controls on advanced chips to China",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Witcher 4 director comments on Ciri and Lynx School clues in trailer",
+     "t": "Witcher 4 director discusses Ciri, Zayin and Lynx School trailer clues",
      "n": 2,
      "s": "PC Gamer",
      "u": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/"
@@ -56,7 +80,7 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "RHOBH star Bozoma Saint John hospitalized after 3-story honeymoon fall",
+     "t": "Bozoma Saint John hospitalized 21 days after honeymoon fall",
      "n": 2,
      "s": "TMZ",
      "u": "https://www.tmz.com/2026/12/20/bozoma-saint-john-injured-on-honeymoon/"
@@ -64,23 +88,47 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Made In Chelsea star Georgia Toffolo announces pregnancy with first child",
+     "t": "Brandi Glanville blames facial health issues on dental infection",
      "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16383959/Georgia-Toffolo-pregnant-husband-James-Watt-struggle-conceive.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/20/brandi-glanville-reveals-cause-of-health-issues/"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Kylie Minogue says she does not expect a Christmas No 1 with new charity version",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Guardian names Furious the best TV show of 2026",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-50-best-tv-shows-of-2026-no-1-furious"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Janet McTeer says she is supportive of the trans community ahead of Harry Potter series",
+     "t": "Lance Henriksen, actor from Aliens and Millennium, dies aged 86",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/18/janet-mcteer-harry-potter-tv-series-interview"
+     "u": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Avengers: Doomsday tops South Korean and Chinese box office charts",
+     "n": 2,
+     "s": "Variety",
+     "u": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/"
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Cambridge chancellor Chris Smith denies misconduct after university investigation",
+     "t": "Cambridge investigates chancellor Chris Smith over staff-student relationships; he denies misconduct",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
@@ -89,11 +137,26 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "US Senate passes bill tightening export controls on advanced AI chips",
+     "t": "AI-enabled hacks overwhelm cybersecurity firms, experts say",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Avengers: Doomsday and Dune: Part Three take $465m US and Canada weekend",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "New Zealand beat Australia by 77 runs in Adelaide Test",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
@@ -104,20 +167,20 @@
      "u": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Nottingham Forest beat Everton 2-1 at City Ground",
+     "c": "world",
+     "e": "🌍",
+     "t": "Ukraine strikes Crimean Bridge, suspending rail traffic for inspection",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Storm forecast to bring rain, snow and wind disruption to US Christmas travel",
+     "t": "Investigation finds Iran's military funded its arsenal with oil revenue",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
     }
    ]
   },
