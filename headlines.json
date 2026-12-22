@@ -1,6 +1,161 @@
 {
- "updated": "2026-12-21T18:37",
+ "updated": "2026-12-22T06:51",
  "days": [
+  {
+   "date": "2026-12-22",
+   "headlines": [
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "House unanimously passes AI chip export restrictions bill, 331-0",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Sopranos actor Richard Portnow dies by suicide at 79",
+     "n": 5,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/21/richard-portnow-dead/"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Four Seasons singer Frankie Valli dies aged 92",
+     "n": 4,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Aston Villa beat Chelsea 2-0 at Stamford Bridge with ten men",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Britney Spears apologizes, asks fans to stop attacking Timberlake",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/21/britney-spears-wants-fans-to-leave-justin-timberlake-alone/",
+     "upd": true
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Cambridge asks chancellor Chris Smith to step back from all duties",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Winter storm threatens US Christmas travel with snow, rain and wind",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "OpenAI shuts down internal AI model after agents hold virtual wedding",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "EU investigators join Serbia probe; US reportedly blames Russian spies",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Inspectors shut two rides at Glasgow funfair day before woman injured",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Buffalo supermarket shooter Payton Gendron convicted of federal hate crimes",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Lauren Boebert resigns from Congress early, two weeks before term ends",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "NetEase to shut down Destiny: Rising mobile game next year",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Judge dismisses lawsuit seeking tariff refunds from Sony over PlayStation prices",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Taylor Swift attends Chiefs vs. Patriots game with Donna Kelce",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/21/style/taylor-swift-wears-red-coat-and-matching-lipstick-at-chiefs-vs-patriots-game/"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Avengers: Doomsday and Dune: Part Three gross $465m in US and Canada weekend",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Imperial Brands rejects third takeover offer from Altria and Japan Tobacco",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+     "upd": true
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Archie Self beats Joe Hunt 3-2 at PDC World Championship",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "headlines": [
@@ -1241,174 +1396,6 @@
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "headlines": [
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "G20 leaders meet at Trump's Doral resort in Miami",
-     "n": 5,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "EU and Israel's foreign chiefs pledge to repair strained relations",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Justin Timberlake says Britney Spears' abortion was a mutual decision",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/15/britney-spears-feels-pain-over-justin-timberlake-documentary/",
-     "upd": true
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Katie Price's mother Amy dies aged 74 after lung disease",
-     "n": 3,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16371137/Katie-Prices-heartbroken-daughter-Princess-Andre-pays-tribute-grandmother-Amy-following-death-lung-disease-aged-74.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "upd": true
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Venezuela pardons more than 1,000 political prisoners",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "European ministers vote to develop independent astronaut programme without Nasa",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Sainsbury's says customer names and addresses accessed in data breach",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "FCA scraps £9.1bn car finance compensation scheme after figure errors",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "No 10 launches inquiry after leak of UK ambassador's memo on Trump",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump agrees to answer questions under oath in BBC lawsuit",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "KOTOR Remake developers say they do not use generative AI",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Spyro: A Realm Beyond made in two years without generative AI",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Dionne Warwick, 86, announces retirement from performing",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing"
-    },
-    {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Ofsted chief pledges fair inspections after unions criticise new system",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9j3kdgj7rl8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Burnham warns a dangerous AI incident could be weeks away",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Government moves to cut UK electric vehicle sales target",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "UK pay growth trails inflation for first time in three years",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Warren Buffett's will leaves most of his wealth to charity",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "UN says nearly 300 killed in Haiti gang raids",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Russia and Ukraine begin largest prisoner exchange of the war",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-     "upd": true
     }
    ]
   }
