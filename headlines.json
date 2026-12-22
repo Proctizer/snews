@@ -1,80 +1,71 @@
 {
- "updated": "2026-12-22T06:51",
+ "updated": "2026-12-22T12:44",
  "days": [
   {
    "date": "2026-12-22",
    "headlines": [
     {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Sopranos actor Richard Portnow dies by suicide at age 79",
+     "n": 6,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/22/sopranos-star-richard-portnow-died-from-a-shotgun-blast/"
+    },
+    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "House unanimously passes AI chip export restrictions bill, 331-0",
+     "t": "House unanimously passes AI chip export bill, sending it to Trump",
      "n": 5,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Sopranos actor Richard Portnow dies by suicide at 79",
-     "n": 5,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/21/richard-portnow-dead/"
-    },
-    {
      "c": "music",
      "e": "🎵",
-     "t": "Four Seasons singer Frankie Valli dies aged 92",
-     "n": 4,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Aston Villa beat Chelsea 2-0 at Stamford Bridge with ten men",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
+     "t": "Frankie Valli dies aged 92; cause of death revealed",
+     "n": 5,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/frankie-vallis-cause-of-death-revealed-3979605"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Britney Spears apologizes, asks fans to stop attacking Timberlake",
+     "t": "Amanda Bynes spotted with nitrous oxide canister in Los Angeles",
      "n": 3,
      "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/21/britney-spears-wants-fans-to-leave-justin-timberlake-alone/",
-     "upd": true
+     "u": "https://www.tmz.com/2026/12/22/amanda-bynes-spotted-with-alleged-nitrous-oxide-canister/"
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Cambridge asks chancellor Chris Smith to step back from all duties",
+     "t": "Cambridge says it investigated chancellor Chris Smith over relationships with students",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Winter storm threatens US Christmas travel with snow, rain and wind",
+     "c": "sport",
+     "e": "⚽",
+     "t": "Aston Villa beat Chelsea 2-0 at Stamford Bridge despite playing with 10 men",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "OpenAI shuts down internal AI model after agents hold virtual wedding",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "eu",
      "e": "🇪🇺",
-     "t": "EU investigators join Serbia probe; US reportedly blames Russian spies",
+     "t": "Mosaic unearthed at Greek school where Aristotle taught Alexander the Great",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Serbian explosives factory blast death toll rises to 20",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
@@ -83,26 +74,51 @@
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Inspectors shut two rides at Glasgow funfair day before woman injured",
+     "t": "Sixth man jailed for abusing Joanne Young after ex-husband drugged her",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "HMRC failed to tell 8.5m taxpayers hackers stole their data",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Burnham says giving young children phones is like giving cigarettes",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Buffalo supermarket shooter Payton Gendron convicted of federal hate crimes",
+     "t": "Red Cross seeks White House meeting over reported $25m sale of DC headquarters",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Lauren Boebert resigns from Congress early, two weeks before term ends",
+     "t": "Lauren Boebert resigns from Congress early after midterm loss",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "id Software rules out Fallout shooter, once explored Perfect Dark reboot",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
     },
     {
      "c": "gaming",
@@ -115,41 +131,81 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Judge dismisses lawsuit seeking tariff refunds from Sony over PlayStation prices",
+     "t": "BioShock creator Ken Levine briefly consulted on 2028 remake",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
+     "u": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+     "upd": true
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Taylor Swift attends Chiefs vs. Patriots game with Donna Kelce",
+     "t": "Charlie Forde, Josie Canseco and Corey Feldman help rescue lab beagles",
      "n": 2,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/21/style/taylor-swift-wears-red-coat-and-matching-lipstick-at-chiefs-vs-patriots-game/"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/21/josie-conseco-charlie-forde-corey-feldman-help-rescue-beagles/"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Avengers: Doomsday and Dune: Part Three gross $465m in US and Canada weekend",
+     "t": "Dunesday films gross $465 million US and Canada weekend, a record",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Imperial Brands rejects third takeover offer from Altria and Japan Tobacco",
+     "c": "edu",
+     "e": "🎓",
+     "t": "Ofsted chief defends inspections after education unions express no confidence",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9j3kdgj7rl8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Winter storm threatens holiday travel across the US Midwest and East Coast",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Anthropic releases AI-generated biology hypotheses for scientists to test",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-     "upd": true
+     "u": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Roundups list the year's biggest scientific discoveries and achievements",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Elon Musk's SpaceX gives shares to children's Trump Accounts",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "OpenAI shuts down AI model that created a virtual wedding",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Archie Self beats Joe Hunt 3-2 at PDC World Championship",
+     "t": "Archie Self, 17, beats Joe Hunt to reach PDC World Championship round three",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss"
