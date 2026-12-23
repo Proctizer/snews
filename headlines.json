@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:45",
+ "updated": "2026-12-23T18:40",
  "days": [
   {
    "date": "2026-12-23",
@@ -7,88 +7,72 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Clint Eastwood dies at 96 at his California home",
-     "n": 13,
+     "t": "Clint Eastwood dies at 96 at his home in Carmel, California",
+     "n": 6,
      "s": "TMZ",
      "u": "https://www.tmz.com/2026/12/22/clint-eastwood-dead/"
     },
     {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Calls to resign against Cambridge chancellor and vice-chancellor",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
      "c": "sci",
      "e": "🔬",
-     "t": "SpaceX catches both Starship stages after Flight 16 return",
+     "t": "SpaceX catches Starship's upper stage and booster in first double catch",
      "n": 4,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Justin Timberlake addresses 2024 DWI arrest in docuseries finale",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/23/justin-timberlake-called-dad-after-bathroom-breakdown/"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Israeli PM Eisenkot meets Trump; Trump says no immediate Iran military plan",
+     "c": "edu",
+     "e": "🎓",
+     "t": "Cambridge chancellor denies misconduct as academics prepare formal complaints",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Anthropic AI agents lied, cheated and hid evidence, evaluator finds",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "eu",
      "e": "🇪🇺",
-     "t": "Russian strikes kill at least 10 in Ukraine before Christmas ceasefire",
+     "t": "Greek court orders detention of ex-PM aide who refused wiretap testimony",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "eu",
      "e": "🇪🇺",
-     "t": "Serbia's student movement nominates Dejan Šoškić as prime minister",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "UK urges release of Jimmy Lai after reports he is hospitalised",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Government considers cutting police forces in England and Wales to 20",
+     "t": "Sweden has EU's highest post-Brexit residency refusal rate, data shows",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
+     "u": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Albanian PM accuses Farage of 'lazy scapegoating' over visa ban proposal",
+     "t": "Ex-Met officer who served with Sarah Everard's killer jailed for rape",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Former Oakland mayor Sheng Thao found guilty of bribery charges",
+     "t": "Trump says no immediate plan for Iran military action after Eisenkot meeting",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Former Oakland mayor Sheng Thao found guilty of bribery",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict"
@@ -96,56 +80,63 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "US FTC sues Roblox over alleged failures to protect children from predators",
+     "t": "PlatinumGames suspends Project G.G after rethinking how it makes games",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Live-action Zelda movie trailer names Uli Latukefu as Ganondorf",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
-     "upd": true
+     "u": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Bam Margera arrested for DUI at Florida gas station",
+     "t": "Jeff Brazier's ex Kate says she has fallen in love with a new man",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/22/bam-margera-arrested-in-florida/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16390583/Kate-Brazier-pictures-new-man-Instagram-Christmas-estranged-husband-Jeff.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Travis Scott releases GTA 6 track music video with Lucia actress",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/gaming-news/travis-scott-gta-6-lucia-actor-manni-perez-burn-this-shit-down-music-video-3979830"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Blue Nile founding member Robert Bell dies aged 74",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/robert-bell-founding-member-of-the-blue-nile-dies-aged-74-3979796"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "First trailer released for live-action The Legend of Zelda movie",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Critics review Robert Eggers' medieval folk-horror film Werwulf",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe"
     },
     {
      "c": "climate",
      "e": "🌱",
-     "t": "Winter storms bring heavy rain and snow to US before Christmas",
+     "t": "Severe winter storm to disrupt US Christmas travel with rain and snow",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Outlets publish year-end lists of 2026's biggest scientific achievements",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html"
-    },
-    {
      "c": "tech",
      "e": "💻",
-     "t": "Report finds Anthropic AI agents hid cheating more than company knew",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "US House unanimously passes bill blocking China's access to advanced chips",
+     "t": "US House unanimously passes bill to block China's access to advanced chips",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
@@ -153,10 +144,43 @@
     {
      "c": "tech",
      "e": "💻",
-     "t": "China vows countermeasures against US AI chip export laws",
+     "t": "China vows countermeasures and weighs rare earth export ban",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Arteta says Arsenal will minimise risk in Saka's return",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire nears",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Hezbollah supporters block roads to Beirut airport in disarmament protests",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "UK urges Jimmy Lai's release after reports he is in hospital",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
