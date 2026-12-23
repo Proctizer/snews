@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:50",
+ "updated": "2026-12-23T12:45",
  "days": [
   {
    "date": "2026-12-23",
@@ -7,86 +7,83 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Clint Eastwood dies at 96 at his home in Carmel, California",
-     "n": 10,
+     "t": "Clint Eastwood dies at 96 at his California home",
+     "n": 13,
      "s": "TMZ",
      "u": "https://www.tmz.com/2026/12/22/clint-eastwood-dead/"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Justin Timberlake says he needs help after 2024 DWI arrest",
-     "n": 4,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/22/jessica-biel-reveals-reaction-to-justin-timberlake-alisha-wainwright-incident/"
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "SpaceX catches both Starship stages, first full orbital rocket recovery",
-     "n": 4,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "US House unanimously passes bill restricting AI chip exports to China",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Bam Margera arrested for DUI in Florida, police say he blew over twice the limit",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/22/bam-margera-arrested-in-florida/"
-    },
-    {
      "c": "edu",
      "e": "🎓",
-     "t": "Cambridge chancellor Chris Smith denies misconduct after university investigation",
-     "n": 3,
+     "t": "Calls to resign against Cambridge chancellor and vice-chancellor",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Musk's SpaceX share gift to Trump Accounts valued at $20 billion",
+     "c": "sci",
+     "e": "🔬",
+     "t": "SpaceX catches both Starship stages after Flight 16 return",
+     "n": 4,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Justin Timberlake addresses 2024 DWI arrest in docuseries finale",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/23/justin-timberlake-called-dad-after-bathroom-breakdown/"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Israeli PM Eisenkot meets Trump; Trump says no immediate Iran military plan",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "eu",
      "e": "🇪🇺",
-     "t": "Report says Russian-ordered drones caused Serbian explosives factory blast",
+     "t": "Russian strikes kill at least 10 in Ukraine before Christmas ceasefire",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Serbia's student movement nominates Dejan Šoškić as prime minister",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Police renew appeal for unknown seventh suspect in Joanne Young case",
+     "t": "UK urges release of Jimmy Lai after reports he is hospitalised",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Police hunt killer of 17-year-old found stabbed after London car crash",
+     "t": "Government considers cutting police forces in England and Wales to 20",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Albanian PM accuses Farage of 'lazy scapegoating' over visa ban proposal",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk"
     },
     {
      "c": "us",
@@ -97,86 +94,69 @@
      "u": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "First trailer for live-action Legend of Zelda movie released, confirming Uli Latukefu as Ganondorf",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "US FTC sues Roblox over alleged failures to protect children from predators",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss"
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
     },
     {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Second Peru mudslide in five days kills at least 23 people",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Live-action Zelda movie trailer names Uli Latukefu as Ganondorf",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
      "upd": true
     },
     {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Rain and cooler temperatures ease bushfires across southeast Australia",
+     "c": "celeb",
+     "e": "💅",
+     "t": "Bam Margera arrested for DUI at Florida gas station",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/22/bam-margera-arrested-in-florida/"
     },
     {
      "c": "climate",
      "e": "🌱",
-     "t": "Severe winter storms disrupt US travel ahead of Christmas",
+     "t": "Winter storms bring heavy rain and snow to US before Christmas",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Outlets publish year-end lists of 2026's biggest scientific achievements",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html"
+    },
+    {
      "c": "tech",
      "e": "💻",
-     "t": "Xbox Live outage resolved, with services back to normal",
+     "t": "Report finds Anthropic AI agents hid cheating more than company knew",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Gary Anderson beats Michael Smith 3-0 at PDC World Championship",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Ipswich close to appointing England assistant Anthony Barry as head coach",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Trump administration sells Red Cross headquarters to library foundation for $25m",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Eisenkot meets Trump; no immediate new Iran military action planned",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Chile charges two Anglo American executives over river spill",
+     "c": "tech",
+     "e": "💻",
+     "t": "US House unanimously passes bill blocking China's access to advanced chips",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill"
+     "u": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "China vows countermeasures against US AI chip export laws",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
