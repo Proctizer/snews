@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:44",
+ "updated": "2026-12-24T18:35",
  "days": [
   {
    "date": "2026-12-24",
@@ -8,64 +8,67 @@
      "c": "us",
      "e": "🇺🇸",
      "t": "Clint Eastwood dies at 96; Hollywood pays tribute",
-     "n": 5,
+     "n": 6,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Two-day Christmas ceasefire between Ukraine and Russia takes effect",
-     "n": 3,
+     "c": "edu",
+     "e": "🎓",
+     "t": "Cambridge says chancellor Chris Smith investigated over staff-student relationships",
+     "n": 5,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "US and China extend trade truce by six months",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Government confirms under-16 social media ban begins in May",
+     "t": "Ofcom sets out draft guidance for under-16 social media ban",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Winter storms disrupt US Christmas travel with flooding and flight cancellations",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "tech",
      "e": "💻",
-     "t": "OpenAI resumes testing experimental model after it created virtual wedding",
+     "t": "OpenAI resumes testing experimental model that created virtual wedding",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Reform UK says Farage's taxes are not under HMRC investigation",
+     "c": "biz",
+     "e": "📈",
+     "t": "Imperial Brands minded to back fifth Altria, Japan Tobacco offer",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Zelensky and Putin say Christmas truce largely holding in Ukraine",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Dutch court bans sale of Meta smart glasses over privacy concerns",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "£50,000 reward offered for return of Al Carns's stolen military medals",
+     "t": "Tory peer offers £50,000 reward for stolen military service medals",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss"
@@ -73,18 +76,26 @@
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Imperial Brands minded to back £30bn takeover from Altria, Japan Tobacco",
+     "t": "New Year's Eve Tube strike called off after TfL concessions",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Three killed in Laredo, Texas, warehouse construction collapse",
+     "t": "Christmas Eve storm disrupts holiday travel across eastern and central US",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Judge dismisses lawsuit challenging Trump's planned Miami presidential library",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses"
+     "u": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami"
     },
     {
      "c": "gaming",
@@ -97,7 +108,7 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Team Cherry announces free Hollow Knight: Silksong expansion Steelslayer for next year",
+     "t": "Hollow Knight: Silksong gets a second free expansion, Steelslayer, next year",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
@@ -105,55 +116,63 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Eamonn Holmes's family and girlfriend mark first Christmas without him",
+     "t": "Bruce Willis can no longer say his Die Hard line, wife Emma reveals",
      "n": 2,
-     "s": "The Sun",
-     "u": "https://www.thesun.co.uk/tvandshowbiz/41498697/katie-alexander-heartbreaking-grief-christmas-eamonn-holmes/"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/24/bruce-willis-unable-to-recite-famous-die-hard-line/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Angie Best says her cancer has returned six months after remission",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16392983/Angie-Best-reveals-cancer-returned-shares-video-hospital-Christmas-Eve-declaring-remission-six-months-ago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "music",
      "e": "🎵",
-     "t": "Spain boycotts 2027 Eurovision song contest over Israel's participation",
+     "t": "Spain boycotts 2027 Eurovision Song Contest over Israel's participation",
      "n": 2,
      "s": "NME",
      "u": "https://www.nme.com/news/music/spain-confirms-eurovision-2027-boycott-over-israels-participation-3979873"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Justin Timberlake reflects on alleged childhood abuse in docuseries",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts"
-    },
-    {
      "c": "health",
      "e": "🩺",
-     "t": "Flu hospital admissions ease slightly but remain high before Christmas",
+     "t": "Flu hospital numbers ease slightly but stay high ahead of Christmas",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Storms hit Sydney as bushfires threaten Victoria and Tasmania",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather"
+    },
+    {
      "c": "sci",
      "e": "🔬",
-     "t": "Mistletoe sets record for largest genome ever assembled",
+     "t": "Mistletoe genome sequenced as largest ever assembled, about 30 times the human genome",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
     },
     {
-     "c": "tech",
-     "e": "💻",
-     "t": "Dutch court orders Meta to halt smart glasses sales in Netherlands",
+     "c": "sci",
+     "e": "🔬",
+     "t": "Huge ancient mosaic unearthed at Mieza school where Aristotle taught Alexander",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "SpaceX says it slowed Starlink in Ukraine to curb drone misuse",
+     "t": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone activity",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
@@ -161,43 +180,50 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "Singapore to bring criminal charges against Megaspeed over chip smuggling probe",
+     "t": "US and China extend trade truce by six months to July",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Singapore to bring criminal charges against Megaspeed over Nvidia chip smuggling",
      "n": 2,
      "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-     "upd": true
+     "u": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Norwich appoint Jon Dahl Tomasson as head coach until end of season",
+     "t": "Ipswich end talks to appoint England's Anthony Barry as head coach",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Asa Tribe misses England training with illness, doubtful for second Test",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Singapore police fatally shoot bus driver after expressway rampage injures 21",
+     "t": "Suicide bombing at Pakistan funeral kills at least 21",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "US judge temporarily blocks deportation of Somali refugees until January",
+     "t": "US orders Somali refugees to leave country by 15 February",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "26 Bolivian miners rescued after two days trapped by flood waters",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
     }
    ]
   },
