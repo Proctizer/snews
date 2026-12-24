@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:51",
+ "updated": "2026-12-24T12:44",
  "days": [
   {
    "date": "2026-12-24",
@@ -7,33 +7,57 @@
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Judge temporarily blocks deportation of Somali refugees until January",
+     "t": "Clint Eastwood dies at 96; Hollywood pays tribute",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Two-day Christmas ceasefire between Ukraine and Russia takes effect",
      "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "US and China extend trade truce by six months",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Government confirms under-16 social media ban begins in May",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "sci",
      "e": "🔬",
-     "t": "Severe winter storms disrupt US holiday travel ahead of Christmas",
+     "t": "Winter storms disrupt US Christmas travel with flooding and flight cancellations",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Final supermoon of 2026 brightens skies, largest since 2018",
+     "c": "tech",
+     "e": "💻",
+     "t": "OpenAI resumes testing experimental model after it created virtual wedding",
      "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Reform UK says HMRC is not investigating Farage's taxes despite his remarks",
+     "t": "Reform UK says Farage's taxes are not under HMRC investigation",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss"
@@ -41,151 +65,139 @@
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Thieves steal Al Carns's military medals; £50k reward offered",
+     "t": "£50,000 reward offered for return of Al Carns's stolen military medals",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Imperial Brands minded to back £30bn takeover from Altria, Japan Tobacco",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Three workers killed in Texas warehouse construction collapse near Laredo",
+     "t": "Three killed in Laredo, Texas, warehouse construction collapse",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses"
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "US and China extend trade truce for six months",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Brotato suspends Steam Workshop support over malicious AI-made mods",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Hollow Knight: Silksong gets second free expansion, Steelslayer, next year",
+     "t": "Team Cherry announces free Hollow Knight: Silksong expansion Steelslayer for next year",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
     },
     {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Uli Latukefu confirmed as Ganondorf in live-action Zelda movie",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
-     "upd": true
-    },
-    {
      "c": "celeb",
      "e": "💅",
-     "t": "Clint Eastwood died of natural causes, coroner confirms",
+     "t": "Eamonn Holmes's family and girlfriend mark first Christmas without him",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/23/clint-eastwood-cause-of-death/",
-     "upd": true
+     "s": "The Sun",
+     "u": "https://www.thesun.co.uk/tvandshowbiz/41498697/katie-alexander-heartbreaking-grief-christmas-eamonn-holmes/"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Elon Musk and Ashley St. Clair reach custody settlement",
+     "c": "music",
+     "e": "🎵",
+     "t": "Spain boycotts 2027 Eurovision song contest over Israel's participation",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/23/elon-musk-ashley-st-clair-custody-dispute-settlement/"
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/spain-confirms-eurovision-2027-boycott-over-israels-participation-3979873"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Zoella returns to YouTube after 12-month absence from social media",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16391523/Zoe-Sugg-returns-social-media-year-cryptically-says-20-reasons-Ive-away.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "Emily in Paris stars hint at possible return after final season",
-     "n": 2,
-     "s": "Deadline",
-     "u": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/"
-    },
-    {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Chancellor Chris Smith steps back on interim basis and criticises vice-chancellor",
+     "c": "ent",
+     "e": "🎬",
+     "t": "Justin Timberlake reflects on alleged childhood abuse in docuseries",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-     "upd": true
+     "u": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts"
     },
     {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Cambridge chancellor and vice-chancellor face calls to resign",
+     "c": "health",
+     "e": "🩺",
+     "t": "Flu hospital admissions ease slightly but remain high before Christmas",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Mistletoe sets record for largest genome ever assembled",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans"
+     "u": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "SpaceX says it restricted Starlink in Ukraine over drone use",
+     "t": "Dutch court orders Meta to halt smart glasses sales in Netherlands",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "SpaceX says it slowed Starlink in Ukraine to curb drone misuse",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "tech",
-     "e": "💻",
-     "t": "US Senate passes bill to restrict China's access to advanced chips",
+     "c": "biz",
+     "e": "📈",
+     "t": "Singapore to bring criminal charges against Megaspeed over chip smuggling probe",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
      "upd": true
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Van Gerwen reaches PDC World Championship last 32 as seeds exit",
+     "t": "Norwich appoint Jon Dahl Tomasson as head coach until end of season",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "West Brom 'great escape' goalkeeper Russell Hoult dies aged 54",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Al-Nassr beat Al-Ahli 3-1 to win Saudi Super Cup; Ronaldo scores",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Two-day Christmas ceasefire between Ukraine and Russia takes effect",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Singapore police shoot dead bus driver after expressway chase",
+     "t": "Singapore police fatally shoot bus driver after expressway rampage injures 21",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "US judge temporarily blocks deportation of Somali refugees until January",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "26 Bolivian miners rescued after two days trapped by flood waters",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
     }
    ]
   },
