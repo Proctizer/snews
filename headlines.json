@@ -1,6 +1,185 @@
 {
- "updated": "2026-12-24T18:35",
+ "updated": "2026-12-25T06:53",
  "days": [
+  {
+   "date": "2026-12-25",
+   "headlines": [
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Russia and Ukraine accuse each other of breaching Christmas truce",
+     "n": 5,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Trump says he will sign bill restricting Chinese access to advanced AI chips",
+     "n": 3,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+     "upd": true
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Government confirms under-16 social media ban will start in May",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Christmas Eve storms bring flight cancellations and flood warnings to US",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Dutch court bans sale of Meta smart glasses over privacy concerns",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Several UK festive swims cancelled over new RNLI water safety guidelines",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Judge orders ICE to disclose locations of detainees facing removal",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Fortnite players receive $48 million in refunds from Epic FTC settlement",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Saber CEO says KOTOR 2 revival is more likely than not",
+     "n": 2,
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Future sued by ex Brittni Mealy over alleged sexual assault",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/24/future-baby-mama-sues-him-for-sexual-assault/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Clint Eastwood died of natural causes, coroner confirms",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/23/clint-eastwood-cause-of-death/",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Katie Price shares tribute to late mother Amy on Christmas Eve",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16393257/Katie-Price-tribute-mother-Amy-Christmas-Eve-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "Emily in Paris final season premieres on Netflix on Christmas Eve",
+     "n": 2,
+     "s": "Deadline",
+     "u": "https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Over 170 hikers relocated from fire-threatened Tasmanian national park",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+     "upd": true
+    },
+    {
+     "c": "sci",
+     "e": "🔬",
+     "t": "Christmas Eve spacewalk fails to disconnect ammonia line on ISS coolant pump",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Jake Paul knocked out by Cedric Doumbe in Dubai",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Jack Draper will miss Australian Open while recovering from arm injury",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Judge temporarily blocks US deportation of Somali refugees until January",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Bangladesh tightens security as ousted leader Sheikh Hasina vows return",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "26 Bolivian miners rescued after floods trapped them underground",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "headlines": [
@@ -1233,191 +1412,6 @@
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "headlines": [
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham says new senate will have about 400 members and consult King",
-     "n": 5,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Congress overrides Trump's veto of Epstein files bill",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Arbitration panels award sky-high prices for medical procedures, Times finds",
-     "n": 3,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "IO Interactive confirms a 007 First Light sequel is in development",
-     "n": 3,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Justin Timberlake says he was abused as a toddler at a daycare centre",
-     "n": 3,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddler-at-daycare-3979271"
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Times investigation finds Colossal Biosciences overstated achievements, sidestepped rules",
-     "n": 3,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Met Office expects 2026 to be UK's warmest year on record",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "US commerce secretary grilled by senators over Nvidia chips in China",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Ranulph Fiennes's wife has power of attorney suspended over welfare concerns",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Senate passes farm bill, sending it to Trump's desk",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Prince Harry and Meghan Markle travel to California with children for Christmas",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/18/meghan-markle-prince-harry-spending-christmas-california/"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Dune: Part Three and Avengers: Doomsday open on the same night, dubbed 'Dunesday'",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Britain faces over 100 cyber-attacks a week, watchdog says",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "Anthropic unveils hundreds of potential biological AI discoveries",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Construction firms found to have run cartel rigging public project bids",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "UK retail sales rise 0.3% in November, helped by GTA VI",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "England take control of first Test against South Africa",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Henry Coates knocks out Peter Wright at PDC World Championship",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Arsenal Women appoint Nick Cushing as head coach until 2029",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Canada's top court strikes down random police traffic stops over profiling",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Royal commission finds no intelligence failure before Bondi shooting",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "German states back commission to assess possible ban on AfD",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
