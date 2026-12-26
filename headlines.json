@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-25T18:37",
+ "updated": "2026-12-26T06:40",
  "days": [
+  {
+   "date": "2026-12-26",
+   "headlines": [
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Hilary Swank gives birth to third child at age 52",
+     "n": 3,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/25/hilary-swank-gives-birth/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "HBO's Harry Potter series premieres with first two episodes on Christmas Day",
+     "n": 3,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/26/entertainment/j-k-rowling-praises-hbos-harry-potter-show-fiercely-defends-casting/"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Trump will not veto bill blocking China's access to advanced chips",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Finland downs object crossing Russian border; Nato pledges eastern defence boost",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Several festive swims cancelled after new RNLI water safety guidance",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmy00nllz017o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "PC Gamer's 2026 awards: Razer Blade 16, GameSir Nova Lite 2",
+     "n": 2,
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Lucy Beaumont warns of TV industry abuse in Channel 4 Christmas message",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16394189/lucy-beaumont-warning-abuse-predatory-behaviour-tv-channel-4-christmas-david-walliams.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Wham!'s 'Last Christmas' becomes UK Christmas Number One for third time",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Fire at Brazilian retirement home kills at least 14 people",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Nepal flood victims identified at mass burial site as families wait",
+     "n": 2,
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "headlines": [
@@ -1220,214 +1306,6 @@
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "headlines": [
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Guardian names Tinashe's Popstar its album of 2026",
-     "n": 6,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
-     "upd": true
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Avengers: Doomsday opens to record $180 million US opening day",
-     "n": 6,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "China cancels Dune: Part Three premiere and advance screenings",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Lutnick rejects blame for Nvidia chip smuggling at Senate hearing",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Ackerman hits century as South Africa chase 551 in first Test",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "German states vote to examine whether far-right AfD can be banned",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Migrant boat hits rocks off Lampedusa, killing 19 people",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Cambridge chancellor Chris Smith steps back amid misconduct investigation",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Three people die in house fire in Londonderry",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Luigi Mangione sentenced to more than 35 years for killing UnitedHealthcare CEO",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Off-duty federal agent fatally shoots woman in San Francisco road rage incident",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Rubio says thousands of Somali refugees without green cards can be deported",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "BioShock remake passes 1 million wishlists within a week of reveal",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Ace Combat 8 launches free Steam demo with first four missions",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Vampire Survivors developer releases free party game Vampire Party",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/vampire-survivors-party-game-free"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Kim Kardashian wears leather and fur at SKIMS holiday party",
-     "n": 2,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/19/style/kim-kardashian-takes-the-plunge-in-leather-and-fur-for-skims-holiday-party/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Kate Garraway and Liam Halligan attend Piers Morgan's Christmas party together",
-     "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16381913/Kate-Garraway-flashes-smile-arrives-boyfriend-Liam-Halligan-star-studded-festive-party-ahead-Christmas-together.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Rosie O'Donnell's daughter Chelsea released from Wisconsin prison",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/19/rosie-odonnell-daughter-chelsea-released-from-prison/"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Elton John and CMAT's 'Step Into Christmas' hits UK No 1 after 53 years",
-     "n": 2,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381"
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "Justin Timberlake docuseries says he was abused as a toddler",
-     "n": 2,
-     "s": "Deadline",
-     "u": "https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Accused Rihanna home shooter sought ChatGPT advice, court records show",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "health",
-     "e": "🩺",
-     "t": "NHS to trial Australian alcohol dependence treatment with 500 problem drinkers",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs"
-    },
-    {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Mudslide in Peru kills at least 21 people",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Cybersecurity firms report surge in AI-enabled cyber-attacks",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Manchester City beat Hull City 2-1 at Etihad Stadium",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
