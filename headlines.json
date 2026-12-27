@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:41",
+ "updated": "2026-12-27T12:38",
  "days": [
   {
    "date": "2026-12-27",
@@ -7,16 +7,16 @@
     {
      "c": "ent",
      "e": "🎬",
-     "t": "HBO's Harry Potter series premieres with mixed critic reviews",
-     "n": 5,
+     "t": "HBO's Harry Potter series premieres on Christmas Day",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Trump hints US military action against Cuba could be imminent; lawmakers warn",
-     "n": 4,
+     "t": "Trump hints US military action against Cuba could be imminent",
+     "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
      "upd": true
@@ -24,41 +24,31 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Manchester City beat Newcastle 2-1 with Doku goal",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "US extends China trade truce six months as Trump weighs tighter chip curbs",
+     "t": "Doku's curling goal gives Man City a 2-1 win over Newcastle",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Hull draw 1-1 with Liverpool after Egan equaliser",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Finland accuses Russia of new airspace violation days after missile shootdown",
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Rail passengers urged to avoid Sunday travel amid strikes",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Campaigners and MPs urge government to ban trail hunting",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Four killed, including three children, in Florida apartment stabbing",
+     "t": "Florida man fatally stabs mother and three children in apartment",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children"
@@ -66,15 +56,15 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Blueface's mother punches ex Jaidyn Alexis during Christmas livestream",
+     "t": "Made In Chelsea's Maeva D'Ascanio reveals thyroid cancer diagnosis, surgery planned",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/26/jaidyn-alexis-slams-ex-blueface-and-his-mom-karlissa-after-fight/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16395289/Made-Chelsea-Maeva-DAscanio-34-thyroid-cancer-difficult-journey-surgery-treatment.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Holly Ramsay shares first Christmas with baby daughter Daphne",
+     "t": "Holly Ramsay and Adam Peaty celebrate first Christmas with daughter Daphne",
      "n": 2,
      "s": "Daily Mail",
      "u": "https://www.dailymail.com/tvshowbiz/article-16395401/Holly-Ramsay-magical-Christmas-baby-daughter-Molly-Mae-Hague-celebrity-Boxing-Day-posts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
@@ -82,15 +72,23 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Maeva D'Ascanio reveals papillary thyroid cancer, set for surgery",
+     "t": "Alexandra Burke wins The Masked Singer Christmas Special as Little Donkey",
      "n": 2,
      "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16395289/Made-Chelsea-Maeva-DAscanio-34-thyroid-cancer-difficult-journey-surgery-treatment.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "u": "https://www.dailymail.com/tvshowbiz/article-16395317/Alexandra-Burke-wins-Masked-Singer-Christmas-Special-Little-Donkey-Richard-Cole.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Big Audio Dynamite drummer Greg Roberts dies aged 70",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929"
     },
     {
      "c": "tv",
      "e": "📺",
-     "t": "Yellowjackets episode 'Other Ty' shows Tai and Van's relationship collapsing",
+     "t": "Yellowjackets season 4 episode 'Other Ty' reveals Tai and Van's relationship collapse",
      "n": 2,
      "s": "Deadline",
      "u": "https://deadline.com/2026/12/yellowjackets-jasmin-savoy-brown-liv-hewson-relationship-collapse-1237258934/"
@@ -98,16 +96,23 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "Imperial Brands agrees to £30bn takeover by Altria and Japan Tobacco",
+     "t": "China warns US chip law could cause global economic chaos",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Brighton beat Fulham 4-0, Hinshelwood scores twice",
+     "t": "Egan's late equaliser earns Hull a 1-1 draw with Liverpool",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Hinshelwood scores twice as Brighton beat Fulham 4-0",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
@@ -115,20 +120,18 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "Chad army says it killed over 200 Boko Haram fighters",
+     "t": "Israeli strike kills Hezbollah's top military commander in Lebanon",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Russia launches strikes on Kyiv as Christmas truce ends",
+     "t": "Pro-Netanyahu protesters clash with police in Tel Aviv",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
