@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:38",
+ "updated": "2026-12-27T18:31",
  "days": [
   {
    "date": "2026-12-27",
@@ -7,48 +7,55 @@
     {
      "c": "ent",
      "e": "🎬",
-     "t": "HBO's Harry Potter series premieres on Christmas Day",
-     "n": 4,
+     "t": "HBO Harry Potter series debuts with mixed reviews, 2.7m UK streams",
+     "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump hints US military action against Cuba could be imminent",
+     "c": "world",
+     "e": "🌍",
+     "t": "More than 20 killed in crush at Cameroon stadium before rapper's concert",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Doku's curling goal gives Man City a 2-1 win over Newcastle",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Rail passengers urged to avoid Sunday travel amid strikes",
+     "t": "Adam Salah, 19, charged with murder of 17-year-old Archie Cruxton",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Rail passengers urged to avoid Sunday travel in northern England, Scotland",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Campaigners and MPs urge government to ban trail hunting",
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Northeast braces for powerful nor'easter with flood watches in major cities",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Florida man fatally stabs mother and three children in apartment",
+     "t": "Colorado man, 75, charged with 1970 murder of 15-year-old Marilee Burt",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Man kills mother and three children in Florida apartment stabbing",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children"
@@ -56,82 +63,76 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Made In Chelsea's Maeva D'Ascanio reveals thyroid cancer diagnosis, surgery planned",
+     "t": "Livvy Dunne says Paul Skenes proposed in a rooftop NYC engagement",
      "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16395289/Made-Chelsea-Maeva-DAscanio-34-thyroid-cancer-difficult-journey-surgery-treatment.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/27/livvy-dunne-paul-skenes-engaged/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Holly Ramsay and Adam Peaty celebrate first Christmas with daughter Daphne",
+     "t": "Big Audio Dynamite drummer Greg Roberts dies aged 70 on Christmas Eve",
      "n": 2,
      "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16395401/Holly-Ramsay-magical-Christmas-baby-daughter-Molly-Mae-Hague-celebrity-Boxing-Day-posts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "u": "https://www.dailymail.com/tvshowbiz/article-16395995/Big-Audio-Dynamite-drummer-Greg-Roberts-dies-Christmas.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Alexandra Burke wins The Masked Singer Christmas Special as Little Donkey",
+     "t": "Stephen Merchant's girlfriend Mircea Monroe seen wearing ring, sparking engagement rumours",
      "n": 2,
      "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16395317/Alexandra-Burke-wins-Masked-Singer-Christmas-Special-Little-Donkey-Richard-Cole.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "u": "https://www.dailymail.com/tvshowbiz/article-16395955/Stephen-Merchant-girlfriend-Mircea-Monroe-spark-engagement-rumours.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
-     "c": "music",
-     "e": "🎵",
-     "t": "Big Audio Dynamite drummer Greg Roberts dies aged 70",
+     "c": "edu",
+     "e": "🎓",
+     "t": "UK government confirms under-16 social media ban starting in May",
      "n": 2,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929"
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "Yellowjackets season 4 episode 'Other Ty' reveals Tai and Van's relationship collapse",
-     "n": 2,
-     "s": "Deadline",
-     "u": "https://deadline.com/2026/12/yellowjackets-jasmin-savoy-brown-liv-hewson-relationship-collapse-1237258934/"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "China warns US chip law could cause global economic chaos",
+     "t": "UK Boxing Day footfall falls 10-11% on last year",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Egan's late equaliser earns Hull a 1-1 draw with Liverpool",
+     "t": "João Pedro scores hat-trick on Chelsea return, then limps off injured",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Hinshelwood scores twice as Brighton beat Fulham 4-0",
+     "t": "Gus Atkinson's batting gives England 20-run first-innings lead over South Africa",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Israeli strike kills Hezbollah's top military commander in Lebanon",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "t": "Pro-Netanyahu protesters clash with police and break through Tel Aviv highway barricades",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Israeli military strikes Hezbollah chief of staff Bilal Abu Issa in Lebanon",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
