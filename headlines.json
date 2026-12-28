@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-27T18:31",
+ "updated": "2026-12-28T07:07",
  "days": [
+  {
+   "date": "2026-12-28",
+   "headlines": [
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Rashford scores as Man Utd beat Nottingham Forest 2-0 at Old Trafford",
+     "n": 6,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Radomir Saičić wins Serbia's presidential election with almost 85% of vote",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Trump will not sign AI chip export bill, allowing it to advance",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Arsenal held to draw by Crystal Palace, lead at top cut to four points",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Cameroon arrests concert organisers after 21 die in stadium crush",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Trump says US has chance to free Cuba amid military speculation",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "TUC warns against real-terms pay cuts for public sector workers",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "UK government says no basis for majority in Northern Ireland to leave union",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Trump Jr says campaigning for Republicans was harder amid Iran war",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "PC Gamer picks PowerA headset and Wooting keyboard as 2026 best",
+     "n": 2,
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Kate Beckinsale returns to social media after months away",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/27/kate-beckinsale-returns-to-social-media/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Ambika Mod splits from boyfriend Andy Sellers after two years",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16396515/Black-Doves-star-Ambika-Mod-split-boyfriend-Andy-Sellers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Cindy Crawford and family holiday in Mexico after Presley Gerber's death",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/27/cindy-crawford-rande-kaia-gerber-vacation-after-presley-death/"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Big Audio Dynamite and Dreadzone drummer Greg Roberts dies aged 70",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Calls for Cambridge chancellor and vice-chancellor to resign",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Singapore charges Megaspeed over Nvidia chip smuggling",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Rail passengers urged to avoid Sunday travel across northern England and Scotland",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "South Africa apologise after Markram's bat strikes England fan",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Ukraine strikes Russian plant with its own ballistic missiles",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "headlines": [
@@ -1126,205 +1287,6 @@
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "headlines": [
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Philip Young jailed for life for drugging and raping ex-wife Joanne",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Senate passes chip export-control bill as China vows countermeasures",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "IO Interactive: 007 First Light sequel unrelated to Pattinson's Bond films",
-     "n": 3,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
-     "upd": true
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Kanye West and Bianca Censori renew wedding vows in all-white ceremony",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/21/kanye-west-bianca-censori-vow-renewal-footage/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Frankie Valli dies aged 92, surrounded by family and friends",
-     "n": 3,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/21/entertainment/inside-frankie-vallis-final-hours-before-his-death-at-age-92/"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "OpenAI shuts down experimental model after it created a virtual 'wedding'",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "EU sends investigators to Serbia to help probe deadly explosions",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Alex Jenkinson denies charges over sprint at Andrew Mountbatten-Windsor's car",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham says investigation under way into anonymous briefings against King",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Hundreds of thousands lose power in Pacific Northwest as storm hits",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Rochester and Monroe County sue over Trump's Lake Ontario renaming",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Mass Effect: Universe prototype footage shows planned biotic ability",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "AI clones of video games are flooding the market",
-     "n": 2,
-     "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Big Brother star Amber Siyavus died of fentanyl and methamphetamine, officials confirm",
-     "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/21/amber-siyavus-cause-of-death/"
-    },
-    {
-     "c": "music",
-     "e": "🎵",
-     "t": "Kylie Minogue releases Christmas track with children's choir for charity",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle"
-    },
-    {
-     "c": "tv",
-     "e": "📺",
-     "t": "Furious named the best TV show of 2026 in the Guardian's top 50",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-50-best-tv-shows-of-2026-no-1-furious"
-    },
-    {
-     "c": "ent",
-     "e": "🎬",
-     "t": "Aliens and Terminator actor Lance Henriksen dies at 86",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "sci",
-     "e": "🔬",
-     "t": "Ursid meteor shower peaks this week, visible in night sky",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "tech",
-     "e": "💻",
-     "t": "AI-enabled hacking attacks leave cybersecurity firms overwhelmed, experts say",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
-    },
-    {
-     "c": "biz",
-     "e": "📈",
-     "t": "Imperial Brands rejects £29bn bid from Altria and Japan Tobacco",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Beau Greaves reaches PDC World Championship third round, second woman to do so",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Flash floods in Ecuador's San Vicente kill 19, including five children",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Ukraine strikes Crimean Bridge, suspending rail traffic for damage inspection",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Iran's military uses oil wealth to fund its arsenal, analysis finds",
-     "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
     }
    ]
   }
