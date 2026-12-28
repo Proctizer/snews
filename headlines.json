@@ -1,90 +1,57 @@
 {
- "updated": "2026-12-28T07:07",
+ "updated": "2026-12-28T12:47",
  "days": [
   {
    "date": "2026-12-28",
    "headlines": [
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Rashford scores as Man Utd beat Nottingham Forest 2-0 at Old Trafford",
-     "n": 6,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "eu",
-     "e": "🇪🇺",
-     "t": "Radomir Saičić wins Serbia's presidential election with almost 85% of vote",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Trump will not sign AI chip export bill, allowing it to advance",
+     "t": "Trump says he will not sign AI chip export control bill",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Arsenal held to draw by Crystal Palace, lead at top cut to four points",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "PC Gamer names 2026 hardware award winners for GPU, headset and keyboard",
      "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Cameroon arrests concert organisers after 21 die in stadium crush",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Trump says US has chance to free Cuba amid military speculation",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "TUC warns against real-terms pay cuts for public sector workers",
+     "t": "MPs urge UK to condemn US strike on Havana",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "TUC says government cannot tackle cost of living with pay cuts",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "UK government says no basis for majority in Northern Ireland to leave union",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Trump Jr says campaigning for Republicans was harder amid Iran war",
+     "t": "Trump Jr says campaigning for Republicans was 'harder' in 2026",
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
     },
     {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "PC Gamer picks PowerA headset and Wooting keyboard as 2026 best",
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Shooting at California Sikh temple injures six; one person detained",
      "n": 2,
-     "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
     },
     {
      "c": "celeb",
@@ -97,65 +64,87 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Ambika Mod splits from boyfriend Andy Sellers after two years",
+     "t": "Ruth Jones says Gwyneth Paltrow snubbed her on Emma set",
      "n": 2,
      "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16396515/Black-Doves-star-Ambika-Mod-split-boyfriend-Andy-Sellers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "u": "https://www.dailymail.com/tvshowbiz/article-16396127/Ruth-Jones-rudely-snubbed-star-Gwyneth-Paltrow-filming-Emma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Cindy Crawford and family holiday in Mexico after Presley Gerber's death",
+     "t": "Jesy Nelson celebrates first Christmas with boyfriend Ben Davies",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/27/cindy-crawford-rande-kaia-gerber-vacation-after-presley-death/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16396585/Jesy-Nelson-celebrates-special-Christmas-boyfriend-Ben-Davies.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "music",
      "e": "🎵",
-     "t": "Big Audio Dynamite and Dreadzone drummer Greg Roberts dies aged 70",
-     "n": 2,
-     "s": "NME",
-     "u": "https://www.nme.com/news/music/big-audio-dynamite-and-dreadzone-drummer-greg-roberts-dies-aged-70-3979929"
-    },
-    {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Calls for Cambridge chancellor and vice-chancellor to resign",
+     "t": "At least 21 killed in Cameroon stadium crush before Tiakola concert",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans",
-     "upd": true
+     "u": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Singapore charges Megaspeed over Nvidia chip smuggling",
+     "c": "ent",
+     "e": "🎬",
+     "t": "Avengers: Doomsday tops South Korea and China box offices over Christmas",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "s": "Variety",
+     "u": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Rail passengers urged to avoid Sunday travel across northern England and Scotland",
+     "c": "tech",
+     "e": "💻",
+     "t": "Singapore charges Megaspeed over alleged Nvidia AI chip smuggling",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "South Africa apologise after Markram's bat strikes England fan",
+     "t": "Blundell scores century as New Zealand take control against Australia",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Arsenal held to draw by Crystal Palace at Selhurst Park",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Chiefs beat 49ers in NFL week 16 game",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Ukraine strikes Russian plant with its own ballistic missiles",
+     "t": "Sheikh Hasina's attempt to return to Bangladesh from exile fails",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Serbia's student-led movement declares victory in presidential election",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Ukraine strikes Russian plant with homegrown ballistic and cruise missiles",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
