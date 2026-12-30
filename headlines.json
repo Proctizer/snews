@@ -1,56 +1,97 @@
 {
- "updated": "2026-12-30T12:43",
+ "updated": "2026-12-30T18:40",
  "days": [
   {
    "date": "2026-12-30",
    "headlines": [
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Rubio says US seeks Cuba deal, may strike again",
-     "n": 17,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
      "c": "climate",
      "e": "🌱",
-     "t": "Six die in US East Coast storms as West Coast braces",
-     "n": 5,
+     "t": "US storms kill six as West Coast braces for disruption",
+     "n": 4,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "PC Gamer picks Yololiv webcam, Steam Frame and Razer mouse as best",
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Rubio says US in talks with Cuba, warns of further strikes",
      "n": 3,
-     "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "music",
      "e": "🎵",
-     "t": "Northern Soul DJ Russ Winstanley, of Wigan Casino, dies aged 74",
+     "t": "Northern Soul DJ and Wigan Casino figure Russ Winstanley dies aged 74",
      "n": 3,
      "s": "NME",
      "u": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038"
     },
     {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Gucci boss apologises after saying top customers are 'milked like cows'",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Documents show Megaspeed executive routed Nvidia AI chips to China",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
      "c": "eu",
      "e": "🇪🇺",
-     "t": "France launches Normandy police unit to target Channel people-smuggling boats",
+     "t": "Sweden has EU's highest post-Brexit residency refusal rate, data shows",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk"
+     "u": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Family sentenced for keeping 84 dogs in squalor near Doncaster",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Son charged with murder of mother Melanie Carew in south London",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Sikh temple leaders say shooting stemmed from rivalry",
+     "t": "Massive storm floods California towns and closes Yosemite National Park",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Sikh temple shooting stemmed from rivalry, temple leaders say",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
@@ -59,79 +100,120 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Eurogamer and Guardian publish ranked lists of 2026's best games",
+     "t": "Sony updates PlayStation privacy policy to allow AI training on data",
      "n": 2,
      "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked"
+     "u": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Kylie Jenner and Timothée Chalamet ski in Aspen with Stormi",
+     "t": "Blue Peter's Katy Hill announces split from husband of 22 years",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/29/kylie-jenner-stormi-and-timothee-chalamet-spotted-in-aspen/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16401483/Blue-Peter-star-Katy-Hill-splits-TV-producer-husband-22-years-reveals-secret-heartache.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Stylist Law Roach says Zendaya invested in him, hasn't charged in 10 years",
+     "t": "The Chase star Mark Labbett still seriously unwell after home fall",
      "n": 2,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/29/style/zendayas-stylist-law-roach-reveals-how-much-she-pays-him/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16401803/The-Chase-star-Mark-Labbetts-girlfriend-Hayley-Palmer-breaks-silence-emerged-seriously-unwell-following-fall.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Jeff Bezos, Lauren Sanchez and other celebrities gather in Aspen",
+     "t": "Sugababes star Keisha Buchanan shares holiday beach photos in swimsuit",
      "n": 2,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/29/celebrity-news/jeff-bezos-lauren-sanchez-leonardo-dicaprio-and-more-celebs-flood-aspen/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16401557/Sugababes-star-Keisha-Buchanan-shows-incredible-figure-racy-cut-swimsuit-beach.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Minister says special needs reform rollout in England is patchy",
+     "t": "Minister says special educational needs reforms rollout in England is patchy",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "biz",
-     "e": "📈",
-     "t": "Documents show Megaspeed became a conduit for Nvidia chips to China",
+     "c": "edu",
+     "e": "🎓",
+     "t": "Cambridge academics prepare formal complaints over alleged governance failures",
      "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Six of England's 11 ambulance services used private firms in 2025-26",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Google says advanced AI code was stolen in Christmas hack",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Meta AI chief apologises for slur and calling humans 'stupid'",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Leeds beat Hull 5-0 to move into Premier League top four",
+     "t": "Gary Anderson beats Daryl Gurney 4-0 to reach World Darts quarter-finals",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Man City draw 0-0 at Everton after dropping Donnarumma for Rulli",
+     "t": "Billy Loughnane breaks AP McCoy's record for calendar-year British winners",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Rain ends third Test between Australia and New Zealand at MCG in draw",
+     "t": "Bristol City appoint Oxford United boss Aaron Ramsey as head coach",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "world",
      "e": "🌍",
-     "t": "Russia and Ukraine carry out strikes ahead of New Year ceasefire",
+     "t": "Dune: Part Three to be released in China despite premiere cancellation",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Russia and Ukraine carry out deadly strikes before planned New Year ceasefire",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
