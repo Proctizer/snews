@@ -1,134 +1,108 @@
 {
- "updated": "2026-12-30T06:53",
+ "updated": "2026-12-30T12:43",
  "days": [
   {
    "date": "2026-12-30",
    "headlines": [
     {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Rubio says US seeks Cuba deal, may strike again",
+     "n": 17,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
      "c": "climate",
      "e": "🌱",
-     "t": "Storms kill four in US northeast, disrupting holiday travel",
+     "t": "Six die in US East Coast storms as West Coast braces",
      "n": 5,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "edu",
-     "e": "🎓",
-     "t": "Cambridge chancellor and vice-chancellor face calls to resign",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Rubio says US still seeks Cuba deal, could strike again",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "PC Gamer picks Yololiv webcam, Steam Frame and Razer mouse as best",
      "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
      "upd": true
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Manchester City and Everton draw 0-0 at Hill Dickinson Stadium",
+     "c": "music",
+     "e": "🎵",
+     "t": "Northern Soul DJ Russ Winstanley, of Wigan Casino, dies aged 74",
      "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/northern-soul-wigan-casino-dj-russ-winstanley-dies-aged-74-3980038"
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Burnham says UK 'can't support' US strikes on Cuba",
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "France launches Normandy police unit to target Channel people-smuggling boats",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Poundstretcher directors file notice of intention to appoint administrators",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Snow and ice warnings issued for Scotland and parts of England",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Hawaii Big Island brush fire forces evacuation of 950 homes",
+     "t": "Sikh temple leaders say shooting stemmed from rivalry",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Autopsy: San Francisco educator shot once in chest by federal officer",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "Eurogamer and Guardian publish ranked lists of 2026's best games",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer"
+     "s": "Eurogamer",
+     "u": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "TOWIE's Yazmin Oukhellou calls police after stranger spits in her face",
+     "t": "Kylie Jenner and Timothée Chalamet ski in Aspen with Stormi",
      "n": 2,
-     "s": "Daily Mail",
-     "u": "https://www.dailymail.com/tvshowbiz/article-16400153/TOWIE-Yazmin-Oukhellou-traumatised-forced-call-police-spat-face.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/29/kylie-jenner-stormi-and-timothee-chalamet-spotted-in-aspen/"
     },
     {
-     "c": "ent",
-     "e": "🎬",
-     "t": "HBO Harry Potter series reaches 46.8m global viewers, Skydance says",
+     "c": "celeb",
+     "e": "💅",
+     "t": "Stylist Law Roach says Zendaya invested in him, hasn't charged in 10 years",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/29/style/zendayas-stylist-law-roach-reveals-how-much-she-pays-him/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Jeff Bezos, Lauren Sanchez and other celebrities gather in Aspen",
+     "n": 2,
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/29/celebrity-news/jeff-bezos-lauren-sanchez-leonardo-dicaprio-and-more-celebs-flood-aspen/"
     },
     {
      "c": "edu",
      "e": "🎓",
-     "t": "Minister says special educational needs reform rollout is patchy",
+     "t": "Minister says special needs reform rollout in England is patchy",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "tech",
-     "e": "💻",
-     "t": "Google says hackers stole code behind two Gemini AI models",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "biz",
      "e": "📈",
-     "t": "Elizabeth Holmes's lawyers withdraw days before hearing on fraud conviction",
+     "t": "Documents show Megaspeed became a conduit for Nvidia chips to China",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction"
-    },
-    {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Rob Cross beats Beau Greaves 4-2 to end her World Darts run",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss"
+     "s": "NYT",
+     "u": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
     },
     {
      "c": "sport",
@@ -137,6 +111,30 @@
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Man City draw 0-0 at Everton after dropping Donnarumma for Rulli",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Rain ends third Test between Australia and New Zealand at MCG in draw",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Russia and Ukraine carry out strikes ahead of New Year ceasefire",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
