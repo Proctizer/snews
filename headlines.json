@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:55",
+ "updated": "2026-12-31T12:44",
  "days": [
   {
    "date": "2026-12-31",
@@ -7,84 +7,92 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "US strikes Cuban shipyard in Havana; Cuba vows never to surrender",
-     "n": 7,
+     "t": "US airstrikes hit Cuba; Cuban president vows never to surrender",
+     "n": 6,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "New Year Honours list recognises Nick Park, Lando Norris, Winter Olympians",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Rose Parade postponed for first time ever due to storm",
+     "t": "Rose Parade postponed for first time as storm hits Southern California",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Judge denies request to sequester jury in Lindsay Clancy retrial",
+     "c": "gaming",
+     "e": "🎮",
+     "t": "PC Gamer names Corsair case and Yololiv webcam best of 2026",
      "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss"
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+     "upd": true
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Trump signs law banning Chinese car sales in US until 2042",
+     "t": "Trump signs law banning Chinese cars from US market until 2042",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Liverpool beat 10-man Aston Villa 5-2 after trailing 2-0",
-     "n": 3,
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Russia and Ukraine swap 350 prisoners each during New Year truce",
+     "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "eu",
      "e": "🇪🇺",
-     "t": "Putin admits Russian cruise missile entered Finnish airspace after Stubb call",
+     "t": "Tour bus plunges 50 metres in Turkey, killing 23 tourists",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "eu",
+     "e": "🇪🇺",
+     "t": "Kering boss apologises for comparing big spenders to cows",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Snow and ice warnings issued for Scotland and parts of England",
+     "t": "Report alleges UK woman was trafficked to Epstein's New Mexico ranch",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Met Office issues snow warnings as Storm Eric brings gales to UK",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Energy price cap expected to fall 1% in April, experts predict",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Trump designates 1921 Tulsa race massacre site as national monument",
+     "t": "Judge allows federal planning board to meet on Trump construction projects",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
-    },
-    {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "Sony's PlayStation privacy policy offers no dedicated opt-out from AI training",
-     "n": 2,
-     "s": "Eurogamer",
-     "u": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-     "upd": true
+     "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting"
     },
     {
      "c": "celeb",
@@ -97,32 +105,89 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Southern Charm star's firefighter husband placed on leave amid investigation",
+     "t": "Woody Allen calls himself a 'rotten human being' over daughter marriage claims",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/30/madison-lecroy-husband-brett-placed-on-leave-at-work/"
+     "s": "Page Six",
+     "u": "https://pagesix.com/2026/12/30/celebrity-news/woody-allen-makes-rare-comment-on-claims-he-married-his-daughter/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Margaret Cho says she turned down $1 million offer from producer",
+     "t": "Kylie Jenner and Timothée Chalamet dine on a date in Aspen",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/30/margaret-cho-says-she-was-offered-money-for-sex/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16402685/kylie-jenner-timothee-chalamet-aspen.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Tinashe shares short film documenting the making of Popstar album",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/watch-tinashe-document-the-making-of-popstar-in-new-short-film-3980080"
+    },
+    {
+     "c": "tv",
+     "e": "📺",
+     "t": "New Year Honours list recognises Netflix's Anne Mensah and Nick Park",
+     "n": 2,
+     "s": "Deadline",
+     "u": "https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071/"
+    },
+    {
+     "c": "ent",
+     "e": "🎬",
+     "t": "Susan Boyle says she wants to sing the next James Bond theme",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Cambridge says it investigated Lord Chris Smith over staff-student relationships",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "edu",
+     "e": "🎓",
+     "t": "Ofcom publishes draft guidance requiring sites to block under-16s from May 26",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "health",
      "e": "🩺",
-     "t": "Private ambulance firms respond to millions of NHS 999 calls",
+     "t": "Flu hospital admissions ease in England but remain high before Christmas",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Avalanche buries Kashmir village; at least 28 dead, dozens missing",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+     "u": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+    },
+    {
+     "c": "tech",
+     "e": "💻",
+     "t": "Snapchat to limit teens to 90 minutes daily under child safety settlement",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
      "c": "tech",
      "e": "💻",
-     "t": "FBI investigates Christmas hack that stole Google Gemini AI code",
+     "t": "FBI investigates hack that stole code from Google's Gemini AI models",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -139,18 +204,18 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "Snap agrees to pay up to $500m to settle child privacy lawsuit",
+     "t": "Oil prices jump as reports say Trump weighs fresh strikes on Iran",
      "n": 2,
      "s": "The Guardian",
-     "u": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement"
+     "u": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Rashford scores as Man Utd beat Sunderland 2-0 at Old Trafford",
+     "t": "Liverpool come from 2-0 down to beat Aston Villa 5-2",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
