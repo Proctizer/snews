@@ -1,38 +1,38 @@
 {
- "updated": "2027-01-01T12:43",
+ "updated": "2027-01-01T18:35",
  "days": [
   {
    "date": "2027-01-01",
    "headlines": [
     {
+     "c": "music",
+     "e": "🎵",
+     "t": "Lana Del Rey announces two new albums, Stove and You've Got a Friend, for April",
+     "n": 3,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112"
+    },
+    {
      "c": "climate",
      "e": "🌱",
-     "t": "Rose Parade postponed for first time in 137 years over California storm",
-     "n": 4,
+     "t": "California's Rose Parade postponed for first time in 137-year history",
+     "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
      "upd": true
     },
     {
-     "c": "world",
-     "e": "🌍",
-     "t": "Cuba frees dissident as US evacuates stranded citizens after attack",
-     "n": 4,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Energy price cap rises 26%; 20 million homes to get £100",
+     "c": "sci",
+     "e": "🔬",
+     "t": "Avalanches in Indian-administered Kashmir kill at least 72, with more missing",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+     "t": "Trump raises US tariffs on Canadian cars and auto parts to 35%",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
@@ -40,7 +40,7 @@
     {
      "c": "biz",
      "e": "📈",
-     "t": "Trump signs law banning Chinese cars from US market",
+     "t": "Trump signs bill banning Chinese cars from US market for 15 years",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
@@ -48,115 +48,130 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "Trump weighs renewed strikes on Iran as Tehran hosts regional talks",
+     "t": "Trump says nothing imminent against Iran as Tehran hosts regional talks",
      "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "world",
-     "e": "🌍",
-     "t": "Trump says Castro family would leave Cuba; targets pro-government groups",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "UK bans tobacco sales to anyone born after 2008",
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Trump directs officials to use 1954 anti-communist law against Cuba supporters",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction"
     },
     {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Federal panel approves Trump's plan to overhaul DC park into golf course",
+     "t": "Chief Justice Roberts warns of threats to judges and political influence",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats"
     },
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Warren Spector's cancelled Thick as Thieves released as open source",
+     "t": "Warren Spector's Thick as Thieves goes open source after development ends",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside"
     },
     {
-     "c": "gaming",
-     "e": "🎮",
-     "t": "PC Gamer names Corsair Air 5400 best PC case of 2026",
-     "n": 2,
-     "s": "PC Gamer",
-     "u": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
-     "upd": true
-    },
-    {
      "c": "celeb",
      "e": "💅",
-     "t": "Jameela Jamil says illness left her bedridden for eight months",
+     "t": "Val Chmerkovskiy chases two home intruders while armed, in harrowing footage",
      "n": 2,
      "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/31/jameela-jamil-reveals-she-was-bedridden-for-months/"
+     "u": "https://www.tmz.com/2027/01/01/naked-val-chmerkovskiy-chases-intruders-with-gun/"
     },
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Kiefer Sutherland charged with assault and threats over Uber driver clash",
+     "t": "Los Lobos co-founder Louie Pérez dies at 73 after suffering a stroke",
      "n": 2,
      "s": "Page Six",
-     "u": "https://pagesix.com/2026/12/31/celebrity-news/kiefer-sutherland-hit-with-battery-assault-charges-over-uber-driver-clash/"
+     "u": "https://pagesix.com/2027/01/01/entertainment/la-bamba-singer-louie-perez-dead-at-73/"
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Christine McGuinness shares bikini videos and a cryptic post reflecting on 2026",
+     "n": 2,
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16404751/Christine-McGuinness-cryptic-post-doesnt-need-explain-skimpy-bikinis.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "music",
      "e": "🎵",
-     "t": "Lana Del Rey announces two new albums, 'Stove' and 'You've Got a Friend'",
+     "t": "The Who to release first album in nearly eight years in spring 2027",
      "n": 2,
      "s": "NME",
-     "u": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112"
+     "u": "https://www.nme.com/news/music/the-who-are-working-on-their-first-new-album-since-2019-3980096"
     },
     {
      "c": "ent",
      "e": "🎬",
-     "t": "Ryan Seacrest hosts ABC's New Year's Rockin' Eve; Taylor Swift sends recorded message",
+     "t": "Taylor Swift sends prerecorded message to ABC's New Year's Rockin' Eve",
      "n": 2,
      "s": "Variety",
      "u": "https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/"
     },
     {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Storm Eric brings snow and strong winds to parts of UK",
+     "c": "health",
+     "e": "🩺",
+     "t": "UK permanently bans tobacco sales to anyone born after 2008",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Storm Eric brings snow, ice and wind warnings to parts of UK",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sci",
      "e": "🔬",
-     "t": "Avalanche buries remote Kashmir village; dozens dead, many missing",
+     "t": "Quadrantid meteor shower peaks Sunday night with little moonlight interference",
      "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Meta AI chief Alexandr Wang apologises for slur in leaked audio",
+     "t": "Energy price cap rises 26% as 20 million homes get £100 payment",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Cheltenham's sold-out New Year's Day meeting abandoned after rain and snow",
+     "t": "Cheltenham's sold-out New Year's Day meeting abandoned due to waterlogging",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Israeli strikes kill 18 Palestinians in Gaza, health officials say",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Castro says Cubans can overcome obstacles; Trump predicts Castros will leave",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
