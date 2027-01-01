@@ -1,58 +1,65 @@
 {
- "updated": "2027-01-01T06:57",
+ "updated": "2027-01-01T12:43",
  "days": [
   {
    "date": "2027-01-01",
    "headlines": [
     {
+     "c": "climate",
+     "e": "🌱",
+     "t": "Rose Parade postponed for first time in 137 years over California storm",
+     "n": 4,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
      "c": "world",
      "e": "🌍",
-     "t": "US attack on Havana prompts Cuban leaders to vow resistance",
-     "n": 5,
+     "t": "Cuba frees dissident as US evacuates stranded citizens after attack",
+     "n": 4,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "Energy price cap rises 26%; 20 million homes to get £100",
+     "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Trump signs bill banning Chinese cars from US market until at least 2042",
-     "n": 4,
+     "t": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+     "n": 3,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "biz",
+     "e": "📈",
+     "t": "Trump signs law banning Chinese cars from US market",
+     "n": 3,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Rose Parade rescheduled to Saturday after storm postponement",
+     "c": "world",
+     "e": "🌍",
+     "t": "Trump weighs renewed strikes on Iran as Tehran hosts regional talks",
      "n": 3,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Jameela Jamil says she nearly died from an illness that left her bedridden",
+     "c": "world",
+     "e": "🌍",
+     "t": "Trump says Castro family would leave Cuba; targets pro-government groups",
      "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/31/jameela-jamil-reveals-she-was-bedridden-for-months/"
-    },
-    {
-     "c": "celeb",
-     "e": "💅",
-     "t": "Woman sues Kim Kardashian's SKIMS over push-up bra burn injuries",
-     "n": 3,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2026/12/31/photo-of-alleged-skims-bra-injury/"
-    },
-    {
-     "c": "climate",
-     "e": "🌱",
-     "t": "Kashmir avalanche death toll rises to at least 60",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-     "upd": true
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
@@ -63,25 +70,9 @@
      "u": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "c": "uk",
-     "e": "🇬🇧",
-     "t": "Mary Bell, who killed two boys in 1968, dies",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "us",
      "e": "🇺🇸",
-     "t": "Trump names Lee Zeldin acting US ambassador to UN",
-     "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Federal panel approves Trump's DC park golf course renovation",
+     "t": "Federal panel approves Trump's plan to overhaul DC park into golf course",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss"
@@ -89,10 +80,27 @@
     {
      "c": "gaming",
      "e": "🎮",
-     "t": "Warren Spector's cancelled Thick as Thieves goes open source after development ends",
+     "t": "Warren Spector's cancelled Thick as Thieves released as open source",
      "n": 2,
      "s": "Eurogamer",
      "u": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside"
+    },
+    {
+     "c": "gaming",
+     "e": "🎮",
+     "t": "PC Gamer names Corsair Air 5400 best PC case of 2026",
+     "n": 2,
+     "s": "PC Gamer",
+     "u": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+     "upd": true
+    },
+    {
+     "c": "celeb",
+     "e": "💅",
+     "t": "Jameela Jamil says illness left her bedridden for eight months",
+     "n": 2,
+     "s": "TMZ",
+     "u": "https://www.tmz.com/2026/12/31/jameela-jamil-reveals-she-was-bedridden-for-months/"
     },
     {
      "c": "celeb",
@@ -103,9 +111,17 @@
      "u": "https://pagesix.com/2026/12/31/celebrity-news/kiefer-sutherland-hit-with-battery-assault-charges-over-uber-driver-clash/"
     },
     {
+     "c": "music",
+     "e": "🎵",
+     "t": "Lana Del Rey announces two new albums, 'Stove' and 'You've Got a Friend'",
+     "n": 2,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112"
+    },
+    {
      "c": "ent",
      "e": "🎬",
-     "t": "Ryan Seacrest hosts ABC's Dick Clark New Year's Rockin' Eve ringing in 2027",
+     "t": "Ryan Seacrest hosts ABC's New Year's Rockin' Eve; Taylor Swift sends recorded message",
      "n": 2,
      "s": "Variety",
      "u": "https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/"
@@ -113,52 +129,34 @@
     {
      "c": "climate",
      "e": "🌱",
-     "t": "Tornado hits Los Angeles during California storm",
+     "t": "Storm Eric brings snow and strong winds to parts of UK",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sci",
      "e": "🔬",
-     "t": "Meta AI chief apologizes for saying AI will replace human workers",
+     "t": "Avalanche buries remote Kashmir village; dozens dead, many missing",
      "n": 2,
-     "s": "NYT",
-     "u": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Trump raises US tariffs on Canadian cars, escalating trade war",
+     "t": "Meta AI chief Alexandr Wang apologises for slur in leaked audio",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Manchester United receive fee and sell-on clause in JJ Gabriel deal",
+     "t": "Cheltenham's sold-out New Year's Day meeting abandoned after rain and snow",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Iran says it is ready for war as Trump weighs renewed strikes",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Trump says US working to get stranded Americans out of Cuba",
-     "n": 2,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+     "u": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
