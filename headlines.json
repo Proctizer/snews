@@ -1,83 +1,58 @@
 {
- "updated": "2027-01-02T06:41",
+ "updated": "2027-01-02T12:35",
  "days": [
   {
    "date": "2027-01-02",
    "headlines": [
     {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "US and Israel launch airstrikes on Iran, Trump announces",
-     "n": 8,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "us",
-     "e": "🇺🇸",
-     "t": "Trump says US working to get stranded Americans out of Cuba",
-     "n": 4,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-     "upd": true
-    },
-    {
      "c": "celeb",
      "e": "💅",
-     "t": "Singer JoJo gets engaged to composer Emmet Cohen after Japan proposal",
+     "t": "The Traitors series five launch ends with murder in plain sight",
      "n": 3,
-     "s": "Page Six",
-     "u": "https://pagesix.com/2027/01/01/celebrity-news/singer-jojo-engaged-to-jazz-musician-emmet-cohen/"
+     "s": "Daily Mail",
+     "u": "https://www.dailymail.com/tvshowbiz/article-16406153/Traitors-series-five-Christopher-Stevens-review.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
     },
     {
      "c": "music",
      "e": "🎵",
-     "t": "Lana Del Rey reveals April 16 release and tracklists for new albums",
+     "t": "Los Lobos co-founder Louie Pérez dies aged 73",
+     "n": 3,
+     "s": "NME",
+     "u": "https://www.nme.com/news/music/los-lobos-co-founder-louie-perez-dies-aged-73-3980130"
+    },
+    {
+     "c": "music",
+     "e": "🎵",
+     "t": "Lana Del Rey sets April 16 release for two albums",
      "n": 3,
      "s": "NME",
      "u": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
      "upd": true
     },
     {
-     "c": "sport",
-     "e": "⚽",
-     "t": "Leeds beat Everton to move fourth in the Premier League",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Trump raises tariffs on Canadian cars and auto parts to 35%",
-     "n": 3,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
-    },
-    {
-     "c": "world",
-     "e": "🌍",
-     "t": "Cuba says drones hit in US strikes were for defensive use",
-     "n": 3,
-     "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Cheltenham New Year's Day racing cancelled as Storm Eric brings snow and ice",
+     "t": "Burnham urged Trump to consider alternatives to Iran strikes",
      "n": 2,
      "s": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-     "upd": true
+     "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "uk",
      "e": "🇬🇧",
-     "t": "Nigel Farage marries partner Laure Ferrari on New Year's Eve",
+     "t": "Nigel Farage marries long-term partner Laure Ferrari on New Year's Eve",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "uk",
+     "e": "🇬🇧",
+     "t": "New ice and snow warnings issued across UK as Storm Eric moves away",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+     "upd": true
     },
     {
      "c": "us",
@@ -86,6 +61,22 @@
      "n": 2,
      "s": "The Guardian",
      "u": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "JetBlue plane slides off Florida runway after nose gear failure",
+     "n": 2,
+     "s": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure"
+    },
+    {
+     "c": "us",
+     "e": "🇺🇸",
+     "t": "Truck explosion in East Village, Manhattan, injures eight people",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "celeb",
@@ -98,23 +89,40 @@
     {
      "c": "celeb",
      "e": "💅",
-     "t": "Bella Hadid's ex Adan Banuelos engaged to former girlfriend",
+     "t": "JoJo engaged to jazz musician Emmet Cohen after Japan proposal",
      "n": 2,
-     "s": "TMZ",
-     "u": "https://www.tmz.com/2027/01/01/bella-hadid-ex-adan-banuelos-engaged/"
+     "s": "Page Six",
+     "u": "https://pagesix.com/2027/01/01/celebrity-news/singer-jojo-engaged-to-jazz-musician-emmet-cohen/"
     },
     {
-     "c": "music",
-     "e": "🎵",
-     "t": "Los Lobos co-founder Louie Pérez dies aged 73",
+     "c": "ent",
+     "e": "🎬",
+     "t": "K-pop star Rain performs in Yangon despite UN human rights expert's appeals",
      "n": 2,
-     "s": "The Guardian",
-     "u": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies"
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "UK tobacco sales ban for anyone born after 2008 takes effect Friday",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+     "upd": true
+    },
+    {
+     "c": "health",
+     "e": "🩺",
+     "t": "Source of Mers virus cases in China remains unexplained",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss"
     },
     {
      "c": "biz",
      "e": "📈",
-     "t": "Meta AI chief Alexandr Wang apologises for remarks about human workers",
+     "t": "Meta AI chief Alexandr Wang apologises for comments on human workers",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
@@ -122,7 +130,23 @@
     {
      "c": "sport",
      "e": "⚽",
-     "t": "Luke Littler to face Luke Humphries in World Darts semi-final",
+     "t": "Rafael Benítez appointed Ipswich Town manager until 2029",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Leeds beat Everton 1-0 to move up to fourth",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "c": "sport",
+     "e": "⚽",
+     "t": "Luke Littler beats Rob Cross to face Luke Humphries in semi-final",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
@@ -130,11 +154,19 @@
     {
      "c": "world",
      "e": "🌍",
-     "t": "Kashmir avalanche death toll exceeds 40 as rescuers find five survivors",
+     "t": "Rescuers find five survivors and over 40 bodies after Kashmir avalanche",
      "n": 2,
      "s": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
      "upd": true
+    },
+    {
+     "c": "world",
+     "e": "🌍",
+     "t": "Cuba says drones targeted in US strikes were for defensive use",
+     "n": 2,
+     "s": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
